@@ -1,0 +1,76 @@
+[ 30%] Built target g1_controlros
+[ 50%] Built target g1_motion_planner_lib
+[ 60%] [32mBuilding CXX object CMakeFiles/g1_motion_controlros.dir/src/g1_motion_controlros.cpp.o[0m
+[ 80%] Built target g1_motion_executor
+In file included from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/common/base_client.hpp:11[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/g1/g1_motion_switch_client.hpp:11[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/include/g1_motion_controlros.hpp:28[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:14[m[K:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+   13 | #define UT_PRINT_ERR(code, error)                         \
+      |                                                            
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:[m[K In member function ‘[01m[Kvoid g1_control::G1MotionControlRos::ExecuteHomeState()[m[K’:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1023:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_retaking_[m[K’ was not declared in this scope
+ 1023 |   if ([01;31m[Kgp_hold_weight_retaking_[m[K) {
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1024:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_ramp_start_[m[K’ was not declared in this scope
+ 1024 |     double ramp_time = (this->now() - [01;31m[Kgp_hold_weight_ramp_start_[m[K).seconds();
+      |                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1042:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_released_[m[K’ was not declared in this scope
+ 1042 |       [01;31m[Kgp_hold_weight_released_[m[K = false;
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:[m[K In member function ‘[01m[Kvoid g1_control::G1MotionControlRos::ExecuteGraspPlaceState()[m[K’:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1171:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_stable_time_[m[K’ was not declared in this scope
+ 1171 |         [01;31m[Kgp_hold_stable_time_[m[K = this->now();
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1172:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_released_[m[K’ was not declared in this scope
+ 1172 |         [01;31m[Kgp_hold_weight_released_[m[K = false;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1173:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_releasing_[m[K’ was not declared in this scope
+ 1173 |         [01;31m[Kgp_hold_weight_releasing_[m[K = false;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1174:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_retaking_[m[K’ was not declared in this scope
+ 1174 |         [01;31m[Kgp_hold_weight_retaking_[m[K = false;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1184:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_stable_time_[m[K’ was not declared in this scope
+ 1184 |     auto time_in_hold = (this->now() - [01;31m[Kgp_hold_stable_time_[m[K).seconds();
+      |                                        [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1186:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_released_[m[K’ was not declared in this scope
+ 1186 |     if (control_mode_ == HC_MODE && ![01;31m[Kgp_hold_weight_released_[m[K && !gp_hold_weight_releasing_ && time_in_hold >= 2.0) {
+      |                                      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1186:67:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_releasing_[m[K’ was not declared in this scope
+ 1186 |     if (control_mode_ == HC_MODE && !gp_hold_weight_released_ && ![01;31m[Kgp_hold_weight_releasing_[m[K && time_in_hold >= 2.0) {
+      |                                                                   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1189:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_ramp_start_[m[K’ was not declared in this scope
+ 1189 |       [01;31m[Kgp_hold_weight_ramp_start_[m[K = this->now();
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1193:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_releasing_[m[K’ was not declared in this scope
+ 1193 |     if ([01;31m[Kgp_hold_weight_releasing_[m[K) {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1195:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_ramp_start_[m[K’ was not declared in this scope
+ 1195 |       double ramp_time = (this->now() - [01;31m[Kgp_hold_weight_ramp_start_[m[K).seconds();
+      |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1207:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_released_[m[K’ was not declared in this scope
+ 1207 |         [01;31m[Kgp_hold_weight_released_[m[K = true;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1234:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_released_[m[K’ was not declared in this scope
+ 1234 |     if ([01;31m[Kgp_hold_weight_released_[m[K && !gp_hold_weight_retaking_) {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1234:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_retaking_[m[K’ was not declared in this scope
+ 1234 |     if (gp_hold_weight_released_ && ![01;31m[Kgp_hold_weight_retaking_[m[K) {
+      |                                      [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1237:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_ramp_start_[m[K’ was not declared in this scope
+ 1237 |       [01;31m[Kgp_hold_weight_ramp_start_[m[K = this->now();
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1250:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_retaking_[m[K’ was not declared in this scope
+ 1250 |     if ([01;31m[Kgp_hold_weight_retaking_[m[K) {
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1252:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_ramp_start_[m[K’ was not declared in this scope
+ 1252 |       double ramp_time = (this->now() - [01;31m[Kgp_hold_weight_ramp_start_[m[K).seconds();
+      |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:1270:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kgp_hold_weight_released_[m[K’ was not declared in this scope
+ 1270 |         [01;31m[Kgp_hold_weight_released_[m[K = false;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/g1_motion_controlros.dir/build.make:79: CMakeFiles/g1_motion_controlros.dir/src/g1_motion_controlros.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:258: CMakeFiles/g1_motion_controlros.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,56 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from g1_interfaces/action/StrategyTask.action
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ActionComp.idl"
+#include "g1_interfaces/msg/ActionInfo.idl"
+#include "g1_interfaces/msg/GraspTarget.idl"
+#include "g1_interfaces/msg/PlaceTarget.idl"
+#include "g1_interfaces/msg/TaskStatus.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal (Interface -> Task)")
+    struct StrategyTask_Goal {
+      std_msgs::msg::Header header;
+
+      int32 scene_id;
+
+      string task_type;
+
+      string arm_num;
+
+      sequence<g1_interfaces::msg::GraspTarget> grasp_targets;
+
+      sequence<g1_interfaces::msg::PlaceTarget> place_targets;
+    };
+    @verbatim (language="comment", text=
+      "Result (Task -> Interface)")
+    struct StrategyTask_Result {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      string task_module;
+
+      g1_interfaces::msg::TaskStatus task_status;
+    };
+    @verbatim (language="comment", text=
+      "Feedback (Task -> Interface)")
+    struct StrategyTask_Feedback {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      string task_module;
+
+      g1_interfaces::msg::TaskStatus task_status;
+    };
+  };
+};

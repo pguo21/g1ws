@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_interfaces/rosidl_generator_c/g1_interfaces/action/detail/dual_arm__struct.h

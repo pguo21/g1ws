@@ -1,0 +1,2 @@
+timestamp,object_id,object_name,arm,action_type,segment_type,traj_id,traj_planner,plan_time,traj_distance,traj_duration,max_velocity,avg_velocity,max_acceleration,avg_acceleration,num_points,q_start,q_end
+2026-02-10_00-01-15,1,"jiandao","LEFT","BOTH","FREE_SPACE",1,"RRTstar",5.502219,3.153968,2.745517,0.750000,0.377213,2.000000,0.339752,29,"[0.7906;0.2863;-0.0055;-0.7732;-0.0015;0.0088;0.0008]","[-0.9873;0.5718;-1.2404;0.7051;1.1922;-1.0986;-0.5852]"

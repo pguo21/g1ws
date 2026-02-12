@@ -1,0 +1,23 @@
+<package format="3">
+  <name>AR4_SG1_assembly</name>
+  <version>1.0.0</version>
+  <description>URDF Description package for AR4_SG1_assembly. Contains meshes, URDF and launch files for visualization.</description>
+  <maintainer email="maintainer@example.com">Maintainer</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>rviz2</depend>
+  <depend>joint_state_publisher_gui</depend>
+  <depend>ament_index_python</depend>
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+  <depend>gazebo_ros</depend>
+  <depend>tf2_ros</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

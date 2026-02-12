@@ -1,0 +1,76 @@
+running develop
+Removing /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1-strategy.egg-link (link to .)
+running egg_info
+writing ../../../build/g1_strategy/g1_strategy.egg-info/PKG-INFO
+writing dependency_links to ../../../build/g1_strategy/g1_strategy.egg-info/dependency_links.txt
+writing entry points to ../../../build/g1_strategy/g1_strategy.egg-info/entry_points.txt
+writing requirements to ../../../build/g1_strategy/g1_strategy.egg-info/requires.txt
+writing top-level names to ../../../build/g1_strategy/g1_strategy.egg-info/top_level.txt
+reading manifest file '../../../build/g1_strategy/g1_strategy.egg-info/SOURCES.txt'
+writing manifest file '../../../build/g1_strategy/g1_strategy.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy
+copying g1_strategy/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/work_zone.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/debug_publishers.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/target_lists.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/pose_ops.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/task_functions.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/task_stages.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/scene_id.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/point_assign.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+copying g1_strategy/utils/set_mode.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/nodes
+copying g1_strategy/nodes/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/nodes
+copying g1_strategy/nodes/g1_strategy_interface.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/nodes
+copying g1_strategy/nodes/g1_strategy_task.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/nodes
+running install
+running install_lib
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/work_zone.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/debug_publishers.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/target_lists.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/pose_ops.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/task_functions.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/task_stages.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/scene_id.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/point_assign.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/utils/set_mode.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/nodes
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/nodes/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/nodes
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/nodes/g1_strategy_interface.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/nodes
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build/lib/g1_strategy/nodes/g1_strategy_task.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/nodes
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/work_zone.py to work_zone.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/debug_publishers.py to debug_publishers.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/target_lists.py to target_lists.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/pose_ops.py to pose_ops.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/task_functions.py to task_functions.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/task_stages.py to task_stages.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/scene_id.py to scene_id.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/point_assign.py to point_assign.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/utils/set_mode.py to set_mode.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/nodes/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/nodes/g1_strategy_interface.py to g1_strategy_interface.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy/nodes/g1_strategy_task.py to g1_strategy_task.cpython-310.pyc
+running install_data
+copying resource/g1_strategy -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/ament_index/resource_index/packages
+copying package.xml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy
+copying launch/g1_strategy.launch.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy/launch
+copying config/graspSpots_test.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy/config
+copying config/placeSpots.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy/config
+running install_egg_info
+Copying ../../../build/g1_strategy/g1_strategy.egg-info to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1_strategy-0.0.0-py3.10.egg-info
+running install_scripts
+Installing g1_strategy_interface script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/g1_strategy
+Installing g1_strategy_task script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/g1_strategy
+writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/install.log'

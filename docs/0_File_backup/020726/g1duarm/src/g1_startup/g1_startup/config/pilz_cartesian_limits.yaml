@@ -1,0 +1,8 @@
+# Pilz Cartesian Limits for LIN trajectory generator
+# 注意: 不要使用 ros__parameters 包装，MoveItConfigsBuilder 会自动处理
+# V3.2: 降低速度以增加轨迹点数，使关节空间更平滑
+cartesian_limits:
+  max_trans_vel: 0.6      # 降低: 1.0 → 0.3 m/s，增加轨迹点密度
+  max_trans_acc: 1.5      # 降低: 2.25 → 1.0 m/s²
+  max_trans_dec: -2.0     # 降低: -5.0 → -2.0 m/s²
+  max_rot_vel: 1.0        # 降低: 1.57 → 0.5 rad/s，减缓旋转速度

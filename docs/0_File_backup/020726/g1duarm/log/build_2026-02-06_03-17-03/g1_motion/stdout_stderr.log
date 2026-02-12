@@ -1,0 +1,24 @@
+[ 13%] Built target g1_motion_controlros
+[ 20%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/ik_kinematic_functions.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/semantic_modules.cpp.o[0m
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/include/g1_motion/executor/semantic_modules.hpp:20[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/src/utils/semantic_modules.cpp:14[m[K:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/src/utils/semantic_modules.cpp:[m[K In member function ‘[01m[Kstd::vector<g1_interfaces::msg::PlanMsg_<std::allocator<void> > > g1_motion::executor::SemanticPathPlanning::planEvaluate(const string&, const string&, const string&, const std::vector<double, std::allocator<double> >&, const std::vector<double, std::allocator<double> >&, const std::vector<double, std::allocator<double> >&, const ObjectInfo&, const ActionInfo&, const string&)[m[K’:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/src/utils/semantic_modules.cpp:1717:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst struct g1_motion::executor::TrajHolderEntry[m[K’ has no member named ‘[01m[Ktraj_id[m[K’
+ 1717 |             entry.[01;31m[Ktraj_id[m[K, entry.getObjectId(), entry.getActionType().c_str(),
+      |                   [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/g1_motion_executor_lib.dir/build.make:121: CMakeFiles/g1_motion_executor_lib.dir/src/utils/semantic_modules.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/g1_motion_executor_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,5 @@
+[console_scripts]
+CPmove = src.simple_control_arm:main
+SPmove = src.simple_move_arm:main
+decoder = src.g1_console_decoder:main
+teleop = src.g1_remote_control:main

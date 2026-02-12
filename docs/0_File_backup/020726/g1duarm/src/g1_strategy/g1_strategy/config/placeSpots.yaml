@@ -1,0 +1,92 @@
+# G1 DuArm 放置点配置文件 (placeSpots.yaml)
+# 版本: V1.0
+# 日期: 2026-01-29
+# 
+# 根据 Interface 文档 V1.2:
+#   - 格式与 yolo_grasp_pose[] 格式相同
+#   - pointAssigned() 函数会检查 class.type 是否与 yolo_grasp_pose 匹配
+#
+# 坐标系约定:
+#   - frame_id: torso_link (与 MoveIt/Task/Executor 对齐)
+#   - 位姿单位: 位置(m), 姿态(四元数)
+#
+# 使用方式:
+#   1. Interface 节点加载本配置
+#   2. pointAssigned() 遍历 yolo_grasp_pose[]
+#   3. 如果 placeSpots.yaml -> class.type == yolo_grasp_pose -> class.type
+#      则将放置点信息放入 place_Target[]
+
+# 放置点列表
+# 格式与 yolo_grasp_pose[] 一致:
+#   - name: string (class.name)
+#   - type: string (class.type，用于匹配)
+#   - header: {frame_id, stamp}
+#   - pose: {position: {x,y,z}, orientation: {x,y,z,w}}
+#   - confidence: float64
+
+place_spots:
+  # 通用放置点 (type: default 匹配任何类型)
+  # - name: "default_place_1"
+  #   type: "nonring"
+  #   header:
+  #     frame_id: "torso_link"
+  #   pose:
+  #     position:
+  #       x: 0.30
+  #       y: 0.20
+  #       z: 0.015
+  #     orientation:
+  #       x: 0.0
+  #       y: 1.0
+  #       z: 0.0
+  #       w: 0.0
+  #   confidence: 1.0
+  
+  # - name: "default_place_2"
+  #   type: "nonring"
+  #   header:
+  #     frame_id: "torso_link"
+  #   pose:
+  #     position:
+  #       x: 0.30
+  #       y: 0.30
+  #       z: 0.015
+  #     orientation:
+  #       x: 0.0
+  #       y: 1.0
+  #       z: 0.0
+  #       w: 0.0
+  #   confidence: 1.0
+
+  # 特定类型放置点示例 (根据实际物体类型添加)
+  # - name: "cup_place"
+  #   type: "cup"
+  #   header:
+  #     frame_id: "torso_link"
+  #   pose:
+  #     position:
+  #       x: 0.30
+  #       y: 0.15
+  #       z: 0.10
+  #     orientation:
+  #       x: 0.0
+  #       y: 0.0
+  #       z: 0.0
+  #       w: 1.0
+  #   confidence: 1.0
+
+  - name: "default_place_1"
+    type: "ring"
+    header:
+      frame_id: "torso_link"
+    pose:
+      position:
+        x: 0.32
+        y: 0.25
+        z: 0.0
+      orientation:
+        x: 0.0
+        y: 1.0
+        z: 0.0
+        w: 0.0
+    confidence: 1.0

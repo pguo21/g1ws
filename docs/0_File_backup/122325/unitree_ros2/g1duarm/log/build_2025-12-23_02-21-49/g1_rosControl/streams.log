@@ -1,0 +1,33 @@
+[0.016s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl -- -j32 -l32
+[0.104s] [ 28%] Built target g1_motion_planner_lib
+[0.104s] [ 71%] Built target g1_controlros
+[0.127s] [ 85%] [32mBuilding CXX object CMakeFiles/g1_motion_executor.dir/src/g1_motion_executor.cpp.o[0m
+[11.646s] [100%] [32m[1mLinking CXX executable g1_motion_executor[0m
+[12.561s] [100%] Built target g1_motion_executor
+[12.567s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl -- -j32 -l32
+[12.568s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl
+[12.639s] -- Install configuration: ""
+[12.639s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_controlros
+[12.639s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_executor
+[12.644s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_executor" to ""
+[12.644s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/libg1_motion_planner_lib.a
+[12.644s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config
+[12.644s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_motion_executor_config.yaml
+[12.644s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_motion_planner_config.yaml
+[12.644s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_joint_config.yaml
+[12.644s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/package_run_dependencies/g1_rosControl
+[12.644s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/parent_prefix_path/g1_rosControl
+[12.644s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/ament_prefix_path.sh
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/ament_prefix_path.dsv
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/path.sh
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/path.dsv
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.bash
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.sh
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.zsh
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.dsv
+[12.645s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.dsv
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/packages/g1_rosControl
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/cmake/g1_rosControlConfig.cmake
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/cmake/g1_rosControlConfig-version.cmake
+[12.645s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.xml
+[12.646s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl

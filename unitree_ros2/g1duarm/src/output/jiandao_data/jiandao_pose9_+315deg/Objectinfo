@@ -1,0 +1,252 @@
+
+PT1: jiandao_pose1
+header:
+  stamp:
+    sec: 1770638622
+    nanosec: 775393879
+  frame_id: torso_link
+detections:
+- object_id: 4
+  object_name: qianzi
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770638622
+      nanosec: 775393879
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3016575446471762
+      y: 0.16335040410777596
+      z: -0.045528048334667615
+    orientation:
+      x: -0.4211891220525629
+      y: 0.9069728350202068
+      z: 0.0
+      w: 0.0
+  confidence: 0.7637688517570496
+
+PT1: jiandao_pose2
+header:
+  stamp:
+    sec: 1770639075
+    nanosec: 506500384
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770639075
+      nanosec: 506500384
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3219078777075253
+      y: 0.14682071743509786
+      z: -0.043442192028059545
+    orientation:
+      x: -0.696175836217169
+      y: 0.7178713011865885
+      z: 0.0
+      w: 0.0
+  confidence: 0.7229613065719604
+  
+PT1: jiandao_pose3
+header:
+  stamp:
+    sec: 1770639217
+    nanosec: 977039751
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770639217
+      nanosec: 977039751
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3106660478396385
+      y: 0.14734306720272008
+      z: -0.04145368204842187
+    orientation:
+      x: -0.441410411348299
+      y: 0.8973053263818986
+      z: 0.0
+      w: 0.0
+  confidence: 0.926371693611145
+
+PT1: jiandao_pose4
+header:
+  stamp:
+    sec: 1770639621
+    nanosec: 79994034
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770639621
+      nanosec: 79994034
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3230918539091368
+      y: 0.16615492455129455
+      z: -0.043721750472895005
+    orientation:
+      x: 0.056630584094573805
+      y: 0.998395200782289
+      z: 0.0
+      w: 0.0
+  confidence: 0.5911228060722351
+
+PT1: jiandao_pose5
+header:
+  stamp:
+    sec: 1770640027
+    nanosec: 609289922
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770640027
+      nanosec: 609289922
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.2928393749030282
+      y: 0.160748378529065
+      z: -0.041357345183572924
+    orientation:
+      x: 0.569853582896987
+      y: 0.8217462467571525
+      z: 0.0
+      w: 0.0
+  confidence: 0.8188671469688416
+
+PT1: jiandao_pose6
+header:
+  stamp:
+    sec: 1770640212
+    nanosec: 108160171
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770640212
+      nanosec: 108160171
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3139193683222992
+      y: 0.1616894696890092
+      z: -0.039869994533556
+    orientation:
+      x: 0.18235939520325306
+      y: 0.9832319415992871
+      z: 0.0
+      w: 0.0
+  confidence: 0.9350004196166992
+
+
+PT1: jiandao_pose7
+header:
+  stamp:
+    sec: 1770640430
+    nanosec: 750107544
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770640430
+      nanosec: 750107544
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.2980362253952174
+      y: 0.13787357833718664
+      z: -0.042060541603269885
+    orientation:
+      x: -0.5233588449240248
+      y: 0.8521123866250219
+      z: 0.0
+      w: 0.0
+  confidence: 0.8264862895011902
+
+PT1: jiandao_pose8
+header:
+  stamp:
+    sec: 1770641524
+    nanosec: 941166985
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770641524
+      nanosec: 941166985
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.32402993622892057
+      y: 0.13348799554707805
+      z: -0.04153148195315859
+    orientation:
+      x: 0.7011108788378001
+      y: 0.7130522670711366
+      z: 0.0
+      w: 0.0
+  confidence: 0.6438705325126648
+
+PT1: jiandao_pose9
+header:
+  stamp:
+    sec: 1770641767
+    nanosec: 439728088
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770641767
+      nanosec: 439728088
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.30765816747781677
+      y: 0.13467989637924666
+      z: -0.04147075888073254
+    orientation:
+      x: 0.4703391527022207
+      y: 0.8824857400747942
+      z: 0.0
+      w: 0.0
+  confidence: 0.8809277415275574
+
+
+PT1: jiandao_pose10
+
+
+
+
+

@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-1e9b59632261f56bc3de.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "g1_rosControl",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_controlros::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_controlros-2d9a2b708af48d5bdb47.json",
+					"name" : "g1_controlros",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_motion_controlros::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_motion_controlros-820bcc3d98bbb032074d.json",
+					"name" : "g1_motion_controlros",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_motion_executor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_motion_executor-615c4618765607bb72fc.json",
+					"name" : "g1_motion_executor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_motion_planner_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_motion_planner_lib-e5663872205f07664bdb.json",
+					"name" : "g1_motion_planner_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_rosControl_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_rosControl_uninstall-61311e90136360570466.json",
+					"name" : "g1_rosControl_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-11a0e595078d06e02b85.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl",
+		"source" : "/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

@@ -1,0 +1,28 @@
+# DualArm.action
+# Executor -> Controlros 双臂轨迹执行 Action
+# 对应文档 5. \DualArmAction
+# V2.4: 使用 14DOF 融合轨迹 (joints 0-6 左臂, 7-13 右臂)
+
+# ============ Goal ============
+# 14DOF 融合轨迹
+std_msgs/Header header
+ActionInfo action_info_a        # 物体 A (type_a) 的信息
+ActionInfo action_info_b        # 物体 B (type_b) 的信息
+ActionComp action_comp
+TrajData traj_data              # 14DOF 融合轨迹 (joints 0-6 左臂, 7-13 右臂)
+---
+# ============ Result ============
+# 双臂执行结果
+std_msgs/Header header
+ActionInfo action_info_a
+ActionInfo action_info_b
+ActionComp action_comp
+ExecuteStatus execute_status    # 双臂整体执行状态
+---
+# ============ Feedback ============
+# 双臂执行进度
+std_msgs/Header header
+ActionInfo action_info_a
+ActionInfo action_info_b
+ActionComp action_comp
+TrajStatus traj_status          # 14DOF 轨迹执行状态

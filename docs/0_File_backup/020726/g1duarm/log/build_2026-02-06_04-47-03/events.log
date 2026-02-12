@@ -1,0 +1,362 @@
+[0.000000] (-) TimerEvent: {}
+[0.000372] (-) JobUnselected: {'identifier': 'g1_description'}
+[0.000430] (-) JobUnselected: {'identifier': 'g1_interfaces'}
+[0.000579] (-) JobUnselected: {'identifier': 'g1_strategy'}
+[0.000605] (-) JobUnselected: {'identifier': 'g1_test'}
+[0.000627] (g1_motion) JobQueued: {'identifier': 'g1_motion', 'dependencies': OrderedDict([('g1_interfaces', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces')])}
+[0.000738] (g1_startup) JobQueued: {'identifier': 'g1_startup', 'dependencies': OrderedDict([('g1_description', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_description'), ('g1_interfaces', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces'), ('g1_motion', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion'), ('g1_strategy', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy')])}
+[0.000767] (g1_motion) JobStarted: {'identifier': 'g1_motion'}
+[0.011295] (g1_motion) JobProgress: {'identifier': 'g1_motion', 'progress': 'cmake'}
+[0.011924] (g1_motion) JobProgress: {'identifier': 'g1_motion', 'progress': 'build'}
+[0.012751] (g1_motion) Command: {'cmd': ['/home/ntu/.local/bin/cmake', '--build', '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion', '--', '-j32', '-l32'], 'cwd': '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SVGA_VGPU10', '0'), ('USER', 'ntu'), ('LC_TIME', 'en_SG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ntu'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('CYCLONEDDS_URI', '<CycloneDDS><Domain><General><Interfaces>\n                            <NetworkInterface name="eno1" priority="default" multicast="default" />\n                        </Interfaces></General></Domain></CycloneDDS>'), ('OLDPWD', '/home/ntu/g1ws/unitree_ros2/g1duarm'), ('TERM_PROGRAM_VERSION', '1.108.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1258'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1488'), ('BUNDLED_DEBUGPY_PATH', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '1388470'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/trac_ik/install:/home/ntu/g1ros2_ws/install:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install:/home/ntu/g1ws/unitree_ros2/g1duarm/install:/home/ntu/g1ws/unitree_ros2/example/install:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ntu'), ('JOURNAL_STREAM', '8:21742'), ('_', '/home/ntu/.local/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin:/usr/local/bin:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/ntu/.local/bin:/usr/local/bin:/home/ntu/miniconda3/condabin:/opt/ros/humble/bin:/home/ntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ntu-MIC-770V3W:@/tmp/.ICE-unix/1458,unix/ntu-MIC-770V3W:/tmp/.ICE-unix/1458'), ('INVOCATION_ID', 'b13e6bcf64b246d2bee609ca745c0134'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_SG.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('G1_RESOURCE_DIR', '/home/ntu/g1ws/unitree_ros2/example/src/resource/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-210bbbc0a88378d8.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/ntu/.config/Code/User/workspaceStorage/c57e3a29732253fd9f0225da7d7c0783/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_SG.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YCSGK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-69002a6062.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_thirdparty:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_assets:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_description:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ros2_ws/install/active_vision_pkg:/home/ntu/g1ros2_ws/install/active_vision_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/ntu/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_SG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_SG.UTF-8'), ('UNITREE_SDK_CONFIG_DIR', '/home/ntu/g1ws/unitree_ros2/example/src/resource/'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/ntu/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages:/home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages:/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_SG.UTF-8'), ('LC_PAPER', 'en_SG.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_thirdparty:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_assets:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_description:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_interfaces:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble')]), 'shell': False}
+[0.099782] (-) TimerEvent: {}
+[0.104395] (g1_motion) StdoutLine: {'line': b'[ 13%] Built target g1_motion_controlros\n'}
+[0.116433] (g1_motion) StdoutLine: {'line': b'[ 60%] Built target g1_motion_executor_lib\n'}
+[0.135434] (g1_motion) StdoutLine: {'line': b'[ 73%] Built target test_ik_functions\n'}
+[0.139494] (g1_motion) StdoutLine: {'line': b'[ 86%] Built target test_planmotion_init\n'}
+[0.147038] (g1_motion) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding CXX object CMakeFiles/g1_motion_executor.dir/src/g1_motion_executor.cpp.o\x1b[0m\n'}
+[0.199875] (-) TimerEvent: {}
+[0.300153] (-) TimerEvent: {}
+[0.400394] (-) TimerEvent: {}
+[0.500588] (-) TimerEvent: {}
+[0.600867] (-) TimerEvent: {}
+[0.701149] (-) TimerEvent: {}
+[0.801415] (-) TimerEvent: {}
+[0.901722] (-) TimerEvent: {}
+[1.001937] (-) TimerEvent: {}
+[1.102154] (-) TimerEvent: {}
+[1.202371] (-) TimerEvent: {}
+[1.302597] (-) TimerEvent: {}
+[1.402821] (-) TimerEvent: {}
+[1.503045] (-) TimerEvent: {}
+[1.603305] (-) TimerEvent: {}
+[1.703533] (-) TimerEvent: {}
+[1.803765] (-) TimerEvent: {}
+[1.903990] (-) TimerEvent: {}
+[2.004220] (-) TimerEvent: {}
+[2.104452] (-) TimerEvent: {}
+[2.204687] (-) TimerEvent: {}
+[2.304914] (-) TimerEvent: {}
+[2.405137] (-) TimerEvent: {}
+[2.505356] (-) TimerEvent: {}
+[2.605579] (-) TimerEvent: {}
+[2.705798] (-) TimerEvent: {}
+[2.806021] (-) TimerEvent: {}
+[2.906243] (-) TimerEvent: {}
+[3.006472] (-) TimerEvent: {}
+[3.106753] (-) TimerEvent: {}
+[3.207080] (-) TimerEvent: {}
+[3.307348] (-) TimerEvent: {}
+[3.407628] (-) TimerEvent: {}
+[3.507839] (-) TimerEvent: {}
+[3.608013] (-) TimerEvent: {}
+[3.708129] (-) TimerEvent: {}
+[3.808294] (-) TimerEvent: {}
+[3.908526] (-) TimerEvent: {}
+[4.008764] (-) TimerEvent: {}
+[4.108944] (-) TimerEvent: {}
+[4.209111] (-) TimerEvent: {}
+[4.309306] (-) TimerEvent: {}
+[4.409466] (-) TimerEvent: {}
+[4.509704] (-) TimerEvent: {}
+[4.609948] (-) TimerEvent: {}
+[4.710183] (-) TimerEvent: {}
+[4.810409] (-) TimerEvent: {}
+[4.910648] (-) TimerEvent: {}
+[5.010889] (-) TimerEvent: {}
+[5.111127] (-) TimerEvent: {}
+[5.211359] (-) TimerEvent: {}
+[5.311591] (-) TimerEvent: {}
+[5.411821] (-) TimerEvent: {}
+[5.512046] (-) TimerEvent: {}
+[5.612280] (-) TimerEvent: {}
+[5.712519] (-) TimerEvent: {}
+[5.812792] (-) TimerEvent: {}
+[5.913091] (-) TimerEvent: {}
+[6.013355] (-) TimerEvent: {}
+[6.113648] (-) TimerEvent: {}
+[6.213878] (-) TimerEvent: {}
+[6.314139] (-) TimerEvent: {}
+[6.414475] (-) TimerEvent: {}
+[6.514854] (-) TimerEvent: {}
+[6.615192] (-) TimerEvent: {}
+[6.715477] (-) TimerEvent: {}
+[6.815732] (-) TimerEvent: {}
+[6.915977] (-) TimerEvent: {}
+[7.016224] (-) TimerEvent: {}
+[7.116451] (-) TimerEvent: {}
+[7.216697] (-) TimerEvent: {}
+[7.316934] (-) TimerEvent: {}
+[7.417175] (-) TimerEvent: {}
+[7.517439] (-) TimerEvent: {}
+[7.617751] (-) TimerEvent: {}
+[7.717949] (-) TimerEvent: {}
+[7.818079] (-) TimerEvent: {}
+[7.918216] (-) TimerEvent: {}
+[8.018428] (-) TimerEvent: {}
+[8.118669] (-) TimerEvent: {}
+[8.218908] (-) TimerEvent: {}
+[8.319253] (-) TimerEvent: {}
+[8.419621] (-) TimerEvent: {}
+[8.519977] (-) TimerEvent: {}
+[8.620304] (-) TimerEvent: {}
+[8.720612] (-) TimerEvent: {}
+[8.820901] (-) TimerEvent: {}
+[8.921189] (-) TimerEvent: {}
+[9.021442] (-) TimerEvent: {}
+[9.121657] (-) TimerEvent: {}
+[9.221831] (-) TimerEvent: {}
+[9.322076] (-) TimerEvent: {}
+[9.422309] (-) TimerEvent: {}
+[9.522578] (-) TimerEvent: {}
+[9.622832] (-) TimerEvent: {}
+[9.723087] (-) TimerEvent: {}
+[9.823350] (-) TimerEvent: {}
+[9.923605] (-) TimerEvent: {}
+[10.023862] (-) TimerEvent: {}
+[10.124111] (-) TimerEvent: {}
+[10.224371] (-) TimerEvent: {}
+[10.324637] (-) TimerEvent: {}
+[10.424884] (-) TimerEvent: {}
+[10.525135] (-) TimerEvent: {}
+[10.625375] (-) TimerEvent: {}
+[10.725618] (-) TimerEvent: {}
+[10.825858] (-) TimerEvent: {}
+[10.926101] (-) TimerEvent: {}
+[11.026338] (-) TimerEvent: {}
+[11.126581] (-) TimerEvent: {}
+[11.226814] (-) TimerEvent: {}
+[11.327045] (-) TimerEvent: {}
+[11.427298] (-) TimerEvent: {}
+[11.527563] (-) TimerEvent: {}
+[11.627822] (-) TimerEvent: {}
+[11.728086] (-) TimerEvent: {}
+[11.828346] (-) TimerEvent: {}
+[11.928605] (-) TimerEvent: {}
+[12.028873] (-) TimerEvent: {}
+[12.129120] (-) TimerEvent: {}
+[12.229381] (-) TimerEvent: {}
+[12.329673] (-) TimerEvent: {}
+[12.429883] (-) TimerEvent: {}
+[12.530054] (-) TimerEvent: {}
+[12.630300] (-) TimerEvent: {}
+[12.730516] (-) TimerEvent: {}
+[12.830755] (-) TimerEvent: {}
+[12.931009] (-) TimerEvent: {}
+[13.031224] (-) TimerEvent: {}
+[13.131388] (-) TimerEvent: {}
+[13.231566] (-) TimerEvent: {}
+[13.331777] (-) TimerEvent: {}
+[13.432016] (-) TimerEvent: {}
+[13.532254] (-) TimerEvent: {}
+[13.632461] (-) TimerEvent: {}
+[13.732668] (-) TimerEvent: {}
+[13.832867] (-) TimerEvent: {}
+[13.933076] (-) TimerEvent: {}
+[14.033321] (-) TimerEvent: {}
+[14.133573] (-) TimerEvent: {}
+[14.233801] (-) TimerEvent: {}
+[14.334035] (-) TimerEvent: {}
+[14.434258] (-) TimerEvent: {}
+[14.534467] (-) TimerEvent: {}
+[14.634696] (-) TimerEvent: {}
+[14.734940] (-) TimerEvent: {}
+[14.835175] (-) TimerEvent: {}
+[14.935379] (-) TimerEvent: {}
+[15.035608] (-) TimerEvent: {}
+[15.135937] (-) TimerEvent: {}
+[15.236339] (-) TimerEvent: {}
+[15.336734] (-) TimerEvent: {}
+[15.436985] (-) TimerEvent: {}
+[15.537217] (-) TimerEvent: {}
+[15.637475] (-) TimerEvent: {}
+[15.737718] (-) TimerEvent: {}
+[15.837916] (-) TimerEvent: {}
+[15.938074] (-) TimerEvent: {}
+[16.038305] (-) TimerEvent: {}
+[16.138503] (-) TimerEvent: {}
+[16.238717] (-) TimerEvent: {}
+[16.338931] (-) TimerEvent: {}
+[16.439154] (-) TimerEvent: {}
+[16.539398] (-) TimerEvent: {}
+[16.639655] (-) TimerEvent: {}
+[16.739882] (-) TimerEvent: {}
+[16.840081] (-) TimerEvent: {}
+[16.940200] (-) TimerEvent: {}
+[17.040308] (-) TimerEvent: {}
+[17.140458] (-) TimerEvent: {}
+[17.240703] (-) TimerEvent: {}
+[17.340895] (-) TimerEvent: {}
+[17.441030] (-) TimerEvent: {}
+[17.541144] (-) TimerEvent: {}
+[17.641256] (-) TimerEvent: {}
+[17.741408] (-) TimerEvent: {}
+[17.841651] (-) TimerEvent: {}
+[17.941846] (-) TimerEvent: {}
+[18.041983] (-) TimerEvent: {}
+[18.142107] (-) TimerEvent: {}
+[18.242217] (-) TimerEvent: {}
+[18.342369] (-) TimerEvent: {}
+[18.442618] (-) TimerEvent: {}
+[18.542815] (-) TimerEvent: {}
+[18.642921] (-) TimerEvent: {}
+[18.743061] (-) TimerEvent: {}
+[18.843321] (-) TimerEvent: {}
+[18.943705] (-) TimerEvent: {}
+[19.044044] (-) TimerEvent: {}
+[19.144406] (-) TimerEvent: {}
+[19.244801] (-) TimerEvent: {}
+[19.345098] (-) TimerEvent: {}
+[19.445396] (-) TimerEvent: {}
+[19.545759] (-) TimerEvent: {}
+[19.646140] (-) TimerEvent: {}
+[19.746596] (-) TimerEvent: {}
+[19.846993] (-) TimerEvent: {}
+[19.947326] (-) TimerEvent: {}
+[20.047598] (-) TimerEvent: {}
+[20.147771] (-) TimerEvent: {}
+[20.247988] (-) TimerEvent: {}
+[20.348305] (-) TimerEvent: {}
+[20.448583] (-) TimerEvent: {}
+[20.548760] (-) TimerEvent: {}
+[20.648928] (-) TimerEvent: {}
+[20.749141] (-) TimerEvent: {}
+[20.849410] (-) TimerEvent: {}
+[20.949675] (-) TimerEvent: {}
+[21.050042] (-) TimerEvent: {}
+[21.150423] (-) TimerEvent: {}
+[21.250842] (-) TimerEvent: {}
+[21.351257] (-) TimerEvent: {}
+[21.451627] (-) TimerEvent: {}
+[21.551945] (-) TimerEvent: {}
+[21.652280] (-) TimerEvent: {}
+[21.752601] (-) TimerEvent: {}
+[21.852924] (-) TimerEvent: {}
+[21.953313] (-) TimerEvent: {}
+[22.053712] (-) TimerEvent: {}
+[22.154103] (-) TimerEvent: {}
+[22.254468] (-) TimerEvent: {}
+[22.354775] (-) TimerEvent: {}
+[22.455048] (-) TimerEvent: {}
+[22.555317] (-) TimerEvent: {}
+[22.655534] (-) TimerEvent: {}
+[22.755741] (-) TimerEvent: {}
+[22.856019] (-) TimerEvent: {}
+[22.956255] (-) TimerEvent: {}
+[23.056403] (-) TimerEvent: {}
+[23.156585] (-) TimerEvent: {}
+[23.256804] (-) TimerEvent: {}
+[23.357036] (-) TimerEvent: {}
+[23.457271] (-) TimerEvent: {}
+[23.557490] (-) TimerEvent: {}
+[23.657738] (-) TimerEvent: {}
+[23.757998] (-) TimerEvent: {}
+[23.858226] (-) TimerEvent: {}
+[23.958471] (-) TimerEvent: {}
+[24.058733] (-) TimerEvent: {}
+[24.158973] (-) TimerEvent: {}
+[24.259203] (-) TimerEvent: {}
+[24.359440] (-) TimerEvent: {}
+[24.459668] (-) TimerEvent: {}
+[24.559892] (-) TimerEvent: {}
+[24.660144] (-) TimerEvent: {}
+[24.760391] (-) TimerEvent: {}
+[24.860657] (-) TimerEvent: {}
+[24.960900] (-) TimerEvent: {}
+[25.061136] (-) TimerEvent: {}
+[25.161390] (-) TimerEvent: {}
+[25.261621] (-) TimerEvent: {}
+[25.359987] (g1_motion) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable g1_motion_executor\x1b[0m\n'}
+[25.361673] (-) TimerEvent: {}
+[25.461857] (-) TimerEvent: {}
+[25.562105] (-) TimerEvent: {}
+[25.662350] (-) TimerEvent: {}
+[25.686716] (g1_motion) StdoutLine: {'line': b'[100%] Built target g1_motion_executor\n'}
+[25.692004] (g1_motion) CommandEnded: {'returncode': 0}
+[25.692598] (g1_motion) JobProgress: {'identifier': 'g1_motion', 'progress': 'install'}
+[25.760495] (g1_motion) Command: {'cmd': ['/home/ntu/.local/bin/cmake', '--install', '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion'], 'cwd': '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SVGA_VGPU10', '0'), ('USER', 'ntu'), ('LC_TIME', 'en_SG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ntu'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('CYCLONEDDS_URI', '<CycloneDDS><Domain><General><Interfaces>\n                            <NetworkInterface name="eno1" priority="default" multicast="default" />\n                        </Interfaces></General></Domain></CycloneDDS>'), ('OLDPWD', '/home/ntu/g1ws/unitree_ros2/g1duarm'), ('TERM_PROGRAM_VERSION', '1.108.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1258'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1488'), ('BUNDLED_DEBUGPY_PATH', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '1388470'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/trac_ik/install:/home/ntu/g1ros2_ws/install:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install:/home/ntu/g1ws/unitree_ros2/g1duarm/install:/home/ntu/g1ws/unitree_ros2/example/install:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ntu'), ('JOURNAL_STREAM', '8:21742'), ('_', '/home/ntu/.local/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin:/usr/local/bin:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/ntu/.local/bin:/usr/local/bin:/home/ntu/miniconda3/condabin:/opt/ros/humble/bin:/home/ntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ntu-MIC-770V3W:@/tmp/.ICE-unix/1458,unix/ntu-MIC-770V3W:/tmp/.ICE-unix/1458'), ('INVOCATION_ID', 'b13e6bcf64b246d2bee609ca745c0134'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_SG.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('G1_RESOURCE_DIR', '/home/ntu/g1ws/unitree_ros2/example/src/resource/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-210bbbc0a88378d8.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/ntu/.config/Code/User/workspaceStorage/c57e3a29732253fd9f0225da7d7c0783/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_SG.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.YCSGK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-69002a6062.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_thirdparty:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_assets:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_description:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ros2_ws/install/active_vision_pkg:/home/ntu/g1ros2_ws/install/active_vision_interfaces:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/ntu/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_SG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_SG.UTF-8'), ('UNITREE_SDK_CONFIG_DIR', '/home/ntu/g1ws/unitree_ros2/example/src/resource/'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/ntu/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages:/home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages:/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_SG.UTF-8'), ('LC_PAPER', 'en_SG.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_thirdparty:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_assets:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_description:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_interfaces:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble')]), 'shell': False}
+[25.762404] (-) TimerEvent: {}
+[25.827609] (g1_motion) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[25.827790] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/g1_motion_controlros\n'}
+[25.827894] (g1_motion) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/g1_motion_executor\n'}
+[25.829940] (g1_motion) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/g1_motion_executor" to ""\n'}
+[25.830006] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/libg1_motion_executor_lib.a\n'}
+[25.830056] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/test_ik_functions\n'}
+[25.830212] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/test_planmotion_init\n'}
+[25.830294] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include\n'}
+[25.830365] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/common\n'}
+[25.830411] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion\n'}
+[25.830448] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/utils\n'}
+[25.830483] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/control\n'}
+[25.830543] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/control/g1_motion_controlros.hpp\n'}
+[25.830640] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor\n'}
+[25.830709] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/ik_joints_holder.hpp\n'}
+[25.830751] (g1_motion) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/g1_motion_executor.hpp\n'}
+[25.830790] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/place_module.hpp\n'}
+[25.830852] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/ik_kinematic_functions.hpp\n'}
+[25.830907] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/trajectory_holders.hpp\n'}
+[25.830941] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/semantic_modules.hpp\n'}
+[25.830976] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/grasp_module.hpp\n'}
+[25.831015] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/motor_crc_hg.h\n'}
+[25.831049] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/config\n'}
+[25.831083] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/config/g1_motion_executor_config.yaml\n'}
+[25.831123] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/config/g1_motion_planner_config.yaml\n'}
+[25.831156] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/config/g1_joint_config.yaml\n'}
+[25.831190] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/launch\n'}
+[25.831224] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/launch/test_ik.launch.py\n'}
+[25.831278] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/launch/test_planmotion_init.launch.py\n'}
+[25.831310] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/ament_index/resource_index/package_run_dependencies/g1_motion\n'}
+[25.831343] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/ament_index/resource_index/parent_prefix_path/g1_motion\n'}
+[25.831374] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/environment/ament_prefix_path.sh\n'}
+[25.831404] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/environment/ament_prefix_path.dsv\n'}
+[25.831434] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/environment/path.sh\n'}
+[25.831464] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/environment/path.dsv\n'}
+[25.831499] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/local_setup.bash\n'}
+[25.831532] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/local_setup.sh\n'}
+[25.831572] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/local_setup.zsh\n'}
+[25.831604] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/local_setup.dsv\n'}
+[25.831636] (g1_motion) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/package.dsv\n'}
+[25.831668] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/ament_index/resource_index/packages/g1_motion\n'}
+[25.831700] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/cmake/g1_motionConfig.cmake\n'}
+[25.831732] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/cmake/g1_motionConfig-version.cmake\n'}
+[25.831763] (g1_motion) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/package.xml\n'}
+[25.832480] (g1_motion) CommandEnded: {'returncode': 0}
+[25.844673] (g1_motion) JobEnded: {'identifier': 'g1_motion', 'rc': 0}
+[25.845230] (g1_startup) JobStarted: {'identifier': 'g1_startup'}
+[25.862469] (-) TimerEvent: {}
+[25.962592] (-) TimerEvent: {}
+[26.062806] (-) TimerEvent: {}
+[26.163004] (-) TimerEvent: {}
+[26.263176] (-) TimerEvent: {}
+[26.363397] (-) TimerEvent: {}
+[26.463624] (-) TimerEvent: {}
+[26.563846] (-) TimerEvent: {}
+[26.664064] (-) TimerEvent: {}
+[26.707012] (g1_startup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/g1_startup', 'build', '--build-base', '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/build', 'install', '--record', '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_startup/g1_startup', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'SVGA_VGPU10': '0', 'USER': 'ntu', 'LC_TIME': 'en_SG.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/home/ntu/g1ros2_ws/install/active_vision_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/ntu', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '0', 'CYCLONEDDS_URI': '<CycloneDDS><Domain><General><Interfaces>\n                            <NetworkInterface name="eno1" priority="default" multicast="default" />\n                        </Interfaces></General></Domain></CycloneDDS>', 'OLDPWD': '/home/ntu/g1ws/unitree_ros2/g1duarm', 'TERM_PROGRAM_VERSION': '1.108.2', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'en_SG.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '1258', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '1488', 'BUNDLED_DEBUGPY_PATH': '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '1388470', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ntu/g1ws/unitree_ros2/trac_ik/install:/home/ntu/g1ros2_ws/install:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install:/home/ntu/g1ws/unitree_ros2/g1duarm/install:/home/ntu/g1ws/unitree_ros2/example/install:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ntu', 'JOURNAL_STREAM': '8:21742', '_': '/home/ntu/.local/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio/lib/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl/lib/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ntu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'HISTCONTROL': 'ignorespace', 'PATH': '/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin:/usr/local/bin:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/home/ntu/.local/bin:/usr/local/bin:/home/ntu/miniconda3/condabin:/opt/ros/humble/bin:/home/ntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/ntu-MIC-770V3W:@/tmp/.ICE-unix/1458,unix/ntu-MIC-770V3W:/tmp/.ICE-unix/1458', 'INVOCATION_ID': 'b13e6bcf64b246d2bee609ca745c0134', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_SG.UTF-8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'G1_RESOURCE_DIR': '/home/ntu/g1ws/unitree_ros2/example/src/resource/', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-210bbbc0a88378d8.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/ntu/.config/Code/User/workspaceStorage/c57e3a29732253fd9f0225da7d7c0783/ms-python.python/pythonrc.py', 'LC_TELEPHONE': 'en_SG.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.YCSGK3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-69002a6062.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_thirdparty:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_assets:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_description:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ros2_ws/install/active_vision_pkg:/home/ntu/g1ros2_ws/install/active_vision_interfaces:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/ntu/miniconda3/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'en_SG.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_SG.UTF-8', 'UNITREE_SDK_CONFIG_DIR': '/home/ntu/g1ws/unitree_ros2/example/src/resource/', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'en_SG.UTF-8', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup', 'QT_QPA_PLATFORM': 'xcb', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/ntu/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages:/home/ntu/g1ros2_ws/install/active_vision_pkg/lib/python3.10/site-packages:/home/ntu/g1ros2_ws/install/active_vision_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'en_SG.UTF-8', 'LC_PAPER': 'en_SG.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_description:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot_ros:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_g1_legged_robot:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_centroidal_model:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_pinocchio_interface:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/pinocchio:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_sqp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ros_interfaces:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_tools:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ipm:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_ddp:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpipm_catkin:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_qp_solver:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_mpc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_oc:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_core:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_thirdparty:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_robotic_assets:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/ocs2_msgs:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/hpp-fcl:/home/ntu/g1ws/unitree_ros2/ocs2_ros2/install/blasfeo_catkin:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_interfaces'}, 'shell': False}
+[26.764158] (-) TimerEvent: {}
+[26.864374] (-) TimerEvent: {}
+[26.964595] (-) TimerEvent: {}
+[27.064825] (-) TimerEvent: {}
+[27.095576] (g1_startup) StdoutLine: {'line': b'running egg_info\n'}
+[27.110810] (g1_startup) StdoutLine: {'line': b'writing ../../../build/g1_startup/g1_startup.egg-info/PKG-INFO\n'}
+[27.110972] (g1_startup) StdoutLine: {'line': b'writing dependency_links to ../../../build/g1_startup/g1_startup.egg-info/dependency_links.txt\n'}
+[27.111107] (g1_startup) StdoutLine: {'line': b'writing requirements to ../../../build/g1_startup/g1_startup.egg-info/requires.txt\n'}
+[27.111166] (g1_startup) StdoutLine: {'line': b'writing top-level names to ../../../build/g1_startup/g1_startup.egg-info/top_level.txt\n'}
+[27.141409] (g1_startup) StdoutLine: {'line': b"reading manifest file '../../../build/g1_startup/g1_startup.egg-info/SOURCES.txt'\n"}
+[27.142112] (g1_startup) StdoutLine: {'line': b"writing manifest file '../../../build/g1_startup/g1_startup.egg-info/SOURCES.txt'\n"}
+[27.142194] (g1_startup) StdoutLine: {'line': b'running build\n'}
+[27.142255] (g1_startup) StdoutLine: {'line': b'running build_py\n'}
+[27.142391] (g1_startup) StdoutLine: {'line': b'running install\n'}
+[27.146924] (g1_startup) StdoutLine: {'line': b'running install_lib\n'}
+[27.162121] (g1_startup) StdoutLine: {'line': b'running install_data\n'}
+[27.162302] (g1_startup) StdoutLine: {'line': b'copying config/pilz_cartesian_limits.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config\n'}
+[27.162458] (g1_startup) StdoutLine: {'line': b'running install_egg_info\n'}
+[27.164875] (-) TimerEvent: {}
+[27.178437] (g1_startup) StdoutLine: {'line': b"removing '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1_startup-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[27.178606] (g1_startup) StdoutLine: {'line': b'Copying ../../../build/g1_startup/g1_startup.egg-info to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1_startup-0.0.0-py3.10.egg-info\n'}
+[27.179005] (g1_startup) StdoutLine: {'line': b'running install_scripts\n'}
+[27.239425] (g1_startup) StdoutLine: {'line': b"writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/install.log'\n"}
+[27.265006] (-) TimerEvent: {}
+[27.288448] (g1_startup) CommandEnded: {'returncode': 0}
+[27.298161] (g1_startup) JobEnded: {'identifier': 'g1_startup', 'rc': 0}
+[27.298989] (-) EventReactorShutdown: {}

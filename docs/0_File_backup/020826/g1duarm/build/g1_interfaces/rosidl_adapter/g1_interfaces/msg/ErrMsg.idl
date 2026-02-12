@@ -1,0 +1,14 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/ErrMsg.msg
+// generated code does not contain a copyright notice
+
+
+module g1_interfaces {
+  module msg {
+    struct ErrMsg {
+      int32 err_code;
+
+      string err_msg;
+    };
+  };
+};

@@ -1,0 +1,116 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/ObjectIKSorted.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ActionComp.idl"
+#include "g1_interfaces/msg/ActionInfo.idl"
+#include "g1_interfaces/msg/IKJointsComp.idl"
+#include "g1_interfaces/msg/ObjectInfo.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "ObjectIKSorted: IK 排序结果" "\n"
+      "对应文档 0.6: object_iKSorted<success, object_INFO, action_COMP, q_sol_id, Cost_IK>" "\n"
+      "Executor 返回的 IK 解及代价排序")
+    struct ObjectIKSorted {
+      boolean ik_success;
+
+      @verbatim (language="comment", text=
+        "目标信息")
+      g1_interfaces::msg::ObjectInfo object_info;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      @verbatim (language="comment", text=
+        "添加：文档要求的 action_COMP")
+      g1_interfaces::msg::ActionComp action_comp;
+
+      @verbatim (language="comment", text=
+        "IK 解 ID" "\n"
+        "IK 解的 ID")
+      int32 q_sol_id;
+
+      @verbatim (language="comment", text=
+        "===== Grasp 部分 =====" "\n"
+        "选中的 grasp 组合 (从 4 种组合中选出 cost 最小的)" "\n"
+        "选中的 target 变体: \"original\" or \"symmetric\"")
+      string grasp_target_variant;
+
+      @verbatim (language="comment", text=
+        "选中的 offset 变体: \"original\" or \"symmetric\"")
+      string grasp_offset_variant;
+
+      @verbatim (language="comment", text=
+        "grasp target 位姿的关节角")
+      sequence<double> q_grasp_target;
+
+      @verbatim (language="comment", text=
+        "grasp offset 位姿的关节角")
+      sequence<double> q_grasp_offset;
+
+      @verbatim (language="comment", text=
+        "grasp target IK 代价")
+      g1_interfaces::msg::IKJointsComp ik_grasp_target_comp;
+
+      @verbatim (language="comment", text=
+        "grasp offset IK 代价")
+      g1_interfaces::msg::IKJointsComp ik_grasp_offset_comp;
+
+      @verbatim (language="comment", text=
+        "grasp 部分总代价 (target + offset)")
+      double grasp_total_cost;
+
+      @verbatim (language="comment", text=
+        "===== Place 部分 =====" "\n"
+        "V3.5: 选中的 place 组合 (从 2 种组合中选出 cost 最小的)" "\n"
+        "选中的 target 变体: \"original\" or \"symmetric\"")
+      string place_target_variant;
+
+      @verbatim (language="comment", text=
+        "选中的 offset 变体: \"original\" or \"symmetric\"")
+      string place_offset_variant;
+
+      @verbatim (language="comment", text=
+        "place target 位姿的关节角")
+      sequence<double> q_place_target;
+
+      @verbatim (language="comment", text=
+        "place offset 位姿的关节角")
+      sequence<double> q_place_offset;
+
+      @verbatim (language="comment", text=
+        "place target IK 代价")
+      g1_interfaces::msg::IKJointsComp ik_place_target_comp;
+
+      @verbatim (language="comment", text=
+        "place offset IK 代价")
+      g1_interfaces::msg::IKJointsComp ik_place_offset_comp;
+
+      @verbatim (language="comment", text=
+        "place 部分总代价 (target + offset)")
+      double place_total_cost;
+
+      @verbatim (language="comment", text=
+        "===== 兼容旧接口 (deprecated, 保留用于过渡) =====" "\n"
+        "deprecated: 使用 q_grasp_offset")
+      sequence<double> q_offset;
+
+      @verbatim (language="comment", text=
+        "deprecated: 使用 q_grasp_target")
+      sequence<double> q_target;
+
+      @verbatim (language="comment", text=
+        "deprecated: 使用 ik_grasp_offset_comp")
+      g1_interfaces::msg::IKJointsComp ik_offset_comp;
+
+      @verbatim (language="comment", text=
+        "deprecated: 使用 ik_grasp_target_comp")
+      g1_interfaces::msg::IKJointsComp ik_target_comp;
+
+      @verbatim (language="comment", text=
+        "排序代价 (grasp + place 总代价)")
+      double sort_cost;
+    };
+  };
+};

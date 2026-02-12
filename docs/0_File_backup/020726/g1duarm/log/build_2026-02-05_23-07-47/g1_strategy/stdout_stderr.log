@@ -1,0 +1,28 @@
+running develop
+running egg_info
+creating g1_strategy.egg-info
+writing g1_strategy.egg-info/PKG-INFO
+writing dependency_links to g1_strategy.egg-info/dependency_links.txt
+writing entry points to g1_strategy.egg-info/entry_points.txt
+writing requirements to g1_strategy.egg-info/requires.txt
+writing top-level names to g1_strategy.egg-info/top_level.txt
+writing manifest file 'g1_strategy.egg-info/SOURCES.txt'
+reading manifest file 'g1_strategy.egg-info/SOURCES.txt'
+writing manifest file 'g1_strategy.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1-strategy.egg-link (link to .)
+Installing g1_strategy_interface script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/g1_strategy
+Installing g1_strategy_task script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/g1_strategy
+
+Installed /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy
+running symlink_data
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/ament_index
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/ament_index/resource_index
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/ament_index/resource_index/packages
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/resource/g1_strategy -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/ament_index/resource_index/packages
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/package.xml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy/launch
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/launch/g1_strategy.launch.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy/launch
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/config/graspSpots_test.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/config/placeSpots.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/share/g1_strategy/config

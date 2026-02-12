@@ -1,0 +1,83 @@
+header:
+  stamp:
+    sec: 1770643358
+    nanosec: 675953224
+  frame_id: torso_link
+detections:
+- object_id: 4
+  object_name: qianzi
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770643358
+      nanosec: 675953224
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.38176906189704546
+      y: 0.11830136057159496
+      z: -0.04336827774575869
+    orientation:
+      x: 0.5653379631358297
+      y: 0.8248593743405181
+      z: 0.0
+      w: 0.0
+  confidence: 0.9523340463638306
+- object_id: 4
+  object_name: qianzi
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770643358
+      nanosec: 675953224
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.41273872969971964
+      y: -0.1630641778631027
+      z: -0.03835876611057293
+    orientation:
+      x: -0.411928279312997
+      y: 0.911216271091684
+      z: 0.0
+      w: 0.0
+  confidence: 0.9273195862770081
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770643358
+      nanosec: 675953224
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.28725656572371133
+      y: 0.10564675036934343
+      z: -0.03965589170965711
+    orientation:
+      x: -0.47785269371081174
+      y: 0.8784399826472614
+      z: 0.0
+      w: 0.0
+  confidence: 0.919900119304657
+- object_id: 2
+  object_name: lagou
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770643358
+      nanosec: 675953224
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.324256988011324
+      y: -0.11867535211521213
+      z: -0.03998142820489864
+    orientation:
+      x: -0.5515422646206276
+      y: 0.8341469476879656
+      z: 0.0
+      w: 0.0
+  confidence: 0.6643227934837341
+

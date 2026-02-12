@@ -1,0 +1,117 @@
+[0.287s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/opt/ros/foxy:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp
+[0.397s] -- The CXX compiler identification is GNU 11.4.0
+[0.403s] -- Detecting CXX compiler ABI info
+[0.471s] -- Detecting CXX compiler ABI info - done
+[0.484s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.484s] -- Detecting CXX compile features
+[0.485s] -- Detecting CXX compile features - done
+[0.503s] -- Found controller_manager: 2.52.0 (/opt/ros/humble/share/controller_manager/cmake)
+[0.513s] [33mCMake Warning (dev) at /opt/ros/foxy/share/ament_cmake_core/cmake/core/python.cmake:22 (find_package):
+[0.513s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[0.513s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[0.513s]   the cmake_policy command to set the policy and suppress this warning.
+[0.513s] 
+[0.513s] Call Stack (most recent call first):
+[0.513s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/all.cmake:53 (include)
+[0.513s]   /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_core-extras.cmake:17 (include)
+[0.513s]   /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+[0.513s]   /opt/ros/humble/share/controller_manager/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)
+[0.514s]   /opt/ros/humble/share/controller_manager/cmake/controller_managerConfig.cmake:41 (include)
+[0.514s]   CMakeLists.txt:22 (find_package)
+[0.514s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.514s] [0m
+[0.536s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3")
+[0.536s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.866s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.876s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.892s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.919s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.948s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.603s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.610s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/share/rmw_cyclonedds_cpp/cmake)
+[1.662s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.681s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.753s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.753s] -- Found Threads: TRUE
+[2.042s] -- Found unitree_hg: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/share/unitree_hg/cmake)
+[2.146s] -- Configuring done (1.8s)
+[2.156s] -- Generating done (0.0s)
+[2.158s] -- Build files have been written to: /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp
+[2.164s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/opt/ros/foxy:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp
+[2.165s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/opt/ros/foxy:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp -- -j32 -l32
+[2.251s] [ 33%] [32mBuilding CXX object CMakeFiles/g1_control_cpp.dir/src/g1_arm_sdk.cpp.o[0m
+[2.252s] [ 66%] [32mBuilding CXX object CMakeFiles/g1_control_cpp.dir/src/motor_crc_hg.cpp.o[0m
+[3.657s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn g1_control_cpp::G1ArmSDK::on_configure(const rclcpp_lifecycle::State&)[m[K’:
+[3.658s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:81:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.658s]    81 | hardware_interface::CallbackReturn G1ArmSDK::on_configure([01;35m[Kconst rclcpp_lifecycle::State & previous_state[m[K)
+[3.658s]       |                                                           [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[3.662s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn g1_control_cpp::G1ArmSDK::on_activate(const rclcpp_lifecycle::State&)[m[K’:
+[3.662s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:126:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<hardware_interface::ComponentInfo>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[3.662s]   126 |   for (int j=0; [01;35m[Kj<info_.joints.size()[m[K; ++j) {
+[3.662s]       |                 [01;35m[K~^~~~~~~~~~~~~~~~~~~~[m[K
+[3.662s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[3.662s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[3.662s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.662s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:40[m[K,
+[3.662s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/include/g1_control_cpp/g1_arm_sdk.hpp:13[m[K,
+[3.662s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:1[m[K:
+[3.662s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:134:32:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%ld[m[K’ expects argument of type ‘[01m[Klong int[m[K’, but argument 5 has type ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[3.662s]   134 |     RCLCPP_DEBUG(get_logger(), [01;35m[K"hw_commands_[%ld]: %f"[m[K, [32m[Kj[m[K, hw_commands_[j]);
+[3.662s]       |                                [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+[3.662s]       |                                                         [32m[K|[m[K
+[3.662s]       |                                                         [32m[Kint[m[K
+[3.662s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:134:48:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[3.662s]   134 |     RCLCPP_DEBUG(get_logger(), "hw_commands_[[01;36m[K%ld[m[K]: %f", j, hw_commands_[j]);
+[3.662s]       |                                              [01;36m[K~~^[m[K
+[3.662s]       |                                                [01;36m[K|[m[K
+[3.662s]       |                                                [01;36m[Klong int[m[K
+[3.662s]       |                                              [32m[K%d[m[K
+[3.665s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type g1_control_cpp::G1ArmSDK::read(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[3.665s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:191:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<hardware_interface::ComponentInfo>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[3.665s]   191 |   for (int j=0u; [01;35m[Kj<info_.joints.size()[m[K; j++) {
+[3.665s]       |                  [01;35m[K~^~~~~~~~~~~~~~~~~~~~[m[K
+[3.666s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:171:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kperiod[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.666s]   171 | return_type G1ArmSDK::read(const rclcpp::Time & /*time*/, [01;35m[Kconst rclcpp::Duration & period[m[K)
+[3.666s]       |                                                           [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[3.666s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type g1_control_cpp::G1ArmSDK::write(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[3.666s] [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:214:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<hardware_interface::ComponentInfo>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[3.666s]   214 |   for (int j=0; [01;35m[Kj<info_.joints.size()[m[K; ++j) {
+[3.666s]       |                 [01;35m[K~^~~~~~~~~~~~~~~~~~~~[m[K
+[7.733s] [100%] [32m[1mLinking CXX shared library libg1_control_cpp.so[0m
+[8.031s] [100%] Built target g1_control_cpp
+[8.036s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/opt/ros/foxy:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp -- -j32 -l32
+[8.037s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/opt/ros/foxy:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp
+[8.095s] -- Install configuration: ""
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/g1_control_cpp.xml
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/common
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/common/motor_crc_hg.h
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/g1_control_cpp
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/g1_control_cpp/g1_arm_sdk.hpp
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/launch
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/launch/g1_control.launch.py
+[8.095s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/lib/libg1_control_cpp.so
+[8.100s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/lib/libg1_control_cpp.so" to ""
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/library_path.sh
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/library_path.dsv
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/package_run_dependencies/g1_control_cpp
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/parent_prefix_path/g1_control_cpp
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/ament_prefix_path.sh
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/ament_prefix_path.dsv
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/path.sh
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/path.dsv
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.bash
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.sh
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.zsh
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.dsv
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/package.dsv
+[8.100s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/packages/g1_control_cpp
+[8.101s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/g1_control_cpp
+[8.101s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/export_g1_control_cppExport.cmake
+[8.101s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/export_g1_control_cppExport-noconfig.cmake
+[8.101s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/ament_cmake_export_targets-extras.cmake
+[8.101s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.101s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/g1_control_cppConfig.cmake
+[8.101s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/g1_control_cppConfig-version.cmake
+[8.101s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/package.xml
+[8.102s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/opt/ros/foxy:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp

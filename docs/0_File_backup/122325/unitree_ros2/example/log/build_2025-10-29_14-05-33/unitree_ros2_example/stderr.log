@@ -1,0 +1,54 @@
+[31mCMake Error at CMakeLists.txt:77 (add_executable):
+  Cannot find source file:
+
+    src/b2w/b2w_sport_client.cpp
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+
+[0m
+[31mCMake Error at CMakeLists.txt:80 (add_executable):
+  Cannot find source file:
+
+    src/b2w/b2w_stand_example.cpp
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+
+[0m
+[31mCMake Error at CMakeLists.txt:83 (add_executable):
+  Cannot find source file:
+
+    src/b2/b2_stand_example.cpp
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+
+[0m
+[31mCMake Error at CMakeLists.txt:86 (add_executable):
+  Cannot find source file:
+
+    src/b2/b2_sport_client.cpp
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+
+[0m
+[31mCMake Error at CMakeLists.txt:77 (add_executable):
+  No SOURCES given to target: b2w_sport_client
+
+[0m
+[31mCMake Error at CMakeLists.txt:80 (add_executable):
+  No SOURCES given to target: b2w_stand_example
+
+[0m
+[31mCMake Error at CMakeLists.txt:83 (add_executable):
+  No SOURCES given to target: b2_stand_example
+
+[0m
+[31mCMake Error at CMakeLists.txt:86 (add_executable):
+  No SOURCES given to target: b2_sport_client
+
+[0m
+[0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+gmake: *** [Makefile:1075: cmake_check_build_system] Error 1

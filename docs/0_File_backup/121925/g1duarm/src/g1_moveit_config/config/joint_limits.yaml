@@ -1,0 +1,144 @@
+# joint_limits.yaml allows the dynamics properties specified in the URDF to be overwritten or augmented as needed
+
+# Increased scaling factors for smoother motion
+# You can always specify higher scaling factors (<= 1.0) in your motion requests.
+default_velocity_scaling_factor: 0.2  # 降低到20%（更保守，避免跳脱）
+default_acceleration_scaling_factor: 0.2  # 降低到20%
+
+# Specific joint properties can be changed with the keys [max_position, min_position, max_velocity, max_acceleration]
+# Joint limits can be turned off with [has_velocity_limits, has_acceleration_limits]
+joint_limits:
+  left_elbow_joint:
+    has_position_limits: true
+    max_position: 0.0
+    min_position: -0.785398
+    has_velocity_limits: true
+    max_velocity: 3.0  # 降低到3 rad/s (约172°/s)
+    has_acceleration_limits: true  # 启用加速度限制（关键！）
+    max_acceleration: 1.0  # 8 rad/s² (约458°/s²)
+  left_shoulder_pitch_joint:
+    has_position_limits: true
+    max_position: 0.6
+    min_position: -0.785398
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 1.0
+  left_shoulder_roll_joint:
+    has_position_limits: true
+    max_position: 0.5
+    min_position: -0.2
+    has_velocity_limits: true
+    max_velocity: 1.0
+    has_acceleration_limits: true
+    max_acceleration: 1.0
+  left_shoulder_yaw_joint:
+    has_position_limits: true
+    max_position: 1.5708
+    min_position: -1.5708
+    has_velocity_limits: true
+    max_velocity: 1.0
+    has_acceleration_limits: true
+    max_acceleration: 1.0
+  # 左臂手腕关节限制
+  left_wrist_pitch_joint:
+    has_velocity_limits: true
+    max_velocity: 8  # 腕关节更慢
+    has_acceleration_limits: true
+    max_acceleration: 2.0
+    has_effort_limits: true
+    max_effort: 25.0
+  left_wrist_roll_joint:
+    has_velocity_limits: true
+    max_velocity: 8.0
+    has_acceleration_limits: true
+    max_acceleration: 2.0
+    has_effort_limits: true
+    max_effort: 25.0
+  left_wrist_yaw_joint:
+    has_velocity_limits: true
+    max_velocity: 8.0
+    has_acceleration_limits: true
+    max_acceleration: 5.0
+    has_effort_limits: true
+    max_effort: 25.0
+  L_gripper_joint_arm:
+    has_velocity_limits: true
+    max_velocity: 1.0
+    has_acceleration_limits: false
+    max_acceleration: 0.0
+  
+  # 右臂关节限制
+  right_elbow_joint:
+    has_position_limits: true
+    min_position: -0.785398  # -45度
+    max_position: 1.5708     # 90度
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_shoulder_pitch_joint:
+    has_position_limits: true
+    min_position: -0.6       # -34度
+    max_position: 1.5708     # 90度
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_shoulder_roll_joint:
+    has_position_limits: true
+    min_position: -0.785398  # -45度
+    max_position: 1.5708     # 90度
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_shoulder_yaw_joint:
+    has_position_limits: true
+    min_position: -0.523599  # -30度
+    max_position: 0.523599   # 30度
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_wrist_pitch_joint:
+    has_velocity_limits: true
+    max_velocity: 2.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+    has_effort_limits: true
+    max_effort: 25.0
+  right_wrist_roll_joint:
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+    has_effort_limits: true
+    max_effort: 25.0
+  right_wrist_yaw_joint:
+    has_velocity_limits: true
+    max_velocity: 2.0
+    has_acceleration_limits: true
+    max_acceleration: 6.0
+    has_effort_limits: true
+    max_effort: 25.0
+  R_gripper_joint_arm:
+    has_velocity_limits: true
+    max_velocity: 1.0
+    has_acceleration_limits: false
+    max_acceleration: 0.0
+  waist_pitch_joint:
+    has_velocity_limits: true
+    max_velocity: 2.0  # 腰部更慢，避免全身晃动
+    has_acceleration_limits: true
+    max_acceleration: 5.0
+  waist_roll_joint:
+    has_velocity_limits: true
+    max_velocity: 2.0
+    has_acceleration_limits: true
+    max_acceleration: 5.0
+  waist_yaw_joint:
+    has_velocity_limits: true
+    max_velocity: 2.0
+    has_acceleration_limits: true
+    max_acceleration: 5.0

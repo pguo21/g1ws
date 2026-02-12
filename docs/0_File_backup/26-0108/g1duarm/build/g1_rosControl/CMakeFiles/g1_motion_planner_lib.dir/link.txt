@@ -1,0 +1,2 @@
+/usr/bin/ar qc libg1_motion_planner_lib.a CMakeFiles/g1_motion_planner_lib.dir/src/g1_motion_planner.cpp.o
+/usr/bin/ranlib libg1_motion_planner_lib.a

@@ -1,0 +1,14 @@
+source /opt/ros/humble/setup.bash
+cd ~/g1ws/unitree_ros2
+source setup_g1.sh
+cd g1arm
+
+ros2 run g1comm g1_ankle_swing_example eno1
+ros2 run g1comm g1_driver_node eno1
+ros2 run g1comm g1_driver_node --ros-args -p network_interface:=eno1
+
+export CYCLONEDDS_URI=file:///home/ntu/g1ws/unitree_ros2/g1arm/src/cyclonedds.xml
+ros2 run g1comm g1_driver_node --ros-args -p network_interface:=eno1
+
+ros2 run g1_motionseq_cyc g1_motionseq_cyc --ros-args -p seq_filepath:=/src/g1traj/trajes/motion_test.seq
+

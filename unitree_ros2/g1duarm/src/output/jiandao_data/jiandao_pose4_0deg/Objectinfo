@@ -1,0 +1,111 @@
+
+PT1: jiandao_pose1
+header:
+  stamp:
+    sec: 1770638622
+    nanosec: 775393879
+  frame_id: torso_link
+detections:
+- object_id: 4
+  object_name: qianzi
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770638622
+      nanosec: 775393879
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3016575446471762
+      y: 0.16335040410777596
+      z: -0.045528048334667615
+    orientation:
+      x: -0.4211891220525629
+      y: 0.9069728350202068
+      z: 0.0
+      w: 0.0
+  confidence: 0.7637688517570496
+
+PT1: jiandao_pose2
+header:
+  stamp:
+    sec: 1770639075
+    nanosec: 506500384
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770639075
+      nanosec: 506500384
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3219078777075253
+      y: 0.14682071743509786
+      z: -0.043442192028059545
+    orientation:
+      x: -0.696175836217169
+      y: 0.7178713011865885
+      z: 0.0
+      w: 0.0
+  confidence: 0.7229613065719604
+  
+PT1: jiandao_pose3
+header:
+  stamp:
+    sec: 1770639217
+    nanosec: 977039751
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770639217
+      nanosec: 977039751
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3106660478396385
+      y: 0.14734306720272008
+      z: -0.04145368204842187
+    orientation:
+      x: -0.441410411348299
+      y: 0.8973053263818986
+      z: 0.0
+      w: 0.0
+  confidence: 0.926371693611145
+
+PT1: jiandao_pose4
+header:
+  stamp:
+    sec: 1770639621
+    nanosec: 79994034
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770639621
+      nanosec: 79994034
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3230918539091368
+      y: 0.16615492455129455
+      z: -0.043721750472895005
+    orientation:
+      x: 0.056630584094573805
+      y: 0.998395200782289
+      z: 0.0
+      w: 0.0
+  confidence: 0.5911228060722351
+
+
+

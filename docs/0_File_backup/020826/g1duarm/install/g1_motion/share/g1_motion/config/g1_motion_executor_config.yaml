@@ -1,0 +1,32 @@
+# ============================================================
+# G1 Motion Executor Configuration
+# 任务编排与执行模块配置
+# ============================================================
+
+g1_motion_executor:
+  ros__parameters:
+    # ========== 执行超时配置 (单位: 秒) ==========
+    execution:
+      default_timeout: 30.0
+      approach_timeout: 15.0
+      final_grasp_timeout: 10.0
+      home_timeout: 20.0
+      approach_wait_time: 3.0
+      trajectory_safety_margin: 0.5
+    
+    # ========== 重试策略 ==========
+    retry:
+      max_attempts: 3
+      retry_delay: 2.0
+    
+    # ========== Action Server 配置 ==========
+    action_servers:
+      left_arm: "/left_arm_controller/follow_joint_trajectory"
+      right_arm: "/right_arm_controller/follow_joint_trajectory"
+      connection_timeout: 5.0
+    
+    # ========== 状态监控 ==========
+    monitoring:
+      feedback_rate: 10.0
+      position_tolerance: 0.01
+      velocity_tolerance: 0.05

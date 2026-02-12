@@ -1,0 +1,3 @@
+conda activate tv
+python g1_armControl.py
+# G1调到develop model

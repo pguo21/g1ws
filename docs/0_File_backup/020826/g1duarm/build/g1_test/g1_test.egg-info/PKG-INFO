@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: g1-test
+Version: 1.0.0
+Summary: G1 System Integration Test Package
+Maintainer: G1 Team
+Maintainer-email: g1@test.com
+License: MIT

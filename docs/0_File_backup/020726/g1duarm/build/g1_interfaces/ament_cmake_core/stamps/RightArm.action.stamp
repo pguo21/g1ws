@@ -1,0 +1,21 @@
+# RightArm.action
+# Executor -> Controlros 右臂轨迹执行 Action
+# 对应文档 4. \RightArmAction
+
+# ============ Goal ============
+std_msgs/Header header
+ActionInfo action_info
+ActionComp action_comp
+TrajData traj_data
+---
+# ============ Result ============
+std_msgs/Header header
+ActionInfo action_info
+ActionComp action_comp
+ExecuteStatus execute_status
+---
+# ============ Feedback ============
+std_msgs/Header header
+ActionInfo action_info
+ActionComp action_comp
+TrajStatus traj_status

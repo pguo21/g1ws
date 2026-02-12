@@ -1,0 +1,21 @@
+[0.827s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_control_stag': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1_control_stag build --build-base /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build install --record /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/install.log --single-version-externally-managed install_data
+[1.120s] running egg_info
+[1.131s] writing ../../build/g1_control_stag/g1_control_stag.egg-info/PKG-INFO
+[1.131s] writing dependency_links to ../../build/g1_control_stag/g1_control_stag.egg-info/dependency_links.txt
+[1.132s] writing entry points to ../../build/g1_control_stag/g1_control_stag.egg-info/entry_points.txt
+[1.132s] writing requirements to ../../build/g1_control_stag/g1_control_stag.egg-info/requires.txt
+[1.132s] writing top-level names to ../../build/g1_control_stag/g1_control_stag.egg-info/top_level.txt
+[1.155s] reading manifest file '../../build/g1_control_stag/g1_control_stag.egg-info/SOURCES.txt'
+[1.156s] writing manifest file '../../build/g1_control_stag/g1_control_stag.egg-info/SOURCES.txt'
+[1.156s] running build
+[1.156s] running build_py
+[1.156s] running install
+[1.160s] running install_lib
+[1.172s] running install_data
+[1.172s] running install_egg_info
+[1.185s] removing '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages/g1_control_stag-0.0.0-py3.10.egg-info' (and everything under it)
+[1.185s] Copying ../../build/g1_control_stag/g1_control_stag.egg-info to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages/g1_control_stag-0.0.0-py3.10.egg-info
+[1.186s] running install_scripts
+[1.232s] Installing g1_control_stag script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/g1_control_stag
+[1.232s] writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/install.log'
+[1.257s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_control_stag' returned '0': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1_control_stag build --build-base /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build install --record /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/install.log --single-version-externally-managed install_data

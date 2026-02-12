@@ -1,0 +1,63 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from g1_interfaces/action/PlanMotion.action
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ActionComp.idl"
+#include "g1_interfaces/msg/ActionInfo.idl"
+#include "g1_interfaces/msg/ObjectIKSorted.idl"
+#include "g1_interfaces/msg/PlanMsg.idl"
+#include "g1_interfaces/msg/PlanOneInfo.idl"
+#include "g1_interfaces/msg/PlanStatus.idl"
+#include "g1_interfaces/msg/PlanTarget.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal (Task -> Executor)" "\n"
+      "对应文档: PlanMotionAction_Client_.goal(header, action_INFO, action_COMP, plan_target[])")
+    struct PlanMotion_Goal {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      sequence<g1_interfaces::msg::PlanTarget> plan_target;
+
+      @verbatim (language="comment", text=
+        "继承自interface layer" "\n"
+        "\"single\" - 单臂执行 (plan_target 包含1个物体)" "\n"
+        "\"multi\" - 双臂执行 (plan_target 包含2个物体，通过 arm 字段区分左/右臂)")
+      string arm_num;
+    };
+    @verbatim (language="comment", text=
+      "Result (Executor -> Task)" "\n"
+      "对应文档: object_iKSorted[], plan_Msg[], planINFO[]")
+    struct PlanMotion_Result {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      sequence<g1_interfaces::msg::ObjectIKSorted> object_ik_sorted;
+
+      sequence<g1_interfaces::msg::PlanMsg> plan_msg;
+
+      @verbatim (language="comment", text=
+        "规划结果的 planINFO (包含 traj_id 等索引信息)")
+      sequence<g1_interfaces::msg::PlanOneInfo> plan_info;
+    };
+    @verbatim (language="comment", text=
+      "Feedback (Executor -> Task)" "\n"
+      "对应文档: plan_Status")
+    struct PlanMotion_Feedback {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      g1_interfaces::msg::PlanStatus plan_status;
+    };
+  };
+};

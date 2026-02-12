@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/InterfaceOutput.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/GraspTarget.idl"
+#include "g1_interfaces/msg/PlaceTarget.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module msg {
+    struct InterfaceOutput {
+      std_msgs::msg::Header header;
+
+      int32 scene_id;
+
+      string task_type;
+
+      string arm_num;
+
+      sequence<g1_interfaces::msg::GraspTarget> grasp_targets;
+
+      sequence<g1_interfaces::msg::PlaceTarget> place_targets;
+    };
+  };
+};

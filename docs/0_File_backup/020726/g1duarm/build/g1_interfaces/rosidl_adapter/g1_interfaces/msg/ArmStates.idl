@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/ArmStates.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ArmStatus.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "ArmStates: 手臂状态消息")
+    struct ArmStates {
+      std_msgs::msg::Header header;
+
+      string arm_model;
+
+      g1_interfaces::msg::ArmStatus arm_status;
+    };
+  };
+};

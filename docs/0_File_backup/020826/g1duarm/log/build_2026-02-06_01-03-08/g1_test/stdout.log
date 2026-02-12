@@ -1,0 +1,21 @@
+running develop
+running egg_info
+writing g1_test.egg-info/PKG-INFO
+writing dependency_links to g1_test.egg-info/dependency_links.txt
+writing entry points to g1_test.egg-info/entry_points.txt
+writing requirements to g1_test.egg-info/requires.txt
+writing top-level names to g1_test.egg-info/top_level.txt
+reading manifest file 'g1_test.egg-info/SOURCES.txt'
+writing manifest file 'g1_test.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1-test.egg-link (link to .)
+Installing interactive_arm_controller script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing mock_controlros script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing mujoco_sim_node script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing test_executor_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing test_full_dataflow script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing test_interface_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing test_task_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+
+Installed /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test
+running symlink_data

@@ -1,0 +1,9 @@
+[console_scripts]
+cmd_vel_translator = g1_control_py.cmd_vel_translator:main
+dummy_joint_state_publisher = g1_control_py.dummy_joint_state:main
+goal_pose_republisher = g1_control_py.goal_pose_republisher:main
+grasp_pipeline = g1_control_py.grasp_pipeline:main
+init_pelvis_pose = g1_control_py.init_pelvis_pose:main
+lowstate_translator = g1_control_py.lowstate_translator:main
+moveit_pose_control = g1_control_py.moveit_pose_control:main
+odom_translator = g1_control_py.odom_translator:main

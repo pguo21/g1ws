@@ -1,0 +1,72 @@
+[0.010s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl -- -j32 -l32
+[0.099s] [ 30%] Built target g1_controlros
+[0.101s] [ 50%] Built target g1_motion_planner_lib
+[0.106s] [ 60%] [32mBuilding CXX object CMakeFiles/g1_motion_controlros.dir/src/g1_motion_controlros.cpp.o[0m
+[0.120s] [ 70%] [32mBuilding CXX object CMakeFiles/g1_motion_executor.dir/src/g1_motion_executor.cpp.o[0m
+[0.328s] In file included from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/common/base_client.hpp:11[m[K,
+[0.328s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/g1/g1_motion_switch_client.hpp:11[m[K,
+[0.328s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/include/g1_motion_controlros.hpp:28[m[K,
+[0.328s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:14[m[K:
+[0.328s] [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+[0.328s]    13 | #define UT_PRINT_ERR(code, error)                         \
+[0.328s]       |                                                            
+[3.079s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[3.079s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[3.079s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/include/g1_motion_executor.hpp:28[m[K,
+[3.079s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_executor.cpp:23[m[K:
+[3.079s] [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_executor.cpp:[m[K In member function ‘[01m[Kvoid g1_control::G1MotionExecutor::printEvaluationReport(const std::vector<g1_control::GraspCandidate>&, const string&)[m[K’:
+[3.079s] [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_executor.cpp:644:37:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+[3.079s]   644 |     RCLCPP_INFO(this->get_logger(), [01;35m[K""[m[K);
+[3.079s]       |                                     [01;35m[K^~[m[K
+[3.082s] [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_executor.cpp:696:37:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+[3.082s]   696 |     RCLCPP_INFO(this->get_logger(), [01;35m[K""[m[K);
+[3.082s]       |                                     [01;35m[K^~[m[K
+[3.103s] [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_executor.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[3.103s] [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_executor.cpp:1009:37:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+[3.103s]  1009 |     RCLCPP_INFO(node->get_logger(), [01;35m[K""[m[K);
+[3.103s]       |                                     [01;35m[K^~[m[K
+[3.105s] [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_executor.cpp:1027:37:[m[K [01;35m[Kwarning: [m[Kzero-length gnu_printf format string [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-zero-length-Wformat-zero-length]8;;[m[K]
+[3.105s]  1027 |     RCLCPP_INFO(node->get_logger(), [01;35m[K""[m[K);
+[3.105s]       |                                     [01;35m[K^~[m[K
+[10.045s] [ 80%] [32m[1mLinking CXX executable g1_motion_controlros[0m
+[10.828s] [ 90%] Built target g1_motion_controlros
+[14.139s] [100%] [32m[1mLinking CXX executable g1_motion_executor[0m
+[15.114s] [100%] Built target g1_motion_executor
+[15.119s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl -- -j32 -l32
+[15.173s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl
+[15.225s] -- Install configuration: ""
+[15.225s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_controlros
+[15.225s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_controlros
+[15.230s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_controlros" to ""
+[15.230s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_executor
+[15.236s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_executor" to ""
+[15.236s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/libg1_motion_planner_lib.a
+[15.236s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config
+[15.236s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_motion_executor_config.yaml
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_motion_planner_config.yaml
+[15.237s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_joint_config.yaml
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/package_run_dependencies/g1_rosControl
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/parent_prefix_path/g1_rosControl
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/ament_prefix_path.sh
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/ament_prefix_path.dsv
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/path.sh
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/path.dsv
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.bash
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.sh
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.zsh
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.dsv
+[15.237s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.dsv
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/packages/g1_rosControl
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/cmake/g1_rosControlConfig.cmake
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/cmake/g1_rosControlConfig-version.cmake
+[15.237s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.xml
+[15.238s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl

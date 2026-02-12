@@ -1,0 +1,54 @@
+[0.008s] Invoking command in '/home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/opt/ros/humble /usr/bin/cmake --build /home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example -- -j32 -l32
+[0.049s] [  8%] Built target read_low_state
+[0.049s] [  8%] Built target read_low_state_hg
+[0.052s] [ 15%] Built target low_level_ctrl_hg
+[0.052s] [ 21%] Built target g1_low_level_example
+[0.052s] [ 28%] Built target low_level_ctrl
+[0.053s] [ 32%] Built target read_wireless_controller
+[0.053s] [ 39%] Built target g1_ankle_swing_example
+[0.053s] [ 50%] Built target go2_stand_example
+[0.053s] [ 52%] Built target go2_robot_state_client
+[0.053s] [ 58%] Built target g1_dual_arm_example
+[0.053s] [ 65%] Built target g1_arm_action_example
+[0.053s] [ 71%] Built target g1_loco_client_example
+[0.054s] [ 76%] Built target read_motion_state
+[0.055s] [ 82%] Built target g1_dex3_example
+[0.055s] [ 89%] Built target go2_sport_client
+[0.056s] [ 93%] Built target g1_audio_client_example
+[0.057s] [100%] Built target g1_arm_sdk_dds_example
+[0.067s] Invoked command in '/home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/opt/ros/humble /usr/bin/cmake --build /home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example -- -j32 -l32
+[0.075s] Invoking command in '/home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/opt/ros/humble /usr/bin/cmake --install /home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example
+[0.080s] -- Install configuration: ""
+[0.080s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/low_level_ctrl
+[0.080s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/low_level_ctrl_hg
+[0.080s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/g1_low_level_example
+[0.081s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/read_low_state
+[0.081s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/read_low_state_hg
+[0.081s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/read_motion_state
+[0.081s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/read_wireless_controller
+[0.081s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/go2_sport_client
+[0.081s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/go2_stand_example
+[0.081s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/go2_robot_state_client
+[0.081s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/g1_arm_sdk_dds_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/g1_arm_action_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/g1_dex3_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/g1_loco_client_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/g1_ankle_swing_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/g1_dual_arm_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/bin/g1_audio_client_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/ament_index/resource_index/package_run_dependencies/unitree_ros2_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/ament_index/resource_index/parent_prefix_path/unitree_ros2_example
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.sh
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.dsv
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.sh
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.dsv
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.bash
+[0.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.sh
+[0.083s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.zsh
+[0.083s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.dsv
+[0.083s] -- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/package.dsv
+[0.083s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/ament_index/resource_index/packages/unitree_ros2_example
+[0.083s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig.cmake
+[0.083s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig-version.cmake
+[0.083s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/package.xml
+[0.084s] Invoked command in '/home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/opt/ros/humble /usr/bin/cmake --install /home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example

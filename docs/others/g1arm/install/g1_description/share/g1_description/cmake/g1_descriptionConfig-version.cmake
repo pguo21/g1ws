@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description/ament_cmake_core/g1_descriptionConfig-version.cmake

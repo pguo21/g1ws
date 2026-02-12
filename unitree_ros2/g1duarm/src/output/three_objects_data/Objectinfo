@@ -1,0 +1,80 @@
+
+PT3: jiandao_pose1
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770642761
+      nanosec: 804395626
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.33223549946352193
+      y: -0.16497210108710897
+      z: -0.03145192882074421
+    orientation:
+      x: 0.26267447448606107
+      y: 0.9648845114589992
+      z: 0.0
+      w: 0.0
+  confidence: 0.8518093824386597
+
+
+PT3: qiandao_pose1
+header:
+  stamp:
+    sec: 1770642867
+    nanosec: 305787146
+  frame_id: torso_link
+detections:
+- object_id: 4
+  object_name: qianzi
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770642867
+      nanosec: 305787146
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.32307178591074076
+      y: -0.18300379125406976
+      z: -0.03970297356445529
+    orientation:
+      x: 0.29939609986773225
+      y: 0.9541289092067126
+      z: 0.0
+      w: 0.0
+  confidence: 0.908329963684082
+
+
+  
+PT1: jiandao_pose3
+- object_id: 2
+  object_name: lagou
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770642867
+      nanosec: 305787146
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.38479461972491036
+      y: 0.08978735824672915
+      z: -0.04064405324129211
+    orientation:
+      x: -0.387233046953693
+      y: 0.921981869315747
+      z: 0.0
+      w: 0.0
+  confidence: 0.8832067847251892
+
+
+
+
+
+
+
+

@@ -1,0 +1,7 @@
+# Request: empty
+---
+# Response: locked joint positions
+string[] joint_names
+float64[] positions
+bool success
+string message

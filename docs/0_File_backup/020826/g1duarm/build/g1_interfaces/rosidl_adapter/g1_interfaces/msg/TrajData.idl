@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/TrajData.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/TrajPoint.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "TrajData: 对应 traj_Holder.traj_data" "\n"
+      "轨迹数据，包含 joint_names, q_trajStart, q_trajEnd, points[]")
+    struct TrajData {
+      sequence<string> joint_names;
+
+      @verbatim (language="comment", text=
+        "轨迹起点")
+      sequence<double> q_traj_start;
+
+      @verbatim (language="comment", text=
+        "轨迹终点")
+      sequence<double> q_traj_end;
+
+      @verbatim (language="comment", text=
+        "轨迹点序列")
+      sequence<g1_interfaces::msg::TrajPoint> points;
+    };
+  };
+};

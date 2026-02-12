@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/ObjectInfo.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ObjectClass.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "ObjectInfo: 对应文档中的 object_INFO<object_id, class>" "\n"
+      "物体信息" "\n"
+      "" "\n"
+      "包含:" "\n"
+      "- object_id: 物体唯一标识" "\n"
+      "- object_class: 物体类别 (ObjectClass)")
+    struct ObjectInfo {
+      int32 object_id;
+
+      @verbatim (language="comment", text=
+        "class<name, type> (字段名改为 object_class 避免 C++ 保留字冲突)")
+      g1_interfaces::msg::ObjectClass object_class;
+    };
+  };
+};

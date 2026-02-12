@@ -1,0 +1,30 @@
+[100%] Built target g1_control_cpp
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp//g1_control_cpp.xml
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/common/motor_crc_hg.h
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/g1_control_cpp/g1_arm_sdk.hpp
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/launch/g1_control.launch.py
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/library_path.sh
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/library_path.dsv
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/package_run_dependencies/g1_control_cpp
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/parent_prefix_path/g1_control_cpp
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/path.sh
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/path.dsv
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.bash
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.sh
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.zsh
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.dsv
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/package.dsv
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/packages/g1_control_cpp
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/g1_control_cpp
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/g1_control_cppConfig.cmake
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/g1_control_cppConfig-version.cmake
+-- Up-to-date symlink: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/package.xml
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/lib/libg1_control_cpp.so
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/export_g1_control_cppExport.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/export_g1_control_cppExport-noconfig.cmake

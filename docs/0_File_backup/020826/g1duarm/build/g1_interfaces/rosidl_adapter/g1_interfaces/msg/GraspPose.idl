@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/GraspPose.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/GraspCOMP.idl"
+#include "geometry_msgs/msg/PoseStamped.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "GraspPose: 对应文档中的 grasp_pose<graspPose_stamped, grasp_COMP>" "\n"
+      "抓取姿态完整信息" "\n"
+      "" "\n"
+      "包含:" "\n"
+      "- grasp_pose_stamped: 抓取位姿 (geometry_msgs/PoseStamped)" "\n"
+      "- grasp_comp: 抓取额外信息")
+    struct GraspPose {
+      @verbatim (language="comment", text=
+        "抓取位姿")
+      geometry_msgs::msg::PoseStamped grasp_pose_stamped;
+
+      @verbatim (language="comment", text=
+        "抓取额外信息")
+      g1_interfaces::msg::GraspCOMP grasp_comp;
+    };
+  };
+};

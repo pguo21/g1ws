@@ -1,0 +1,56 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/PlanTarget.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ObjectInfo.idl"
+#include "geometry_msgs/msg/PoseStamped.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "PlanTarget: 对应 plan_target[]<object_INFO, object_pose, h_offset>" "\n"
+      "PlanMotion Goal 的目标列表项" "\n"
+      "" "\n"
+      "Stage 1 (init) 阶段的 plan_target[] 是分块的一维数组:" "\n"
+      "  Block 1: Grasp Target Poses (成对: original + symmetric)" "\n"
+      "  Block 2: Grasp Offset Poses (成对: original + symmetric)  " "\n"
+      "  Block 3: Place Target Poses (无 symmetric)" "\n"
+      "  Block 4: Place Offset Poses (无 symmetric)" "\n"
+      "  每块内部按 object_id 排序，grasp 部分成对出现 (orig, sym, orig, sym, ...)" "\n"
+      "" "\n"
+      "Stage 2 (evaluate) plan_target[] 包含左右臂的目标:" "\n"
+      "  每个目标通过 arm 字段标识属于哪条臂" "\n"
+      "  one arm只有一个目标，multi arm有2个目标")
+    struct PlanTarget {
+      g1_interfaces::msg::ObjectInfo object_info;
+
+      geometry_msgs::msg::PoseStamped object_pose;
+
+      @verbatim (language="comment", text=
+        "位姿类型标识" "\n"
+        "\"target\" or \"offset\" - 目标点还是预备点")
+      string pose_type;
+
+      @verbatim (language="comment", text=
+        "\"grasp\" or \"place\" - 抓取还是放置")
+      string action_type;
+
+      @verbatim (language="comment", text=
+        "\"original\" or \"symmetric\" - 原始姿态还是对称姿态 (place 时为 \"original\")")
+      string pose_variant;
+
+      @verbatim (language="comment", text=
+        "手臂标识 (Stage 2 DUAL 模式使用)" "\n"
+        "\"LEFT\" / \"RIGHT\" / \"\" (空表示使用 ActionComp.arm)")
+      string arm;
+
+      @verbatim (language="comment", text=
+        "h_offset 控制")
+      boolean h_offset_enable;
+
+      @verbatim (language="comment", text=
+        "offset 距离 (meters), 仅当 pose_type=\"offset\" 时有效")
+      double h_offset_distance;
+    };
+  };
+};

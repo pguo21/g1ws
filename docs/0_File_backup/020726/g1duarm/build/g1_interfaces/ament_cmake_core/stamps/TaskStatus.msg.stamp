@@ -1,0 +1,4 @@
+float32 process_time
+int32 object_completed
+int32 objects_total
+string status_msg

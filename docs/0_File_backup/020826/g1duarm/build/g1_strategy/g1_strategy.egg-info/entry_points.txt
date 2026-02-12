@@ -1,0 +1,3 @@
+[console_scripts]
+g1_strategy_interface = g1_strategy.nodes.g1_strategy_interface:main
+g1_strategy_task = g1_strategy.nodes.g1_strategy_task:main

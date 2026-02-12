@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+g1_controller/__init__.py
+g1_controller/joint_trajectory_controller.py
+g1_controller/test_trajectory.py
+g1_controller.egg-info/PKG-INFO
+g1_controller.egg-info/SOURCES.txt
+g1_controller.egg-info/dependency_links.txt
+g1_controller.egg-info/entry_points.txt
+g1_controller.egg-info/requires.txt
+g1_controller.egg-info/top_level.txt
+g1_controller.egg-info/zip-safe
+resource/g1_controller

@@ -1,0 +1,91 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from g1_interfaces/action/ExecutionMotion.action
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ActionComp.idl"
+#include "g1_interfaces/msg/ActionInfo.idl"
+#include "g1_interfaces/msg/ExecuteMsg.idl"
+#include "g1_interfaces/msg/ExecuteStatus.idl"
+#include "g1_interfaces/msg/PlanOneInfo.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "ExecutionMotion.action" "\n"
+      "Task -> Executor 执行轨迹 Action (V2.4)" "\n"
+      "对应文档 2. \ExecutionMotionAction" "\n"
+      "" "\n"
+      "⚠️ 关键语义 (V2.4 2026-02-04):" "\n"
+      "- type_A = 主要执行目标 (arm_num=single/multi 时都有值)" "\n"
+      "- type_B = 第二执行目标 (仅 arm_num=multi 时有值)" "\n"
+      "- 不再以 LEFT/RIGHT 区分！以 arm_num 模式区分！" "\n"
+      "" "\n"
+      "执行流程 (5 阶段):" "\n"
+      "- Phase 1: Grasp 接近 (traj[0] + traj[1])" "\n"
+      "- Phase 2: Gripper 关闭 (SetBool data=false)" "\n"
+      "- Phase 3: Grasp 离开 + Place 接近 (traj[2] + traj[3] + traj[4])" "\n"
+      "- Phase 4: Gripper 打开 (SetBool data=true)" "\n"
+      "- Phase 5: Place 离开 (traj[5])" "\n"
+      "" "\n"
+      "使用场景:" "\n"
+      "- arm_num=\"single\": type_A = 单物体 planINFO (7DOF), type_B = 空" "\n"
+      "- arm_num=\"multi\":  type_A = 第一物体 planINFO, type_B = 第二物体 planINFO (14DOF融合)")
+    struct ExecutionMotion_Goal {
+      @verbatim (language="comment", text=
+        "============ Goal ============" "\n"
+        "执行模式 (必填)" "\n"
+        "\"single\" / \"multi\" - 单臂/双臂执行模式")
+      string arm_num;
+
+      @verbatim (language="comment", text=
+        "type_A 槽位 - 主要执行目标 (arm_num=single/multi 时必填)")
+      std_msgs::msg::Header header_a;
+
+      @verbatim (language="comment", text=
+        "第一个物体的 planINFO (包含 object_info, action_info, traj_id 等)")
+      g1_interfaces::msg::PlanOneInfo plan_info_a;
+
+      @verbatim (language="comment", text=
+        "type_B 槽位 - 第二执行目标 (仅 arm_num=multi 时有值)")
+      std_msgs::msg::Header header_b;
+
+      @verbatim (language="comment", text=
+        "第二个物体的 planINFO (multi模式下的配对物体)")
+      g1_interfaces::msg::PlanOneInfo plan_info_b;
+    };
+    @verbatim (language="comment", text=
+      "============ Result ============" "\n"
+      "对应文档: execute_Msg (type_A, type_B)")
+    struct ExecutionMotion_Result {
+      std_msgs::msg::Header header_a;
+
+      g1_interfaces::msg::ExecuteMsg execute_msg_a;
+
+      std_msgs::msg::Header header_b;
+
+      g1_interfaces::msg::ExecuteMsg execute_msg_b;
+    };
+    @verbatim (language="comment", text=
+      "============ Feedback ============" "\n"
+      "对应文档: execute_Status (type_A, type_B)" "\n"
+      "包含当前执行阶段 (phase 1-5) 信息")
+    struct ExecutionMotion_Feedback {
+      std_msgs::msg::Header header_a;
+
+      g1_interfaces::msg::ActionInfo action_info_a;
+
+      g1_interfaces::msg::ActionComp action_comp_a;
+
+      g1_interfaces::msg::ExecuteStatus execute_status_a;
+
+      std_msgs::msg::Header header_b;
+
+      g1_interfaces::msg::ActionInfo action_info_b;
+
+      g1_interfaces::msg::ActionComp action_comp_b;
+
+      g1_interfaces::msg::ExecuteStatus execute_status_b;
+    };
+  };
+};

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--This does not replace URDF, and is not an extension of URDF.
+    This is a format for representing semantic information about the robot structure.
+    A URDF file must exist for this robot as well, where the joints and the links that are referenced are defined
+-->
+<robot name="g1">
+    
+    <!--Original Works.-->
+    <!--GROUPS: Representation of a set of joints and links. This can be useful for specifying DOF to plan for, defining arms, end effectors, etc-->
+    <!--LINKS: When a link is specified, the parent joint of that link (if it exists) is automatically included-->
+    <!--JOINTS: When a joint is specified, the child link of that joint (which will always exist) is automatically included-->
+    <!--CHAINS: When a chain is specified, all the links along the chain (including endpoints) are included in the group. Additionally, all the joints that are parents to included links are also included. This means that joints along the chain and the parent joint of the base link are included in the group-->
+    <!--SUBGROUPS: Groups can also be formed by referencing to already defined group names-->
+    <!-- Original upper_body group (single group with all joints):
+    <group name="upper_body">
+        <joint name="waist_yaw_joint"/>
+        <joint name="waist_roll_joint"/>
+        <joint name="waist_pitch_joint"/>
+        <joint name="left_shoulder_pitch_joint"/>
+        <joint name="left_shoulder_roll_joint"/>
+        <joint name="left_shoulder_yaw_joint"/>
+        <joint name="left_elbow_joint"/>
+        <joint name="left_wrist_roll_joint"/>
+        <joint name="left_wrist_pitch_joint"/>
+        <joint name="left_wrist_yaw_joint"/>
+        <joint name="right_shoulder_pitch_joint"/>
+        <joint name="right_shoulder_roll_joint"/>
+        <joint name="right_shoulder_yaw_joint"/>
+        <joint name="right_elbow_joint"/>
+        <joint name="right_wrist_roll_joint"/>
+        <joint name="right_wrist_pitch_joint"/>
+        <joint name="right_wrist_yaw_joint"/>
+    </group>
+    -->
+    
+
+    <!-- Left Arm Planning Group using Chain to define -->
+    <!-- Kinematic Chain -->
+    <group name="left_arm">
+        <chain base_link="torso_link" tip_link="L_gripper_tcp"/>
+    </group>
+
+    <!-- Right Arm Planning Group using Chain to define -->
+    <group name="right_arm">
+        <chain base_link="torso_link" tip_link="R_gripper_tcp"/>
+    </group>
+
+    <!-- Dual Arm Planning Group using Subgroups -->
+    <group name="dual_arm">
+        <group name="left_arm"/>
+        <group name="right_arm"/>
+    </group>
+
+    <!-- Note: Waist joints (waist_yaw/roll/pitch_joint) are NOT included in any planning group and are treated as passive joints. 
+    All arm motion planning STARTS FROM torso_link. -->
+    
+    <!--END EFFECTORS: Purpose: Represent information about a particular group of joints as an end effector.-->
+    <!--VIRTUAL JOINTS: Purpose: this element defines a virtual joint between a robot link and an external frame of reference (considered fixed with respect to the robot)-->
+    <!-- No virtual joint needed - URDF already defines odom->pelvis floating_base_joint -->
+    
+    <!--GROUP STATES: Purpose: Define a named state for a particular group, in terms of joint values. This is useful to define states like 'folded arms'-->
+    
+    <!-- 左臂姿态 -->
+    <group_state name="left_home" group="left_arm">
+        <joint name="left_shoulder_pitch_joint" value="0"/>
+        <joint name="left_shoulder_roll_joint" value="1.5088"/>
+        <joint name="left_shoulder_yaw_joint" value="1.5088"/>
+        <joint name="left_elbow_joint" value="-0.1"/>
+        <joint name="left_wrist_roll_joint" value="0"/>
+        <joint name="left_wrist_pitch_joint" value="0"/>
+        <joint name="left_wrist_yaw_joint" value="0"/>
+    </group_state>
+    
+    <!-- 右臂姿态 -->
+    <group_state name="right_home" group="right_arm">
+        <joint name="right_shoulder_pitch_joint" value="0"/>
+        <joint name="right_shoulder_roll_joint" value="-1.5089"/>
+        <joint name="right_shoulder_yaw_joint" value="-1.5088"/>
+        <joint name="right_elbow_joint" value="-0.1"/>
+        <joint name="right_wrist_roll_joint" value="0"/>
+        <joint name="right_wrist_pitch_joint" value="0"/>
+        <joint name="right_wrist_yaw_joint" value="0"/>
+    </group_state>
+    
+    <!-- 双臂扫描姿态 -->
+    <group_state name="Scanning" group="dual_arm">
+        <joint name="left_elbow_joint" value="-0.1"/>
+        <joint name="left_shoulder_pitch_joint" value="0"/>
+        <joint name="left_shoulder_roll_joint" value="1.5088"/>
+        <joint name="left_shoulder_yaw_joint" value="1.5088"/>
+        <joint name="left_wrist_pitch_joint" value="0"/>
+        <joint name="left_wrist_roll_joint" value="0"/>
+        <joint name="left_wrist_yaw_joint" value="0"/>
+        <joint name="right_elbow_joint" value="-0.1"/>
+        <joint name="right_shoulder_pitch_joint" value="0"/>
+        <joint name="right_shoulder_roll_joint" value="-1.5089"/>
+        <joint name="right_shoulder_yaw_joint" value="-1.5088"/>
+        <joint name="right_wrist_pitch_joint" value="0"/>
+        <joint name="right_wrist_roll_joint" value="0"/>
+        <joint name="right_wrist_yaw_joint" value="0"/>
+        <!-- Note: Gripper and waist joints removed - not part of planning groups -->
+    </group_state>
+    <!--DISABLE COLLISIONS: By default it is assumed that any link of the robot could potentially come into collision with any other link in the robot. This tag disables collision checking between a specified pair of links. -->
+    <disable_collisions link1="L_gripper_base_link" link2="left_wrist_yaw_link" reason="Adjacent"/>
+    <disable_collisions link1="L_gripper_base_link" link2="L_gripper_arm_link" reason="Adjacent"/>
+    <disable_collisions link1="L_gripper_base_link" link2="L_gripper_jaw1_link" reason="Adjacent"/>
+    <disable_collisions link1="L_gripper_base_link" link2="L_gripper_jaw2_link" reason="Adjacent"/>
+    <disable_collisions link1="L_gripper_arm_link" link2="L_gripper_jaw1_link" reason="Never"/>
+    <disable_collisions link1="L_gripper_arm_link" link2="L_gripper_jaw2_link" reason="Never"/>
+    <disable_collisions link1="L_gripper_jaw1_link" link2="L_gripper_jaw2_link" reason="Never"/>
+    <disable_collisions link1="L_gripper_base_link" link2="left_wrist_pitch_link" reason="Never"/>
+    <disable_collisions link1="R_gripper_base_link" link2="right_wrist_yaw_link" reason="Adjacent"/>
+    <disable_collisions link1="R_gripper_base_link" link2="R_gripper_arm_link" reason="Adjacent"/>
+    <disable_collisions link1="R_gripper_base_link" link2="R_gripper_jaw1_link" reason="Adjacent"/>
+    <disable_collisions link1="R_gripper_base_link" link2="R_gripper_jaw2_link" reason="Adjacent"/>
+    <disable_collisions link1="R_gripper_arm_link" link2="R_gripper_jaw1_link" reason="Never"/>
+    <disable_collisions link1="R_gripper_arm_link" link2="R_gripper_jaw2_link" reason="Never"/>
+    <disable_collisions link1="R_gripper_jaw1_link" link2="R_gripper_jaw2_link" reason="Never"/>
+    <disable_collisions link1="R_gripper_base_link" link2="right_wrist_pitch_link" reason="Never"/>
+    <disable_collisions link1="head_link" link2="left_shoulder_pitch_link" reason="User"/>
+    <disable_collisions link1="head_link" link2="right_shoulder_pitch_link" reason="User"/>
+    <disable_collisions link1="head_link" link2="torso_link" reason="User"/>
+    <disable_collisions link1="left_elbow_link" link2="left_shoulder_yaw_link" reason="User"/>
+    <disable_collisions link1="left_elbow_link" link2="left_wrist_roll_link" reason="User"/>
+    <disable_collisions link1="left_hip_pitch_link" link2="pelvis" reason="User"/>
+    <disable_collisions link1="left_shoulder_pitch_link" link2="left_shoulder_roll_link" reason="User"/>
+    <disable_collisions link1="left_shoulder_pitch_link" link2="right_shoulder_pitch_link" reason="User"/>
+    <disable_collisions link1="left_shoulder_roll_link" link2="left_shoulder_yaw_link" reason="User"/>
+    <disable_collisions link1="left_wrist_pitch_link" link2="left_wrist_roll_link" reason="User"/>
+    <disable_collisions link1="left_wrist_pitch_link" link2="left_wrist_yaw_link" reason="User"/>
+    <disable_collisions link1="logo_link" link2="torso_link" reason="User"/>
+    <disable_collisions link1="pelvis" link2="pelvis_contour_link" reason="User"/>
+    <disable_collisions link1="pelvis" link2="right_hip_pitch_link" reason="User"/>
+    <disable_collisions link1="pelvis" link2="waist_roll_link" reason="User"/>
+    <disable_collisions link1="pelvis" link2="waist_yaw_link" reason="User"/>
+    <disable_collisions link1="right_elbow_link" link2="right_shoulder_yaw_link" reason="User"/>
+    <disable_collisions link1="right_elbow_link" link2="right_wrist_roll_link" reason="User"/>
+    <disable_collisions link1="right_shoulder_pitch_link" link2="right_shoulder_roll_link" reason="User"/>
+    <disable_collisions link1="right_shoulder_pitch_link" link2="torso_link" reason="User"/>
+    <disable_collisions link1="right_shoulder_roll_link" link2="right_shoulder_yaw_link" reason="User"/>
+    <disable_collisions link1="right_wrist_pitch_link" link2="right_wrist_roll_link" reason="User"/>
+    <disable_collisions link1="right_wrist_pitch_link" link2="right_wrist_yaw_link" reason="User"/>
+    <disable_collisions link1="torso_link" link2="waist_roll_link" reason="User"/>
+    <disable_collisions link1="torso_link" link2="waist_yaw_link" reason="User"/>
+    <disable_collisions link1="waist_roll_link" link2="waist_yaw_link" reason="User"/>
+</robot>

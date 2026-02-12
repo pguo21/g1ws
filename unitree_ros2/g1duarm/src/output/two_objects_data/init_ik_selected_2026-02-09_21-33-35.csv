@@ -1,0 +1,2 @@
+timestamp,object_id,object_name,arm,ik_solve_mode,grasp_ik_success,grasp_target_variant,grasp_total_cost,grasp_cost_displ,grasp_cost_limit,grasp_cost_manip,grasp_cost_flip,q_grasp_target,q_grasp_offset,place_ik_success,place_target_variant,place_total_cost,place_cost_displ,place_cost_limit,place_cost_manip,place_cost_flip,q_place_target,q_place_offset,sort_cost
+2026-02-09_21-33-35,2,"lagou","RIGHT","full",false,"",0.000000,0.0000,0.0000,0.0000,0.0000,"[]","[]",false,"",0.0,0.0,0.0,0.0,0.0,"[]","[]",0.000000

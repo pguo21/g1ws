@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/include/g1_control_cpp/g1_arm_sdk.hpp

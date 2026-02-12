@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+../../build/g1_control_stag/g1_control_stag.egg-info/PKG-INFO
+../../build/g1_control_stag/g1_control_stag.egg-info/SOURCES.txt
+../../build/g1_control_stag/g1_control_stag.egg-info/dependency_links.txt
+../../build/g1_control_stag/g1_control_stag.egg-info/entry_points.txt
+../../build/g1_control_stag/g1_control_stag.egg-info/requires.txt
+../../build/g1_control_stag/g1_control_stag.egg-info/top_level.txt
+../../build/g1_control_stag/g1_control_stag.egg-info/zip-safe
+g1_control_stag/__init__.py
+g1_control_stag/g1_control_stag_node.py
+launch/g1_control_stag.launch.py
+resource/g1_control_stag

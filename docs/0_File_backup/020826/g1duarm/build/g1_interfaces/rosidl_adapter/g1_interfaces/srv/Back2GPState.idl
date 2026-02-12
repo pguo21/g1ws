@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from g1_interfaces/srv/Back2GPState.srv
+// generated code does not contain a copyright notice
+
+
+module g1_interfaces {
+  module srv {
+    @verbatim (language="comment", text=
+      "empty request")
+    struct Back2GPState_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    struct Back2GPState_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

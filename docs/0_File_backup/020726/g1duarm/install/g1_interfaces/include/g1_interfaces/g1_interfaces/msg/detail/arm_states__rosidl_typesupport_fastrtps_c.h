@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_interfaces/rosidl_typesupport_fastrtps_c/g1_interfaces/msg/detail/arm_states__rosidl_typesupport_fastrtps_c.h

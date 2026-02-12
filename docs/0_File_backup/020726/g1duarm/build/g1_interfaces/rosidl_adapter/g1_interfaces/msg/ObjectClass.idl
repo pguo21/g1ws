@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/ObjectClass.msg
+// generated code does not contain a copyright notice
+
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "ObjectClass: 对应文档中的 class<name, type>" "\n"
+      "物体类别信息")
+    struct ObjectClass {
+      @verbatim (language="comment", text=
+        "物体名称 (必须)")
+      string name;
+
+      @verbatim (language="comment", text=
+        "物体类型 (必须)")
+      string type;
+    };
+  };
+};

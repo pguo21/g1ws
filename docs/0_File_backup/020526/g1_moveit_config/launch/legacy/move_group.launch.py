@@ -1,0 +1,7 @@
+# Moved to legacy: generic move_group launch (using demo_pure_bridge instead)
+from moveit_configs_utils import MoveItConfigsBuilder
+from moveit_configs_utils.launches import generate_move_group_launch
+
+def generate_launch_description():
+    moveit_config = MoveItConfigsBuilder("g1", package_name="g1_moveit_config").to_moveit_configs()
+    return generate_move_group_launch(moveit_config)

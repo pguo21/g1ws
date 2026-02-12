@@ -1,0 +1,2 @@
+[console_scripts]
+g1_control_stag = g1_control_stag.g1_control_stag_node:main

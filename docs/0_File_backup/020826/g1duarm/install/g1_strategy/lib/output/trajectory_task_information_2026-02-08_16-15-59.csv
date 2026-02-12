@@ -1,0 +1,5 @@
+timestamp,stage,object_id,object_name,arm,arm_num,action_type,traj_planner,plan_time,traj_distance,traj_id,traj_duration,max_velocity,avg_velocity,num_points,success,error_info
+2026-02-08 16:15:09.208097,INIT,1,jiandao,LEFT,single,both,PILZ_LIN,0.0,0.0,0,0.0,0.0,0.0,0,True,
+2026-02-08 16:15:09.208130,INIT,1,jiandao,LEFT,single,both,PILZ_LIN,0.0,0.0,0,0.0,0.0,0.0,0,True,
+2026-02-08 16:15:37.841035,EVALUATE,1,jiandao,LEFT,single,both,RRTstar,5.349110937,3.148050634118946,1,3.037217675,0.7500000000001118,0.29663159916710724,32,True,
+2026-02-08 16:15:59.111871,EXECUTE,1,jiandao,LEFT,single,both,RRTstar,5.349110937,3.148050634118946,1,3.037217675,0.7500000000001118,0.29663159916710724,32,True,

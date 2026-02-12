@@ -1,0 +1,72 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from g1_interfaces/action/DualArm.action
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ActionComp.idl"
+#include "g1_interfaces/msg/ActionInfo.idl"
+#include "g1_interfaces/msg/ExecuteStatus.idl"
+#include "g1_interfaces/msg/TrajData.idl"
+#include "g1_interfaces/msg/TrajStatus.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "DualArm.action" "\n"
+      "Executor -> Controlros 双臂轨迹执行 Action" "\n"
+      "对应文档 5. \DualArmAction" "\n"
+      "V2.4: 使用 14DOF 融合轨迹 (joints 0-6 左臂, 7-13 右臂)")
+    struct DualArm_Goal {
+      @verbatim (language="comment", text=
+        "============ Goal ============" "\n"
+        "14DOF 融合轨迹")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "物体 A (type_a) 的信息")
+      g1_interfaces::msg::ActionInfo action_info_a;
+
+      @verbatim (language="comment", text=
+        "物体 B (type_b) 的信息")
+      g1_interfaces::msg::ActionInfo action_info_b;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      @verbatim (language="comment", text=
+        "14DOF 融合轨迹 (joints 0-6 左臂, 7-13 右臂)")
+      g1_interfaces::msg::TrajData traj_data;
+    };
+    @verbatim (language="comment", text=
+      "============ Result ============" "\n"
+      "双臂执行结果")
+    struct DualArm_Result {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info_a;
+
+      g1_interfaces::msg::ActionInfo action_info_b;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      @verbatim (language="comment", text=
+        "双臂整体执行状态")
+      g1_interfaces::msg::ExecuteStatus execute_status;
+    };
+    @verbatim (language="comment", text=
+      "============ Feedback ============" "\n"
+      "双臂执行进度")
+    struct DualArm_Feedback {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info_a;
+
+      g1_interfaces::msg::ActionInfo action_info_b;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      @verbatim (language="comment", text=
+        "14DOF 轨迹执行状态")
+      g1_interfaces::msg::TrajStatus traj_status;
+    };
+  };
+};

@@ -1,0 +1,45 @@
+header:
+  stamp:
+    sec: 1770643980
+    nanosec: 319169347
+  frame_id: torso_link
+detections:
+- object_id: 1
+  object_name: jiandao
+  object_type: ring
+  header:
+    stamp:
+      sec: 1770643980
+      nanosec: 319169347
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.31089800307178844
+      y: 0.10216371260970405
+      z: -0.03989921321417916
+    orientation:
+      x: 0.4255595945813046
+      y: 0.9049304014452138
+      z: 0.0
+      w: 0.0
+  confidence: 0.8923001289367676
+- object_id: 2
+  object_name: lagou
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770643980
+      nanosec: 319169347
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3311554351452666
+      y: -0.16832121722111695
+      z: -0.039152580332558085
+    orientation:
+      x: -0.4766296796002053
+      y: 0.8791041738748632
+      z: 0.0
+      w: 0.0
+  confidence: 0.8239838480949402
+

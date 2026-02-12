@@ -1,0 +1,148 @@
+[0.273s] Invoking command in '/home/ntu/g1ws/g1cont/build/g1_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/g1cont/moveit_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/g1cont/install/g1_moveit_config
+[0.366s] -- The C compiler identification is GNU 11.4.0
+[0.404s] -- The CXX compiler identification is GNU 11.4.0
+[0.410s] -- Detecting C compiler ABI info
+[0.455s] -- Detecting C compiler ABI info - done
+[0.466s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.466s] -- Detecting C compile features
+[0.466s] -- Detecting C compile features - done
+[0.477s] -- Detecting CXX compiler ABI info
+[0.527s] -- Detecting CXX compiler ABI info - done
+[0.539s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.539s] -- Detecting CXX compile features
+[0.540s] -- Detecting CXX compile features - done
+[0.552s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.711s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.766s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.868s] -- Configuring done (0.5s)
+[0.869s] -- Generating done (0.0s)
+[0.870s] -- Build files have been written to: /home/ntu/g1ws/g1cont/build/g1_moveit_config
+[0.873s] Invoked command in '/home/ntu/g1ws/g1cont/build/g1_moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/g1cont/moveit_config -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/g1cont/install/g1_moveit_config
+[0.875s] Invoking command in '/home/ntu/g1ws/g1cont/build/g1_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/g1cont/build/g1_moveit_config -- -j32 -l32
+[0.949s] Invoked command in '/home/ntu/g1ws/g1cont/build/g1_moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/g1cont/build/g1_moveit_config -- -j32 -l32
+[1.008s] Invoking command in '/home/ntu/g1ws/g1cont/build/g1_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/g1cont/build/g1_moveit_config
+[1.071s] -- Install configuration: ""
+[1.072s] -- Execute custom install script
+[1.072s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/launch/demo.launch.py
+[1.074s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/launch/move_group.launch.py
+[1.076s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/launch/moveit_g1.launch.py
+[1.078s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/g1.ros2_control.xacro
+[1.080s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/g1.srdf
+[1.082s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/g1.urdf.xacro
+[1.084s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/initial_positions.yaml
+[1.086s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/joint_limits.yaml
+[1.087s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/kinematics.yaml
+[1.089s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/moveit.rviz
+[1.091s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/moveit_controllers.yaml
+[1.093s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/pilz_cartesian_limits.yaml
+[1.095s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/ros2_controllers.yaml
+[1.097s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/config/sensors_3d.yaml
+[1.099s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/README.md
+[1.101s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/g1_body29_hand14.urdf
+[1.103s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/g1_body29_hand14.xml
+[1.105s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/L_hand_base_link.STL
+[1.106s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link11_L.STL
+[1.108s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link11_R.STL
+[1.110s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link12_L.STL
+[1.112s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link12_R.STL
+[1.114s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link13_L.STL
+[1.116s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link13_R.STL
+[1.118s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link14_L.STL
+[1.120s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link14_R.STL
+[1.123s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link15_L.STL
+[1.125s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link15_R.STL
+[1.127s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link16_L.STL
+[1.129s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link16_R.STL
+[1.131s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link17_L.STL
+[1.133s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link17_R.STL
+[1.135s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link18_L.STL
+[1.137s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link18_R.STL
+[1.138s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link19_L.STL
+[1.141s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link19_R.STL
+[1.143s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link20_L.STL
+[1.145s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link20_R.STL
+[1.147s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link21_L.STL
+[1.149s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link21_R.STL
+[1.151s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link22_L.STL
+[1.153s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/Link22_R.STL
+[1.156s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/R_hand_base_link.STL
+[1.158s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/head_link.STL
+[1.160s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_ankle_pitch_link.STL
+[1.162s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_ankle_roll_link.STL
+[1.164s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_elbow_link.STL
+[1.166s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hand_index_0_link.STL
+[1.168s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hand_index_1_link.STL
+[1.170s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hand_middle_0_link.STL
+[1.172s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hand_middle_1_link.STL
+[1.174s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hand_palm_link.STL
+[1.176s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hand_thumb_0_link.STL
+[1.178s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hand_thumb_1_link.STL
+[1.180s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hand_thumb_2_link.STL
+[1.182s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hip_pitch_link.STL
+[1.184s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hip_roll_link.STL
+[1.185s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_hip_yaw_link.STL
+[1.188s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_knee_link.STL
+[1.189s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_rubber_hand.STL
+[1.191s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_shoulder_pitch_link.STL
+[1.193s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_shoulder_roll_link.STL
+[1.195s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_shoulder_yaw_link.STL
+[1.197s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_wrist_pitch_link.STL
+[1.199s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_wrist_roll_link.STL
+[1.201s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_wrist_roll_rubber_hand.STL
+[1.202s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/left_wrist_yaw_link.STL
+[1.204s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/logo_link.STL
+[1.206s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/pelvis.STL
+[1.208s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/pelvis_contour_link.STL
+[1.210s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_ankle_pitch_link.STL
+[1.212s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_ankle_roll_link.STL
+[1.214s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_elbow_link.STL
+[1.216s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hand_index_0_link.STL
+[1.219s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hand_index_1_link.STL
+[1.221s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hand_middle_0_link.STL
+[1.223s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hand_middle_1_link.STL
+[1.225s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hand_palm_link.STL
+[1.227s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hand_thumb_0_link.STL
+[1.229s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hand_thumb_1_link.STL
+[1.231s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hand_thumb_2_link.STL
+[1.233s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hip_pitch_link.STL
+[1.235s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hip_roll_link.STL
+[1.238s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_hip_yaw_link.STL
+[1.240s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_knee_link.STL
+[1.242s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_rubber_hand.STL
+[1.244s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_shoulder_pitch_link.STL
+[1.246s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_shoulder_roll_link.STL
+[1.248s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_shoulder_yaw_link.STL
+[1.250s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_wrist_pitch_link.STL
+[1.252s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_wrist_roll_link.STL
+[1.254s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_wrist_roll_rubber_hand.STL
+[1.256s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/right_wrist_yaw_link.STL
+[1.258s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/torso_constraint_L_link.STL
+[1.260s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/torso_constraint_L_rod_link.STL
+[1.262s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/torso_constraint_R_link.STL
+[1.264s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/torso_constraint_R_rod_link.STL
+[1.266s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/torso_link.STL
+[1.269s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/torso_link_23dof_rev_1_0.STL
+[1.271s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/torso_link_rev_1_0.STL
+[1.273s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/waist_constraint_L.STL
+[1.275s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/waist_constraint_R.STL
+[1.277s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/waist_roll_link.STL
+[1.279s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/waist_roll_link_rev_1_0.STL
+[1.281s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/waist_support_link.STL
+[1.282s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/waist_yaw_link.STL
+[1.285s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/urdf/meshes/waist_yaw_link_rev_1_0.STL
+[1.286s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/ament_index/resource_index/package_run_dependencies/g1_moveit_config
+[1.289s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/ament_index/resource_index/parent_prefix_path/g1_moveit_config
+[1.291s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/environment/ament_prefix_path.sh
+[1.293s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/environment/ament_prefix_path.dsv
+[1.294s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/environment/path.sh
+[1.296s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/environment/path.dsv
+[1.298s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/local_setup.bash
+[1.300s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/local_setup.sh
+[1.303s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/local_setup.zsh
+[1.305s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/local_setup.dsv
+[1.307s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/package.dsv
+[1.309s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/ament_index/resource_index/packages/g1_moveit_config
+[1.311s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/cmake/g1_moveit_configConfig.cmake
+[1.313s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/cmake/g1_moveit_configConfig-version.cmake
+[1.315s] -- Symlinking: /home/ntu/g1ws/g1cont/install/g1_moveit_config/share/g1_moveit_config/package.xml
+[1.318s] Invoked command in '/home/ntu/g1ws/g1cont/build/g1_moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/g1cont/build/g1_moveit_config

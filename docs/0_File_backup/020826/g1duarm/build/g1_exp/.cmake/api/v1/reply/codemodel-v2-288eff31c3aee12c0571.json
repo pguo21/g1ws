@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-3b1231af9c5c9ae34777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "g1_exp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "experiment_a_linearity::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-experiment_a_linearity-ade29de9015502d0cba4.json",
+					"name" : "experiment_a_linearity",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "experiment_b_guidance::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-experiment_b_guidance-02a19bdf27e0590aca4e.json",
+					"name" : "experiment_b_guidance",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "experiment_c_e2e::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-experiment_c_e2e-fa5b8582488a18e45bff.json",
+					"name" : "experiment_c_e2e",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_exp_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_exp_uninstall-b56119cc0fb35b217219.json",
+					"name" : "g1_exp_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-45a10a728317ed2dabb3.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_exp",
+		"source" : "/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_exp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

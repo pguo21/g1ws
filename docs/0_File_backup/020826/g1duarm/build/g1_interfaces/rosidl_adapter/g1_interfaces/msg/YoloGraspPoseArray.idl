@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/YoloGraspPoseArray.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/YoloGraspPose.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "YoloGraspPoseArray: YOLO 检测输出的抓取姿态数组" "\n"
+      "对应 active_vision_pkg 的 /yolo_grasp_poses Topic" "\n"
+      "" "\n"
+      "由 YOLO 节点发布，Interface 节点订阅" "\n"
+      "frame_id 应为 torso_link (与 MoveIt/Task/Executor 对齐)")
+    struct YoloGraspPoseArray {
+      std_msgs::msg::Header header;
+
+      sequence<g1_interfaces::msg::YoloGraspPose> detections;
+    };
+  };
+};

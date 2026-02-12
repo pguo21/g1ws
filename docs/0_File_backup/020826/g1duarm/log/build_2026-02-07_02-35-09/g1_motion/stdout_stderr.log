@@ -1,0 +1,63 @@
+[  9%] [32mBuilding CXX object CMakeFiles/g1_motion_controlros.dir/src/g1_motion_controlros.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/ik_joints_holder.cpp.o[0m
+[ 27%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/trajectory_holders.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/semantic_modules.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/modules/grasp_module.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/modules/place_module.cpp.o[0m
+In file included from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/../../../../example/src/include/common/base_client.hpp:11[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/../../../../example/src/include/g1/g1_motion_switch_client.hpp:11[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/include/g1_motion/control/g1_motion_controlros.hpp:38[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/src/g1_motion_controlros.cpp:14[m[K:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/../../../../example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+   13 | #define UT_PRINT_ERR(code, error)                         \
+      |                                                            
+[ 63%] [32m[1mLinking CXX static library libg1_motion_executor_lib.a[0m
+[ 72%] Built target g1_motion_executor_lib
+[ 81%] [32mBuilding CXX object CMakeFiles/g1_motion_executor.dir/src/g1_motion_executor.cpp.o[0m
+[ 90%] [32m[1mLinking CXX executable g1_motion_controlros[0m
+[ 90%] Built target g1_motion_controlros
+[100%] [32m[1mLinking CXX executable g1_motion_executor[0m
+[100%] Built target g1_motion_executor
+-- Install configuration: "Release"
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/g1_motion_controlros
+-- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/g1_motion_controlros" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/g1_motion_executor
+-- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/g1_motion/g1_motion_executor" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/lib/libg1_motion_executor_lib.a
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/common
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/utils
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/control
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/control/g1_motion_controlros.hpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/ik_joints_holder.hpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/g1_motion_executor.hpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/place_module.hpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/ik_kinematic_functions.hpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/trajectory_holders.hpp
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/semantic_modules.hpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/g1_motion/executor/grasp_module.hpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/include/motor_crc_hg.h
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/config
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/config/g1_motion_executor.yaml
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/config/g1_motion_controlros.yaml
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/config/g1_joint_config.yaml
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/launch
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/launch/test_ik.launch.py
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/launch/test_planmotion_init.launch.py
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/ament_index/resource_index/package_run_dependencies/g1_motion
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/ament_index/resource_index/parent_prefix_path/g1_motion
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/environment/ament_prefix_path.sh
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/environment/path.sh
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/environment/path.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/local_setup.bash
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/local_setup.sh
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/local_setup.zsh
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/local_setup.dsv
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/package.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/ament_index/resource_index/packages/g1_motion
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/cmake/g1_motionConfig.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/cmake/g1_motionConfig-version.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion/share/g1_motion/package.xml

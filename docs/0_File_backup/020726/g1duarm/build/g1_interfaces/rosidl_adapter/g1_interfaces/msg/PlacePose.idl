@@ -1,0 +1,27 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/PlacePose.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/PlaceCOMP.idl"
+#include "geometry_msgs/msg/PoseStamped.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "PlacePose: 对应文档中的 place_pose<placePose_stamped, place_COMP>" "\n"
+      "放置姿态完整信息" "\n"
+      "" "\n"
+      "包含:" "\n"
+      "- place_pose_stamped: 放置位姿 (geometry_msgs/PoseStamped)" "\n"
+      "- place_comp: 放置额外信息")
+    struct PlacePose {
+      @verbatim (language="comment", text=
+        "放置位姿")
+      geometry_msgs::msg::PoseStamped place_pose_stamped;
+
+      @verbatim (language="comment", text=
+        "放置额外信息")
+      g1_interfaces::msg::PlaceCOMP place_comp;
+    };
+  };
+};

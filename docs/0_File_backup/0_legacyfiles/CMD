@@ -1,0 +1,67 @@
+cd /home/ntu/g1ws/unitree_ros2
+source setup.sh
+cd /home/ntu/g1ws/unitree_ros2/example
+ros2 run unitree_ros2_example g1_dual_arm_RT ./src/src/g1/lowlevel/behavior_lib/ motion
+
+ros2 run active_vision_pkg yolo_grasp_node
+
+
+
+
+
+
+g1control_py
+
+
+这样吧，我有个想法，你先帮我看下有没有问题：
+
+1. 调整/home/ntu/g1ws/unitree_ros2/g1control_py/src/src里面的g1_remote_control.py节点，让这个节点满足下面功能：通过g1的ros2 topic /lowstate去接收遥控器的40位码，然后参照g1_console_decoder.py将遥控器的按键与遥控器的代码映射好。接着将映射好的码通过topic /remotecontrol 发布出去 ；
+2. 进入conda tv环境，在conda环境tv下安装ros2和相应的ros2功能包，基于conda tv下写一个ros2节点ik_calculation.py来专门接收g1_remote_control.py节点发出的遥控器的按键与遥控器的代码映射的数据，然后在节点里面定义遥控器按键与机器人状态的关系。首先默认左边和右边遥杆的x和y分别对应g1左臂和右臂末端的x和y方向，其次两条手臂的z方向分别需要长按L1或R1来实现上升，长按L2或R2来实现下降。这个节点会根据遥控器此刻的数据，对比上一刻的数据来判断，这个时刻遥控器在执行什么操作，然后输出两个手臂末端的位置，而且要确保输出的数据符合xr_teleoperate包里面的robot_arm.py 和 robot_arm_ik.py的数据输入格式。最后，得到两个手臂末端的位置信息后，调用IK模组进行g1双臂关节位置的计算，最后得到每个关节的位置信息，发布到我自己写的/g1_pose 话题；
+3. 回到本地环境，写一个节点来订阅ik_calculation.py的/g1_pose，然后参考unitree_ros2开发包的low level案例，将/g1_pose的数据格式改成\lowcmd的格式，然后发布到\lowcmd中，实现遥操
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Activate the conda environment where pinocchio and other dependencies are installed
+# source ~/miniconda3/etc/profile.d/conda.sh
+# conda activate tv                   
+# source $HOME/g1ws/unitree_ros2/g1control_py/install/setup.bash
+# source $HOME/g1ws/unitree_ros2/g1arm/install/setup.bash
+
+
+
+
+
+
+
+
+
+
+
+	为什么执行失败？
+
+这个环境变量在哪里？ 有些错误，我的planning整不出来
+
+这些路径都是干什么的？为什么会影响这个系统？
+你卸载全部moveit 组件，我们重新安装
+这个消息哪里来的？
+为什么会有这种错误？你检查下我g1duarm的所有文件内容
+不对，我看到的是数据结构的错误，你仔细看看terminal
+
+别禁止，我当然知道ROS2 消息的内存布局与原始 Unitree SDK 的数据结构不同，所以要转换才对。你可以看下example/src/src/g1/lowlevel 下面的g1_dual_arm_example.cpp文件怎么处理这个的
+
+是不是插值的问题？发送频率的问题？还是什么问题？
+在我运行左臂规划的时候，为什么会报错？而且单独规划左臂为什么不工作？
+

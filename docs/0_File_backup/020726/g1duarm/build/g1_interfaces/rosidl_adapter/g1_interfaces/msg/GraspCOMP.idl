@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/GraspCOMP.msg
+// generated code does not contain a copyright notice
+
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "GraspCOMP: 对应文档中的 grasp_COMP" "\n"
+      "抓取点额外信息 (与 graspPose_stamped 同级)" "\n"
+      "" "\n"
+      "注意: 此结构体可扩展，目前只有 confidence" "\n"
+      "未来可能添加: gripper_width, approach_direction, etc.")
+    struct GraspCOMP {
+      @verbatim (language="comment", text=
+        "抓取置信度 [0, 1]")
+      double confidence;
+    };
+  };
+};

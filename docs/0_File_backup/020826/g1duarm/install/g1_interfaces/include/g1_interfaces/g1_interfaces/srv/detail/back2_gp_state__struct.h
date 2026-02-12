@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_interfaces/rosidl_generator_c/g1_interfaces/srv/detail/back2_gp_state__struct.h

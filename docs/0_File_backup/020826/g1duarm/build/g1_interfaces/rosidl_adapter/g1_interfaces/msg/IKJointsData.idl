@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/IKJointsData.msg
+// generated code does not contain a copyright notice
+
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "IKJointsData: 对应 ikJoints_Holder.q_sol_data" "\n"
+      "IK 求解的关节数据")
+    struct IKJointsData {
+      @verbatim (language="comment", text=
+        "关节名称列表")
+      sequence<string> joint_names;
+
+      @verbatim (language="comment", text=
+        "对应关节的解 (7 DOF values for G1 arm)")
+      sequence<double> positions;
+    };
+  };
+};

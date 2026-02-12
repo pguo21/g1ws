@@ -1,0 +1,1 @@
+moveit_ros_move_group;moveit_kinematics;moveit_planners;tf2_ros;xacro;g1_description;g1_rosControl;moveit_configs_utils;moveit_ros_visualization;robot_state_publisher;rviz2;rviz_common;rviz_default_plugins;trac_ik_kinematics_plugin

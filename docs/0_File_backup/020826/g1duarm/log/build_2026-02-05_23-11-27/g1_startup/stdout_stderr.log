@@ -1,0 +1,33 @@
+running develop
+running egg_info
+creating g1_startup.egg-info
+writing g1_startup.egg-info/PKG-INFO
+writing dependency_links to g1_startup.egg-info/dependency_links.txt
+writing requirements to g1_startup.egg-info/requires.txt
+writing top-level names to g1_startup.egg-info/top_level.txt
+writing manifest file 'g1_startup.egg-info/SOURCES.txt'
+reading manifest file 'g1_startup.egg-info/SOURCES.txt'
+writing manifest file 'g1_startup.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1-startup.egg-link (link to .)
+
+Installed /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup
+running symlink_data
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/ament_index
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/ament_index/resource_index
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/ament_index/resource_index/packages
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/resource/g1_startup -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/ament_index/resource_index/packages
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/package.xml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/.setup_assistant -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/launch
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/launch/g1_startup.launch.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/launch
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/trajectory_execution.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/moveit_controllers.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/moveit.rviz -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/joint_limits.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/pilz_cartesian_limits.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/g1.srdf -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/g1.urdf.xacro -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/ompl_planning.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/config/kinematics.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config

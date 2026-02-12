@@ -1,0 +1,24 @@
+[0.749s] Invoking command in '/home/ntu/g1ws/g1cont/build/g1_controller': PYTHONPATH=/home/ntu/g1ws/g1cont/build/g1_controller/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/g1cont/install/g1_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ntu/g1ws/g1cont/build/g1_controller/build --no-deps symlink_data
+[1.025s] running develop
+[1.212s] running egg_info
+[1.212s] creating g1_controller.egg-info
+[1.222s] writing g1_controller.egg-info/PKG-INFO
+[1.222s] writing dependency_links to g1_controller.egg-info/dependency_links.txt
+[1.222s] writing entry points to g1_controller.egg-info/entry_points.txt
+[1.222s] writing requirements to g1_controller.egg-info/requires.txt
+[1.223s] writing top-level names to g1_controller.egg-info/top_level.txt
+[1.223s] writing manifest file 'g1_controller.egg-info/SOURCES.txt'
+[1.245s] reading manifest file 'g1_controller.egg-info/SOURCES.txt'
+[1.245s] writing manifest file 'g1_controller.egg-info/SOURCES.txt'
+[1.257s] running build_ext
+[1.257s] Creating /home/ntu/g1ws/g1cont/install/g1_controller/lib/python3.10/site-packages/g1-controller.egg-link (link to .)
+[1.257s] Installing joint_trajectory_controller script to /home/ntu/g1ws/g1cont/install/g1_controller/lib/g1_controller
+[1.258s] 
+[1.258s] Installed /home/ntu/g1ws/g1cont/build/g1_controller
+[1.258s] running symlink_data
+[1.258s] creating /home/ntu/g1ws/g1cont/install/g1_controller/share/ament_index
+[1.258s] creating /home/ntu/g1ws/g1cont/install/g1_controller/share/ament_index/resource_index
+[1.258s] creating /home/ntu/g1ws/g1cont/install/g1_controller/share/ament_index/resource_index/packages
+[1.258s] symbolically linking /home/ntu/g1ws/g1cont/build/g1_controller/resource/g1_controller -> /home/ntu/g1ws/g1cont/install/g1_controller/share/ament_index/resource_index/packages
+[1.258s] symbolically linking /home/ntu/g1ws/g1cont/build/g1_controller/package.xml -> /home/ntu/g1ws/g1cont/install/g1_controller/share/g1_controller
+[1.284s] Invoked command in '/home/ntu/g1ws/g1cont/build/g1_controller' returned '0': PYTHONPATH=/home/ntu/g1ws/g1cont/build/g1_controller/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/g1cont/install/g1_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ntu/g1ws/g1cont/build/g1_controller/build --no-deps symlink_data

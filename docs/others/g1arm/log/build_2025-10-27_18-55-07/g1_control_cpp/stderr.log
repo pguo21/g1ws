@@ -1,0 +1,50 @@
+CMake Warning (dev) at /opt/ros/foxy/share/ament_cmake_core/cmake/core/python.cmake:22 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /opt/ros/foxy/share/ament_cmake_core/cmake/core/all.cmake:53 (include)
+  /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_core-extras.cmake:17 (include)
+  /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+  /opt/ros/humble/share/controller_manager/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)
+  /opt/ros/humble/share/controller_manager/cmake/controller_managerConfig.cmake:41 (include)
+  CMakeLists.txt:22 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp: In member function ‘virtual hardware_interface::CallbackReturn g1_control_cpp::G1ArmSDK::on_configure(const rclcpp_lifecycle::State&)’:
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp:81:91: warning: unused parameter ‘previous_state’ [-Wunused-parameter]
+   81 | hardware_interface::CallbackReturn G1ArmSDK::on_configure(const rclcpp_lifecycle::State & previous_state)
+      |                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp: In member function ‘virtual hardware_interface::CallbackReturn g1_control_cpp::G1ArmSDK::on_activate(const rclcpp_lifecycle::State&)’:
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp:126:18: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<hardware_interface::ComponentInfo>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  126 |   for (int j=0; j<info_.joints.size(); ++j) {
+      |                 ~^~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/node.hpp:40,
+                 from /home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/include/g1_control_cpp/g1_arm_sdk.hpp:13,
+                 from /home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp:1:
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp:134:32: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 5 has type ‘int’ [-Wformat=]
+  134 |     RCLCPP_DEBUG(get_logger(), "hw_commands_[%ld]: %f", j, hw_commands_[j]);
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~  ~
+      |                                                         |
+      |                                                         int
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp:134:48: note: format string is defined here
+  134 |     RCLCPP_DEBUG(get_logger(), "hw_commands_[%ld]: %f", j, hw_commands_[j]);
+      |                                              ~~^
+      |                                                |
+      |                                                long int
+      |                                              %d
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp: In member function ‘virtual hardware_interface::return_type g1_control_cpp::G1ArmSDK::read(const rclcpp::Time&, const rclcpp::Duration&)’:
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp:191:19: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<hardware_interface::ComponentInfo>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  191 |   for (int j=0u; j<info_.joints.size(); j++) {
+      |                  ~^~~~~~~~~~~~~~~~~~~~
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp:171:84: warning: unused parameter ‘period’ [-Wunused-parameter]
+  171 | return_type G1ArmSDK::read(const rclcpp::Time & /*time*/, const rclcpp::Duration & period)
+      |                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp: In member function ‘virtual hardware_interface::return_type g1_control_cpp::G1ArmSDK::write(const rclcpp::Time&, const rclcpp::Duration&)’:
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_control_cpp/src/g1_arm_sdk.cpp:214:18: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<hardware_interface::ComponentInfo>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  214 |   for (int j=0; j<info_.joints.size(); ++j) {
+      |                 ~^~~~~~~~~~~~~~~~~~~~

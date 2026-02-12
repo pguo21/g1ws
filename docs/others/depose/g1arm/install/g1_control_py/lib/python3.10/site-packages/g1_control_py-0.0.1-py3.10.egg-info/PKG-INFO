@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: g1-control-py
+Version: 0.0.1
+Summary: ROS 2 package to subscribe to /cmd_vel topic
+Maintainer: Sam Choy
+Maintainer-email: sam@aukilabs.com
+License: Apache-2.0

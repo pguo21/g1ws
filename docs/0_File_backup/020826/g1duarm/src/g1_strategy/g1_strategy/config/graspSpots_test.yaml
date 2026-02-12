@@ -1,0 +1,90 @@
+# G1 DuArm 抓取点测试-配置文件 (graspSpots_test.yaml)
+# 版本: V1.0
+# 日期: 2026-02-05
+# 
+# 根据 Interface 文档 V1.2:
+#   - 格式与 yolo_grasp_pose[] 格式相同
+#
+# 坐标系约定:
+#   - frame_id: torso_link (与 MoveIt/Task/Executor 对齐)
+#   - 位姿单位: 位置(m), 姿态(四元数)
+#
+# 使用方式:
+#   1. Interface 节点加载本配置
+#   2. pointAssigned() 遍历 yolo_grasp_pose[]
+#   3. 如果 graspSpots_test.yaml -> class.type == yolo_grasp_pose -> class.type
+#      则将放置点信息放入 grasp_Target[]
+
+# 放置点列表
+# 格式与 yolo_grasp_pose[] 一致:
+#   - name: string (class.name)
+#   - type: string (class.type，用于匹配)
+#   - header: {frame_id, stamp}
+#   - pose: {position: {x,y,z}, orientation: {x,y,z,w}}
+#   - confidence: float64
+
+grasp_spots:
+  # 通用放置点 (type: default 匹配任何类型)
+  # - name: "jiandao"
+  #   type: "ring"
+  #   header:
+  #     frame_id: "torso_link"
+  #   pose:
+  #     position:
+  #       x: 0.291
+  #       y: -0.031
+  #       z: 0.0
+  #     orientation:
+  #       x: -0.26
+  #       y: 0.97
+  #       z: 0.0
+  #       w: 0.0
+  #   confidence: 0.86
+  
+  # - name: "niezi"
+  #   type: "nonring"
+  #   header:
+  #     frame_id: "torso_link"
+  #   pose:
+  #     position:
+  #       x: 0.291
+  #       y: 0.031
+  #       z: 0.0
+  #     orientation:
+  #       x: -0.419058
+  #       y: 0.907959
+  #       z: 0.0
+  #       w: 0.0
+  #   confidence: 0.952
+    
+  # - name: "lagou"
+  #   type: "ring"
+  #   header:
+  #     frame_id: "torso_link"
+  #   pose:
+  #     position:
+  #       x: 0.291
+  #       y: -0.15   # 调整到右臂舒适工作区，避免自碰撞
+  #       z: 0.0
+  #     orientation:
+  #       x: -0.5
+  #       y: 0.87
+  #       z: 0.0
+  #       w: 0.0
+  #   confidence: 0.9293
+
+   - name: "jiandao"
+     type: "ring"
+     header:
+       frame_id: "torso_link"
+     pose:
+       position:
+         x: 0.30
+         y: 0.065
+         z: -0.04
+       orientation:
+         x: -0.6369656427542396
+         y: 0.7708921908741055
+         z: 0.0
+         w: 0.0
+     confidence: 0.952

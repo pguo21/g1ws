@@ -1,0 +1,4 @@
+timestamp,stage,object_id,object_name,arm,ik_success,sort_cost,grasp_target_variant,grasp_offset_variant,grasp_total_cost,place_total_cost,error_info
+2026-02-08 16:14:03.200616,INIT,4,qianzi,LEFT,False,1.7976931348623157e+308,,,0.0,0.0,
+2026-02-08 16:14:12.220598,INIT,4,qianzi,LEFT,False,1.7976931348623157e+308,,,0.0,0.0,
+2026-02-08 16:14:21.238505,INIT,4,qianzi,RIGHT,False,1.7976931348623157e+308,,,0.0,0.0,

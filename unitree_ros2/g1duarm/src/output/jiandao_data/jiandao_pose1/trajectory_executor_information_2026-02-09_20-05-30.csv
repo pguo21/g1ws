@@ -1,0 +1,2 @@
+timestamp,object_id,object_name,arm,action_type,segment_type,traj_id,traj_planner,plan_time,traj_distance,traj_duration,max_velocity,avg_velocity,max_acceleration,avg_acceleration,num_points,q_start,q_end
+2026-02-09_20-05-30,4,"qianzi","LEFT","BOTH","FREE_SPACE",1,"RRTstar",5.431554,3.192812,2.925183,0.750000,0.348826,2.000000,0.292188,31,"[0.7871;0.2836;-0.0075;-0.7739;0.0023;0.0073;-0.0009]","[-1.1255;0.6363;-1.3803;0.5625;-1.1117;1.1934;-0.3056]"

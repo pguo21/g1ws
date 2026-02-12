@@ -1,0 +1,36 @@
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn g1_control_cpp::G1ArmSDK::on_configure(const rclcpp_lifecycle::State&)[m[K’:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:81:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kprevious_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   81 | hardware_interface::CallbackReturn G1ArmSDK::on_configure([01;35m[Kconst rclcpp_lifecycle::State & previous_state[m[K)
+      |                                                           [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn g1_control_cpp::G1ArmSDK::on_activate(const rclcpp_lifecycle::State&)[m[K’:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:126:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<hardware_interface::ComponentInfo>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  126 |   for (int j=0; [01;35m[Kj<info_.joints.size()[m[K; ++j) {
+      |                 [01;35m[K~^~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:40[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/include/g1_control_cpp/g1_arm_sdk.hpp:13[m[K,
+                 from [01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:1[m[K:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:134:32:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%ld[m[K’ expects argument of type ‘[01m[Klong int[m[K’, but argument 5 has type ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  134 |     RCLCPP_DEBUG(get_logger(), [01;35m[K"hw_commands_[%ld]: %f"[m[K, [32m[Kj[m[K, hw_commands_[j]);
+      |                                [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K  [32m[K~[m[K
+      |                                                         [32m[K|[m[K
+      |                                                         [32m[Kint[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:134:48:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  134 |     RCLCPP_DEBUG(get_logger(), "hw_commands_[[01;36m[K%ld[m[K]: %f", j, hw_commands_[j]);
+      |                                              [01;36m[K~~^[m[K
+      |                                                [01;36m[K|[m[K
+      |                                                [01;36m[Klong int[m[K
+      |                                              [32m[K%d[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type g1_control_cpp::G1ArmSDK::read(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:192:19:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<hardware_interface::ComponentInfo>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  192 |   for (int j=0u; [01;35m[Kj<info_.joints.size()[m[K; j++) {
+      |                  [01;35m[K~^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:171:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kperiod[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  171 | return_type G1ArmSDK::read(const rclcpp::Time & /*time*/, [01;35m[Kconst rclcpp::Duration & period[m[K)
+      |                                                           [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type g1_control_cpp::G1ArmSDK::write(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/src/g1_arm_sdk.cpp:215:18:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<hardware_interface::ComponentInfo>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  215 |   for (int j=0; [01;35m[Kj<info_.joints.size()[m[K; ++j) {
+      |                 [01;35m[K~^~~~~~~~~~~~~~~~~~~~[m[K

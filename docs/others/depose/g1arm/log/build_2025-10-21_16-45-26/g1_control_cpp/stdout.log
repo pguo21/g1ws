@@ -1,0 +1,51 @@
+-- Found controller_manager: 2.52.0 (/opt/ros/humble/share/controller_manager/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 1.3.4 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found unitree_hg: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/share/unitree_hg/cmake)
+-- Configuring done (1.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp
+[ 33%] [32mBuilding CXX object CMakeFiles/g1_control_cpp.dir/src/g1_arm_sdk.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/g1_control_cpp.dir/src/motor_crc_hg.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library libg1_control_cpp.so[0m
+[100%] Built target g1_control_cpp
+-- Install configuration: "Release"
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/g1_control_cpp.xml
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/common
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/common/motor_crc_hg.h
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/g1_control_cpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/g1_control_cpp/g1_arm_sdk.hpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/launch
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/launch/g1_control.launch.py
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/lib/libg1_control_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/lib/libg1_control_cpp.so" to ""
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/library_path.sh
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/library_path.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/package_run_dependencies/g1_control_cpp
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/parent_prefix_path/g1_control_cpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/ament_prefix_path.sh
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/path.sh
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/path.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.bash
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.sh
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.zsh
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.dsv
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/package.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/packages/g1_control_cpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/g1_control_cpp
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/export_g1_control_cppExport.cmake
+-- Installing: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/export_g1_control_cppExport-release.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/g1_control_cppConfig.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/g1_control_cppConfig-version.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/package.xml

@@ -1,0 +1,5 @@
+timestamp,stage,object_id,object_name,arm,ik_success,sort_cost,grasp_target_variant,grasp_offset_variant,grasp_total_cost,place_total_cost,error_info
+2026-02-08 16:15:09.208017,INIT,1,jiandao,LEFT,True,31.59799457260458,symmetric,symmetric,31.59799457260458,0.0,
+2026-02-08 16:15:09.208054,INIT,1,jiandao,LEFT,True,34.76711342794167,,,0.0,34.76711342794167,
+2026-02-08 16:15:18.230077,INIT,2,lagou,LEFT,False,1.7976931348623157e+308,,,0.0,0.0,
+2026-02-08 16:15:27.248333,INIT,2,lagou,RIGHT,False,1.7976931348623157e+308,,,0.0,0.0,

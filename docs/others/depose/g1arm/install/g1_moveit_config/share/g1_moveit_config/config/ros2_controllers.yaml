@@ -1,0 +1,114 @@
+# This config file is used by ros2_control
+# Configuration for G1 Humanoid Robot - Physical Hardware
+# 
+# ⚠️ IMPORTANT SAFETY NOTES:
+# - This configuration is for PHYSICAL ROBOT control
+# - Conservative parameters are used for safety
+# - Velocity and acceleration limits are set to prevent damage
+# - For simulation, use higher values in test_pipeline configuration
+#
+# Author: GitHub Copilot
+# Date: 2025-10-21
+
+controller_manager:
+  ros__parameters:
+    update_rate: 200  # Hz - Increased for better control (was 100)
+
+    dual_arm_controller:
+      type: joint_trajectory_controller/JointTrajectoryController
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+dual_arm_controller:
+  ros__parameters:
+    joints:
+      # 腰部关节暂时屏蔽（如果需要可以重新启用）
+      # - waist_yaw_joint
+      # - waist_roll_joint
+      # - waist_pitch_joint
+      
+      # 左臂关节 (7-DOF)
+      - left_shoulder_pitch_joint
+      - left_shoulder_roll_joint
+      - left_shoulder_yaw_joint
+      - left_elbow_joint
+      - left_wrist_roll_joint
+      - left_wrist_pitch_joint
+      - left_wrist_yaw_joint
+      
+      # 右臂关节 (7-DOF)
+      - right_shoulder_pitch_joint
+      - right_shoulder_roll_joint
+      - right_shoulder_yaw_joint
+      - right_elbow_joint
+      - right_wrist_roll_joint
+      - right_wrist_pitch_joint
+      - right_wrist_yaw_joint
+    
+    command_interfaces:
+      - position
+    
+    state_interfaces:
+      - position
+      - velocity
+
+    # Publishing rates
+    state_publish_rate: 200.0  # Hz - Joint state publishing frequency
+    action_monitor_rate: 20.0  # Hz - Action goal monitoring frequency
+
+    # Trajectory execution parameters
+    allow_partial_joints_goal: true  # 允许部分关节轨迹，controller会自动用当前值填充未指定的关节
+    open_loop_control: true          # 开环控制模式（适用于位置控制）
+    allow_integration_in_goal_trajectories: true
+    
+    # Tolerances for trajectory execution
+    constraints:
+      stopped_velocity_tolerance: 0.02  # rad/s - Velocity threshold to consider joint stopped (increased for safety)
+      goal_time: 0.5  # seconds - Time tolerance for reaching goal (increased from 0.0 for physical robot)
+      
+      # Per-joint goal tolerances (applied to all joints)
+      # These ensure the robot reaches the target within acceptable error
+      left_shoulder_pitch_joint:
+        trajectory: 0.05  # rad - Max deviation during trajectory
+        goal: 0.02        # rad - Max deviation at goal position
+      left_shoulder_roll_joint:
+        trajectory: 0.05
+        goal: 0.02
+      left_shoulder_yaw_joint:
+        trajectory: 0.05
+        goal: 0.02
+      left_elbow_joint:
+        trajectory: 0.05
+        goal: 0.02
+      left_wrist_roll_joint:
+        trajectory: 0.05
+        goal: 0.02
+      left_wrist_pitch_joint:
+        trajectory: 0.05
+        goal: 0.02
+      left_wrist_yaw_joint:
+        trajectory: 0.05
+        goal: 0.02
+      
+      right_shoulder_pitch_joint:
+        trajectory: 0.05
+        goal: 0.02
+      right_shoulder_roll_joint:
+        trajectory: 0.05
+        goal: 0.02
+      right_shoulder_yaw_joint:
+        trajectory: 0.05
+        goal: 0.02
+      right_elbow_joint:
+        trajectory: 0.05
+        goal: 0.02
+      right_wrist_roll_joint:
+        trajectory: 0.05
+        goal: 0.02
+      right_wrist_pitch_joint:
+        trajectory: 0.05
+        goal: 0.02
+      right_wrist_yaw_joint:
+        trajectory: 0.05
+        goal: 0.02

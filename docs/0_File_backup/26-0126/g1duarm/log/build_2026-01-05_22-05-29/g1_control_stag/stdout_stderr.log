@@ -1,0 +1,37 @@
+running egg_info
+creating ../../build/g1_control_stag/g1_control_stag.egg-info
+writing ../../build/g1_control_stag/g1_control_stag.egg-info/PKG-INFO
+writing dependency_links to ../../build/g1_control_stag/g1_control_stag.egg-info/dependency_links.txt
+writing entry points to ../../build/g1_control_stag/g1_control_stag.egg-info/entry_points.txt
+writing requirements to ../../build/g1_control_stag/g1_control_stag.egg-info/requires.txt
+writing top-level names to ../../build/g1_control_stag/g1_control_stag.egg-info/top_level.txt
+writing manifest file '../../build/g1_control_stag/g1_control_stag.egg-info/SOURCES.txt'
+reading manifest file '../../build/g1_control_stag/g1_control_stag.egg-info/SOURCES.txt'
+writing manifest file '../../build/g1_control_stag/g1_control_stag.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build/lib
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build/lib/g1_control_stag
+copying g1_control_stag/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build/lib/g1_control_stag
+copying g1_control_stag/g1_control_stag_node.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build/lib/g1_control_stag
+running install
+running install_lib
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages/g1_control_stag
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build/lib/g1_control_stag/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages/g1_control_stag
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/build/lib/g1_control_stag/g1_control_stag_node.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages/g1_control_stag
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages/g1_control_stag/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages/g1_control_stag/g1_control_stag_node.py to g1_control_stag_node.cpython-310.pyc
+running install_data
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/share/ament_index
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/share/ament_index/resource_index
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/share/ament_index/resource_index/packages
+copying resource/g1_control_stag -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/share/ament_index/resource_index/packages
+copying package.xml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/share/g1_control_stag
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/share/g1_control_stag/launch
+copying launch/g1_control_stag.launch.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/share/g1_control_stag/launch
+running install_egg_info
+Copying ../../build/g1_control_stag/g1_control_stag.egg-info to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/python3.10/site-packages/g1_control_stag-0.0.0-py3.10.egg-info
+running install_scripts
+Installing g1_control_stag script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag/lib/g1_control_stag
+writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_control_stag/install.log'

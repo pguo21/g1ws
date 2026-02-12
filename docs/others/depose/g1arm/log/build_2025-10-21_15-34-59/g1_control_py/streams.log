@@ -1,0 +1,26 @@
+[0.791s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_py': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1_control_py build --build-base /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build install --record /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/install.log --single-version-externally-managed install_data
+[1.071s] running egg_info
+[1.081s] writing ../../build/g1_control_py/g1_control_py.egg-info/PKG-INFO
+[1.081s] writing dependency_links to ../../build/g1_control_py/g1_control_py.egg-info/dependency_links.txt
+[1.081s] writing entry points to ../../build/g1_control_py/g1_control_py.egg-info/entry_points.txt
+[1.081s] writing requirements to ../../build/g1_control_py/g1_control_py.egg-info/requires.txt
+[1.081s] writing top-level names to ../../build/g1_control_py/g1_control_py.egg-info/top_level.txt
+[1.102s] reading manifest file '../../build/g1_control_py/g1_control_py.egg-info/SOURCES.txt'
+[1.103s] writing manifest file '../../build/g1_control_py/g1_control_py.egg-info/SOURCES.txt'
+[1.103s] running build
+[1.103s] running build_py
+[1.103s] running install
+[1.106s] running install_lib
+[1.118s] running install_data
+[1.118s] running install_egg_info
+[1.129s] removing '/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py-0.0.1-py3.10.egg-info' (and everything under it)
+[1.129s] Copying ../../build/g1_control_py/g1_control_py.egg-info to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py-0.0.1-py3.10.egg-info
+[1.129s] running install_scripts
+[1.170s] Installing cmd_vel_translator script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.170s] Installing dummy_joint_state_publisher script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.170s] Installing goal_pose_republisher script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.171s] Installing init_pelvis_pose script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.171s] Installing lowstate_translator script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.171s] Installing odom_translator script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.171s] writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/install.log'
+[1.191s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_py' returned '0': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1_control_py build --build-base /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build install --record /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/install.log --single-version-externally-managed install_data

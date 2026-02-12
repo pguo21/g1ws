@@ -1,0 +1,4 @@
+source;share/AR4_SG1_assembly/local_setup.bash
+source;share/AR4_SG1_assembly/local_setup.dsv
+source;share/AR4_SG1_assembly/local_setup.sh
+source;share/AR4_SG1_assembly/local_setup.zsh

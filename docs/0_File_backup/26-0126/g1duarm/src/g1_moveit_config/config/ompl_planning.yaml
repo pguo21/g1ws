@@ -1,0 +1,109 @@
+planning_plugin: ompl_interface/OMPLPlanner
+request_adapters: >-
+  default_planner_request_adapters/AddTimeOptimalParameterization
+  default_planner_request_adapters/ResolveConstraintFrames
+  default_planner_request_adapters/FixWorkspaceBounds
+  default_planner_request_adapters/FixStartStateBounds
+  default_planner_request_adapters/FixStartStateCollision
+  default_planner_request_adapters/FixStartStatePathConstraints
+start_state_max_bounds_error: 0.1
+
+# Planning groups configurations
+# planner: SBL, EST, LBKPIECE, BKPIECE, KPIECE, RRT, RRTConnect, RRTstar, TRRT, PRM, PRMstar
+left_arm:
+  planner_configs:
+    - SBL
+    - EST
+    - LBKPIECE
+    - BKPIECE
+    - KPIECE
+    - RRT
+    - RRTConnect
+    - RRTstar
+    - TRRT
+    - PRM
+    - PRMstar
+  projection_evaluator: joints(left_shoulder_pitch_joint,left_shoulder_roll_joint)
+  longest_valid_segment_fraction: 0.01
+
+right_arm:
+  planner_configs:
+    - SBL
+    - EST
+    - LBKPIECE
+    - BKPIECE
+    - KPIECE
+    - RRT
+    - RRTConnect
+    - RRTstar
+    - TRRT
+    - PRM
+    - PRMstar
+  projection_evaluator: joints(right_shoulder_pitch_joint,right_shoulder_roll_joint)
+  longest_valid_segment_fraction: 0.01
+
+dual_arm:
+  planner_configs:
+    - SBL
+    - EST
+    - LBKPIECE
+    - BKPIECE
+    - KPIECE
+    - RRT
+    - RRTConnect
+    - RRTstar
+    - TRRT
+    - PRM
+    - PRMstar
+  projection_evaluator: joints(left_shoulder_pitch_joint,left_shoulder_roll_joint,right_shoulder_pitch_joint,right_shoulder_roll_joint)
+  longest_valid_segment_fraction: 0.01
+
+# OMPL planner specific configurations
+planner_configs:
+  SBL:
+    type: geometric::SBL
+    range: 0.3  # Max motion added to tree (increased from 0.0)
+  EST:
+    type: geometric::EST
+    range: 0.0  # Max motion added to tree
+    goal_bias: 0.05  # Probability of sampling goal state
+  LBKPIECE:
+    type: geometric::LBKPIECE
+    range: 0.0  # Max motion added to tree
+    border_fraction: 0.9  # Fraction of time focused on border
+    min_valid_path_fraction: 0.5  # Min fraction of valid path
+  BKPIECE:
+    type: geometric::BKPIECE
+    range: 0.0  # Max motion added to tree
+    border_fraction: 0.9  # Fraction of time focused on border
+    failed_expansion_score_factor: 0.5  # Expansion score factor
+  KPIECE:
+    type: geometric::KPIECE
+    range: 0.0  # Max motion added to tree
+    goal_bias: 0.05  # Probability of sampling goal state
+    border_fraction: 0.9  # Fraction of time focused on border
+    failed_expansion_score_factor: 0.5  # Expansion score factor
+  RRT:
+    type: geometric::RRT
+    range: 0.0  # Max motion added to tree
+    goal_bias: 0.05  # Probability of sampling goal state
+  RRTConnect:
+    type: geometric::RRTConnect
+    range: 0.3  # Max motion added to tree (increased from 0.0)
+  RRTstar:
+    type: geometric::RRTstar
+    range: 0.3  # Max motion added to tree (increased from 0.0)
+    goal_bias: 0.05  # Probability of sampling goal state
+    delay_collision_checking: 1  # Check collision less frequently
+  TRRT:
+    type: geometric::TRRT
+    range: 0.0  # Max motion added to tree
+    goal_bias: 0.05  # Probability of sampling goal state
+    frountier_threshold: 0.0  # Frountier threshold
+    frountier_node_ratio: 0.1  # Frountier node ratio
+    temp_change_factor: 2.0  # Temperature change factor
+  PRM:
+    type: geometric::PRM
+    max_nearest_neighbors: 10  # Use k nearest neighbors
+  PRMstar:
+    type: geometric::PRMstar

@@ -1,0 +1,146 @@
+[0.013s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/g1arm/g1_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description
+[0.277s] CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.278s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.278s]   CMake.
+[0.278s] 
+[0.278s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.278s]   to tell CMake that the project requires at least <min> but has been updated
+[0.278s]   to work with policies introduced by <max> or earlier.
+[0.279s] 
+[0.279s] 
+[0.279s] CMake Warning (dev) at /opt/ros/foxy/share/ament_cmake_core/cmake/core/python.cmake:22 (find_package):
+[0.279s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[0.279s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[0.279s]   the cmake_policy command to set the policy and suppress this warning.
+[0.279s] 
+[0.279s] Call Stack (most recent call first):
+[0.280s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/all.cmake:53 (include)
+[0.280s]   /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_core-extras.cmake:17 (include)
+[0.280s]   /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+[0.281s]   /opt/ros/foxy/share/ament_cmake/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)
+[0.281s]   /opt/ros/foxy/share/ament_cmake/cmake/ament_cmakeConfig.cmake:41 (include)
+[0.281s]   CMakeLists.txt:3 (find_package)
+[0.281s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.281s] 
+[0.281s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.281s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.281s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.281s] -- Configuring done (0.1s)
+[0.281s] -- Generating done (0.0s)
+[0.281s] -- Build files have been written to: /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description
+[0.283s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/g1arm/g1_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description
+[0.283s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description -- -j32 -l32
+[0.344s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description -- -j32 -l32
+[0.401s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description
+[0.459s] -- Install configuration: ""
+[0.459s] -- Execute custom install script
+[0.460s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/README.md
+[0.462s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/g1_body29_hand14.urdf
+[0.464s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/g1_body29_hand14.xml
+[0.466s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/L_hand_base_link.STL
+[0.468s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link11_L.STL
+[0.470s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link11_R.STL
+[0.472s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link12_L.STL
+[0.474s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link12_R.STL
+[0.476s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link13_L.STL
+[0.478s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link13_R.STL
+[0.480s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link14_L.STL
+[0.482s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link14_R.STL
+[0.484s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link15_L.STL
+[0.486s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link15_R.STL
+[0.488s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link16_L.STL
+[0.490s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link16_R.STL
+[0.491s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link17_L.STL
+[0.493s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link17_R.STL
+[0.495s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link18_L.STL
+[0.497s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link18_R.STL
+[0.499s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link19_L.STL
+[0.501s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link19_R.STL
+[0.503s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link20_L.STL
+[0.505s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link20_R.STL
+[0.507s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link21_L.STL
+[0.509s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link21_R.STL
+[0.511s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link22_L.STL
+[0.513s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link22_R.STL
+[0.515s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/R_hand_base_link.STL
+[0.517s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/head_link.STL
+[0.519s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_ankle_pitch_link.STL
+[0.521s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_ankle_roll_link.STL
+[0.523s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_elbow_link.STL
+[0.525s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_index_0_link.STL
+[0.527s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_index_1_link.STL
+[0.529s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_middle_0_link.STL
+[0.531s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_middle_1_link.STL
+[0.533s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_palm_link.STL
+[0.535s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_thumb_0_link.STL
+[0.537s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_thumb_1_link.STL
+[0.539s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_thumb_2_link.STL
+[0.541s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hip_pitch_link.STL
+[0.543s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hip_roll_link.STL
+[0.545s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hip_yaw_link.STL
+[0.547s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_knee_link.STL
+[0.549s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_rubber_hand.STL
+[0.551s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_shoulder_pitch_link.STL
+[0.553s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_shoulder_roll_link.STL
+[0.555s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_shoulder_yaw_link.STL
+[0.557s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_wrist_pitch_link.STL
+[0.559s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_wrist_roll_link.STL
+[0.561s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_wrist_roll_rubber_hand.STL
+[0.563s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_wrist_yaw_link.STL
+[0.565s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/logo_link.STL
+[0.567s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/pelvis.STL
+[0.569s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/pelvis_contour_link.STL
+[0.571s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_ankle_pitch_link.STL
+[0.573s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_ankle_roll_link.STL
+[0.574s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_elbow_link.STL
+[0.576s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_index_0_link.STL
+[0.578s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_index_1_link.STL
+[0.580s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_middle_0_link.STL
+[0.582s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_middle_1_link.STL
+[0.584s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_palm_link.STL
+[0.586s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_thumb_0_link.STL
+[0.588s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_thumb_1_link.STL
+[0.591s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_thumb_2_link.STL
+[0.593s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hip_pitch_link.STL
+[0.594s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hip_roll_link.STL
+[0.596s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hip_yaw_link.STL
+[0.598s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_knee_link.STL
+[0.600s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_rubber_hand.STL
+[0.602s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_shoulder_pitch_link.STL
+[0.604s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_shoulder_roll_link.STL
+[0.607s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_shoulder_yaw_link.STL
+[0.608s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_wrist_pitch_link.STL
+[0.610s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_wrist_roll_link.STL
+[0.612s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_wrist_roll_rubber_hand.STL
+[0.614s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_wrist_yaw_link.STL
+[0.616s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_constraint_L_link.STL
+[0.618s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_constraint_L_rod_link.STL
+[0.620s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_constraint_R_link.STL
+[0.622s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_constraint_R_rod_link.STL
+[0.624s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_link.STL
+[0.626s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_link_23dof_rev_1_0.STL
+[0.629s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_link_rev_1_0.STL
+[0.631s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_constraint_L.STL
+[0.633s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_constraint_R.STL
+[0.635s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_roll_link.STL
+[0.637s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_roll_link_rev_1_0.STL
+[0.639s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_support_link.STL
+[0.641s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_yaw_link.STL
+[0.643s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_yaw_link_rev_1_0.STL
+[0.645s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/launch/g1_description.launch.py
+[0.647s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/ament_index/resource_index/package_run_dependencies/g1_description
+[0.649s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/ament_index/resource_index/parent_prefix_path/g1_description
+[0.651s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/environment/ament_prefix_path.sh
+[0.653s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/environment/ament_prefix_path.dsv
+[0.655s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/environment/path.sh
+[0.657s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/environment/path.dsv
+[0.659s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/local_setup.bash
+[0.661s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/local_setup.sh
+[0.663s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/local_setup.zsh
+[0.665s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/local_setup.dsv
+[0.667s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/package.dsv
+[0.669s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/ament_index/resource_index/packages/g1_description
+[0.671s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/cmake/g1_descriptionConfig.cmake
+[0.672s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/cmake/g1_descriptionConfig-version.cmake
+[0.674s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/package.xml
+[0.677s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description

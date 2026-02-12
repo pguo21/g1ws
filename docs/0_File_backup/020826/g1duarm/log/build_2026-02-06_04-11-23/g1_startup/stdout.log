@@ -1,0 +1,38 @@
+running develop
+Removing /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1-startup.egg-link (link to .)
+running egg_info
+writing ../../../build/g1_startup/g1_startup.egg-info/PKG-INFO
+writing dependency_links to ../../../build/g1_startup/g1_startup.egg-info/dependency_links.txt
+writing requirements to ../../../build/g1_startup/g1_startup.egg-info/requires.txt
+writing top-level names to ../../../build/g1_startup/g1_startup.egg-info/top_level.txt
+reading manifest file '../../../build/g1_startup/g1_startup.egg-info/SOURCES.txt'
+writing manifest file '../../../build/g1_startup/g1_startup.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/build
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/build/lib
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/build/lib/g1_startup
+copying g1_startup/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/build/lib/g1_startup
+running install
+running install_lib
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1_startup
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/build/lib/g1_startup/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1_startup
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1_startup/__init__.py to __init__.cpython-310.pyc
+running install_data
+copying resource/g1_startup -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/ament_index/resource_index/packages
+copying package.xml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup
+copying .setup_assistant -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup
+copying launch/g1_startup.launch.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/launch
+copying config/trajectory_execution.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/moveit_controllers.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/moveit.rviz -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/joint_limits.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/pilz_cartesian_limits.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/g1.srdf -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/g1.urdf.xacro -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/ompl_planning.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/kinematics.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+running install_egg_info
+Copying ../../../build/g1_startup/g1_startup.egg-info to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1_startup-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/install.log'

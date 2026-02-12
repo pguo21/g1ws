@@ -1,0 +1,89 @@
+digraph G {
+  rankdir=LR;
+  node [shape=box, style=filled, fillcolor=lightblue];
+  edge [dir=forward];
+
+  // Root
+  odom [fillcolor=lightgreen];
+  pelvis [fillcolor=lightgreen];
+  
+  // Main hierarchy
+  odom -> pelvis [label="floating_base"];
+  pelvis -> torso_link [label="static"];
+  pelvis -> pelvis_contour_link [label="static"];
+  pelvis -> imu_in_pelvis [label="static"];
+  
+  // Torso attachments
+  torso_link -> head_link [label="static"];
+  torso_link -> logo_link [label="static"];
+  torso_link -> imu_in_torso [label="static"];
+  torso_link -> d435_link [label="camera"];
+  torso_link -> mid360_link [label="lidar"];
+  
+  // Left Arm Chain (7 DOF)
+  torso_link -> left_shoulder_pitch_link [label="pitch", color=red, penwidth=2];
+  left_shoulder_pitch_link -> left_shoulder_roll_link [label="roll", color=red, penwidth=2];
+  left_shoulder_roll_link -> left_shoulder_yaw_link [label="yaw", color=red, penwidth=2];
+  left_shoulder_yaw_link -> left_elbow_link [label="elbow", color=red, penwidth=2];
+  left_elbow_link -> left_wrist_roll_link [label="wrist_roll", color=red, penwidth=2];
+  left_wrist_roll_link -> left_wrist_pitch_link [label="wrist_pitch", color=red, penwidth=2];
+  left_wrist_pitch_link -> left_wrist_yaw_link [label="wrist_yaw", color=red, penwidth=2];
+  
+  // Right Arm Chain (7 DOF)
+  torso_link -> right_shoulder_pitch_link [label="pitch", color=blue, penwidth=2];
+  right_shoulder_pitch_link -> right_shoulder_roll_link [label="roll", color=blue, penwidth=2];
+  right_shoulder_roll_link -> right_shoulder_yaw_link [label="yaw", color=blue, penwidth=2];
+  right_shoulder_yaw_link -> right_elbow_link [label="elbow", color=blue, penwidth=2];
+  right_elbow_link -> right_wrist_roll_link [label="wrist_roll", color=blue, penwidth=2];
+  right_wrist_roll_link -> right_wrist_pitch_link [label="wrist_pitch", color=blue, penwidth=2];
+  right_wrist_pitch_link -> right_wrist_yaw_link [label="wrist_yaw", color=blue, penwidth=2];
+  
+  // Left Hand
+  left_wrist_yaw_link -> L_hand_base_link [label="hand", color=red];
+  L_hand_base_link -> L_thumb_proximal [label="thumb"];
+  L_thumb_proximal -> L_thumb_distal;
+  L_thumb_distal -> L_thumb_tip [fillcolor=yellow];
+  
+  L_hand_base_link -> L_index_proximal [label="index"];
+  L_index_proximal -> L_index_intermediate;
+  L_index_intermediate -> L_index_tip [fillcolor=yellow];
+  
+  L_hand_base_link -> L_middle_proximal [label="middle"];
+  L_middle_proximal -> L_middle_intermediate;
+  L_middle_intermediate -> L_middle_tip [fillcolor=yellow];
+  
+  L_hand_base_link -> L_ring_proximal [label="ring"];
+  L_ring_proximal -> L_ring_intermediate;
+  L_ring_intermediate -> L_ring_tip [fillcolor=yellow];
+  
+  L_hand_base_link -> L_pinky_proximal [label="pinky"];
+  L_pinky_proximal -> L_pinky_intermediate;
+  L_pinky_intermediate -> L_pinky_tip [fillcolor=yellow];
+  
+  // Right Hand
+  right_wrist_yaw_link -> R_hand_base_link [label="hand", color=blue];
+  R_hand_base_link -> R_thumb_proximal [label="thumb"];
+  R_thumb_proximal -> R_thumb_distal;
+  R_thumb_distal -> R_thumb_tip [fillcolor=yellow];
+  
+  R_hand_base_link -> R_index_proximal [label="index"];
+  R_index_proximal -> R_index_intermediate;
+  R_index_intermediate -> R_index_tip [fillcolor=yellow];
+  
+  R_hand_base_link -> R_middle_proximal [label="middle"];
+  R_middle_proximal -> R_middle_intermediate;
+  R_middle_intermediate -> R_middle_tip [fillcolor=yellow];
+  
+  R_hand_base_link -> R_ring_proximal [label="ring"];
+  R_ring_proximal -> R_ring_intermediate;
+  R_ring_intermediate -> R_ring_tip [fillcolor=yellow];
+  
+  R_hand_base_link -> R_pinky_proximal [label="pinky"];
+  R_pinky_proximal -> R_pinky_intermediate;
+  R_pinky_intermediate -> R_pinky_tip [fillcolor=yellow];
+  
+  // Legend
+  label="G1 Robot TF Tree\n\nRed = Left Arm (7 DOF)\nBlue = Right Arm (7 DOF)\nYellow = Finger Tips\nGreen = Root Frames";
+  labelloc=t;
+  fontsize=16;
+}

@@ -1,0 +1,53 @@
+# ExecutionMotion.action
+# Task -> Executor 执行轨迹 Action (V2.4)
+# 对应文档 2. \ExecutionMotionAction
+#
+# ⚠️ 关键语义 (V2.4 2026-02-04):
+# - type_A = 主要执行目标 (arm_num=single/multi 时都有值)
+# - type_B = 第二执行目标 (仅 arm_num=multi 时有值)
+# - 不再以 LEFT/RIGHT 区分！以 arm_num 模式区分！
+#
+# 执行流程 (5 阶段):
+# - Phase 1: Grasp 接近 (traj[0] + traj[1])
+# - Phase 2: Gripper 关闭 (SetBool data=false)
+# - Phase 3: Grasp 离开 + Place 接近 (traj[2] + traj[3] + traj[4])
+# - Phase 4: Gripper 打开 (SetBool data=true)
+# - Phase 5: Place 离开 (traj[5])
+#
+# 使用场景:
+# - arm_num="single": type_A = 单物体 planINFO (7DOF), type_B = 空
+# - arm_num="multi":  type_A = 第一物体 planINFO, type_B = 第二物体 planINFO (14DOF融合)
+
+# ============ Goal ============
+# 执行模式 (必填)
+string arm_num            # "single" / "multi" - 单臂/双臂执行模式
+
+# type_A 槽位 - 主要执行目标 (arm_num=single/multi 时必填)
+std_msgs/Header header_a
+PlanOneInfo plan_info_a   # 第一个物体的 planINFO (包含 object_info, action_info, traj_id 等)
+
+# type_B 槽位 - 第二执行目标 (仅 arm_num=multi 时有值)
+std_msgs/Header header_b
+PlanOneInfo plan_info_b   # 第二个物体的 planINFO (multi模式下的配对物体)
+---
+# ============ Result ============
+# 对应文档: execute_Msg (type_A, type_B)
+std_msgs/Header header_a
+ExecuteMsg execute_msg_a
+
+std_msgs/Header header_b
+ExecuteMsg execute_msg_b
+---
+# ============ Feedback ============
+# 对应文档: execute_Status (type_A, type_B)
+# 包含当前执行阶段 (phase 1-5) 信息
+
+std_msgs/Header header_a
+ActionInfo action_info_a
+ActionComp action_comp_a
+ExecuteStatus execute_status_a
+
+std_msgs/Header header_b
+ActionInfo action_info_b
+ActionComp action_comp_b
+ExecuteStatus execute_status_b

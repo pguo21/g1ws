@@ -1,0 +1,52 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from g1_interfaces/action/LeftArm.action
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ActionComp.idl"
+#include "g1_interfaces/msg/ActionInfo.idl"
+#include "g1_interfaces/msg/ExecuteStatus.idl"
+#include "g1_interfaces/msg/TrajData.idl"
+#include "g1_interfaces/msg/TrajStatus.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module action {
+    @verbatim (language="comment", text=
+      "LeftArm.action" "\n"
+      "Executor -> Controlros 左臂轨迹执行 Action" "\n"
+      "对应文档 3. \LeftArmAction")
+    struct LeftArm_Goal {
+      @verbatim (language="comment", text=
+        "============ Goal ============")
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      g1_interfaces::msg::TrajData traj_data;
+    };
+    @verbatim (language="comment", text=
+      "============ Result ============")
+    struct LeftArm_Result {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      g1_interfaces::msg::ExecuteStatus execute_status;
+    };
+    @verbatim (language="comment", text=
+      "============ Feedback ============")
+    struct LeftArm_Feedback {
+      std_msgs::msg::Header header;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      g1_interfaces::msg::TrajStatus traj_status;
+    };
+  };
+};

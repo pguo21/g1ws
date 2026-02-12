@@ -1,0 +1,1 @@
+/home/ntu/g1ws/g1cont/moveit_config/launch/moveit_g1.launch.py

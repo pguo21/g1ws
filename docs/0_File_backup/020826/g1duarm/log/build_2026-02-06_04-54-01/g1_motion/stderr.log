@@ -1,0 +1,8 @@
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/src/modules/grasp_module.cpp:[m[K In member function ‘[01m[Kg1_motion::executor::GraspModuleResult g1_motion::executor::GraspModule::evaluate(const ActionInfo&, const ActionComp&, const std::vector<g1_interfaces::msg::PlanTarget_<std::allocator<void> > >&, const std::vector<double, std::allocator<double> >&, const string&, g1_motion::executor::FeedbackCallback)[m[K’:
+[01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/src/modules/grasp_module.cpp:363:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst TrajSegment[m[K’ {aka ‘[01m[Kconst struct g1_interfaces::msg::TrajSegment_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kseg_type[m[K’; did you mean ‘[01m[Ksegment_type[m[K’?
+  363 |             entry.segment.[01;31m[Kseg_type[m[K == 1) {  // SEG1 包含完整的 pose_variant
+      |                           [01;31m[K^~~~~~~~[m[K
+      |                           [32m[Ksegment_type[m[K
+gmake[2]: *** [CMakeFiles/g1_motion_executor_lib.dir/build.make:135: CMakeFiles/g1_motion_executor_lib.dir/src/modules/grasp_module.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/g1_motion_executor_lib.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

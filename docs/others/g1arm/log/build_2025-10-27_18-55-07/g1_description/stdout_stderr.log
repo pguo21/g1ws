@@ -1,0 +1,140 @@
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+CMake Warning (dev) at /opt/ros/foxy/share/ament_cmake_core/cmake/core/python.cmake:22 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /opt/ros/foxy/share/ament_cmake_core/cmake/core/all.cmake:53 (include)
+  /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_core-extras.cmake:17 (include)
+  /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+  /opt/ros/foxy/share/ament_cmake/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)
+  /opt/ros/foxy/share/ament_cmake/cmake/ament_cmakeConfig.cmake:41 (include)
+  CMakeLists.txt:3 (find_package)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/README.md
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/g1_body29_hand14.urdf
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/g1_body29_hand14.xml
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/L_hand_base_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link11_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link11_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link12_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link12_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link13_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link13_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link14_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link14_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link15_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link15_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link16_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link16_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link17_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link17_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link18_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link18_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link19_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link19_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link20_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link20_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link21_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link21_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link22_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/Link22_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/R_hand_base_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/head_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_ankle_pitch_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_ankle_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_elbow_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_index_0_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_index_1_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_middle_0_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_middle_1_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_palm_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_thumb_0_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_thumb_1_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hand_thumb_2_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hip_pitch_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hip_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_hip_yaw_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_knee_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_rubber_hand.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_shoulder_pitch_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_shoulder_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_shoulder_yaw_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_wrist_pitch_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_wrist_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_wrist_roll_rubber_hand.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/left_wrist_yaw_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/logo_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/pelvis.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/pelvis_contour_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_ankle_pitch_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_ankle_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_elbow_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_index_0_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_index_1_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_middle_0_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_middle_1_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_palm_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_thumb_0_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_thumb_1_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hand_thumb_2_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hip_pitch_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hip_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_hip_yaw_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_knee_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_rubber_hand.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_shoulder_pitch_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_shoulder_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_shoulder_yaw_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_wrist_pitch_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_wrist_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_wrist_roll_rubber_hand.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/right_wrist_yaw_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_constraint_L_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_constraint_L_rod_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_constraint_R_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_constraint_R_rod_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_link_23dof_rev_1_0.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/torso_link_rev_1_0.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_constraint_L.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_constraint_R.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_roll_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_roll_link_rev_1_0.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_support_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_yaw_link.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/urdf/meshes/waist_yaw_link_rev_1_0.STL
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/launch/g1_description.launch.py
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/ament_index/resource_index/package_run_dependencies/g1_description
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/ament_index/resource_index/parent_prefix_path/g1_description
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/environment/path.sh
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/environment/path.dsv
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/local_setup.bash
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/local_setup.sh
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/local_setup.zsh
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/local_setup.dsv
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/package.dsv
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/ament_index/resource_index/packages/g1_description
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/cmake/g1_descriptionConfig.cmake
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/cmake/g1_descriptionConfig-version.cmake
+-- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_description/share/g1_description/package.xml

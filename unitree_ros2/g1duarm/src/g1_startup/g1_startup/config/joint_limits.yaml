@@ -1,0 +1,154 @@
+# joint_limits.yaml allows the dynamics properties specified in the URDF to be overwritten or augmented as needed
+
+# Increased scaling factors for smoother motion
+# You can always specify higher scaling factors (<= 1.0) in your motion requests.
+default_velocity_scaling_factor: 0.2  # 降低到20%（更保守，避免跳脱）
+default_acceleration_scaling_factor: 0.2  # 降低到20%
+
+# Specific joint properties can be changed with the keys [max_position, min_position, max_velocity, max_acceleration]
+# Joint limits can be turned off with [has_velocity_limits, has_acceleration_limits]
+# 位置限制应与 URDF 一致，避免 IK 求解的解超出规划限制
+
+joint_limits:
+  # ========== 左臂关节限制 ==========
+  left_shoulder_pitch_joint:
+    has_position_limits: true
+    max_position: 2.6704     # URDF: -3.0892 to 2.6704
+    min_position: -3.0892
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  left_shoulder_roll_joint:
+    has_position_limits: true
+    max_position: 2.2515     # URDF原值 (旧收紧值: 1.8)
+    min_position: -1.5882    # URDF原值 (旧收紧值: -1.0)
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  left_shoulder_yaw_joint:
+    has_position_limits: true
+    max_position: 2.618      # URDF: ±2.618 (旧硬编码值: ±1.4)
+    min_position: -2.618
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  left_elbow_joint:
+    has_position_limits: true
+    max_position: 2.0944     # URDF原值 (旧收紧值: 1.5708)
+    min_position: -1.0472
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  left_wrist_roll_joint:
+    has_position_limits: true
+    max_position: 1.97222   # URDF: -1.97222 to 1.97222
+    min_position: -1.97222
+    has_velocity_limits: true
+    max_velocity: 8.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  left_wrist_pitch_joint:
+    has_position_limits: true
+    max_position: 1.61443   # URDF: -1.61443 to 1.61443
+    min_position: -1.61443
+    has_velocity_limits: true
+    max_velocity: 8.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  left_wrist_yaw_joint:
+    has_position_limits: true
+    max_position: 1.61443   # URDF: -1.61443 to 1.61443
+    min_position: -1.61443
+    has_velocity_limits: true
+    max_velocity: 8.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  L_gripper_joint_arm:
+    has_velocity_limits: true
+    max_velocity: 1.0
+    has_acceleration_limits: false
+    max_acceleration: 0.0
+
+  # ========== 右臂关节限制 ==========
+  right_shoulder_pitch_joint:
+    has_position_limits: true
+    max_position: 2.6704     # URDF: -3.0892 to 2.6704
+    min_position: -3.0892
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_shoulder_roll_joint:
+    has_position_limits: true
+    max_position: 1.5882     # URDF原值 (旧收紧值: 1.0)
+    min_position: -2.2515    # URDF原值 (旧收紧值: -1.8)
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_shoulder_yaw_joint:
+    has_position_limits: true
+    max_position: 2.618      # URDF: ±2.618 (旧硬编码值: ±1.4)
+    min_position: -2.618
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_elbow_joint:
+    has_position_limits: true
+    max_position: 2.0944     # URDF原值 (旧收紧值: 1.5708)
+    min_position: -1.0472
+    has_velocity_limits: true
+    max_velocity: 3.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_wrist_roll_joint:
+    has_position_limits: true
+    max_position: 1.97222   # URDF: -1.97222 to 1.97222
+    min_position: -1.97222
+    has_velocity_limits: true
+    max_velocity: 8.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_wrist_pitch_joint:
+    has_position_limits: true
+    max_position: 1.61443   # URDF: -1.61443 to 1.61443
+    min_position: -1.61443
+    has_velocity_limits: true
+    max_velocity: 8.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  right_wrist_yaw_joint:
+    has_position_limits: true
+    max_position: 1.61443   # URDF: -1.61443 to 1.61443
+    min_position: -1.61443
+    has_velocity_limits: true
+    max_velocity: 8.0
+    has_acceleration_limits: true
+    max_acceleration: 8.0
+  R_gripper_joint_arm:
+    has_velocity_limits: true
+    max_velocity: 1.0
+    has_acceleration_limits: false
+    max_acceleration: 0.0
+
+  # ========== 腰部关节限制 ==========
+  waist_yaw_joint:
+    has_velocity_limits: true
+    max_velocity: 2.0
+    has_acceleration_limits: true
+    max_acceleration: 5.0
+  waist_roll_joint:
+    has_velocity_limits: true
+    max_velocity: 2.0
+    has_acceleration_limits: true
+    max_acceleration: 5.0
+  waist_pitch_joint:
+    has_velocity_limits: true
+    max_velocity: 2.0
+    has_acceleration_limits: true
+    max_acceleration: 5.0

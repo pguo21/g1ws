@@ -1,0 +1,114 @@
+[0.006s] Invoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_kinematics_plugin -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin
+[0.055s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.055s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.055s]   CMake.
+[0.055s] 
+[0.055s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.055s]   to tell CMake that the project requires at least <min> but has been updated
+[0.055s]   to work with policies introduced by <max> or earlier.
+[0.055s] 
+[0.055s] [0m
+[0.084s] -- The C compiler identification is GNU 11.4.0
+[0.121s] -- The CXX compiler identification is GNU 11.4.0
+[0.127s] -- Detecting C compiler ABI info
+[0.168s] -- Detecting C compiler ABI info - done
+[0.180s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.181s] -- Detecting C compile features
+[0.181s] -- Detecting C compile features - done
+[0.189s] -- Detecting CXX compiler ABI info
+[0.239s] -- Detecting CXX compiler ABI info - done
+[0.251s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.251s] -- Detecting CXX compile features
+[0.251s] -- Detecting CXX compile features - done
+[0.258s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.383s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.444s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.478s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.482s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.489s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.499s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.512s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.549s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.551s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.612s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[0.634s] -- Found FastRTPS: /opt/ros/humble/include
+[0.664s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.671s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.717s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.717s] -- Found Threads: TRUE
+[0.765s] -- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)
+[0.765s] [33mCMake Warning (dev) at /opt/ros/humble/share/moveit_core/cmake/ConfigExtras.cmake:3 (find_package):
+[0.765s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.765s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.765s]   set the policy and suppress this warning.
+[0.765s] 
+[0.765s] Call Stack (most recent call first):
+[0.765s]   /opt/ros/humble/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+[0.765s]   CMakeLists.txt:10 (find_package)
+[0.765s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.765s] [0m
+[0.790s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread
+[0.827s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.836s] -- Found rclcpp_lifecycle: 16.0.16 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.854s] [33mCMake Warning (dev) at /opt/ros/humble/share/geometric_shapes/cmake/ConfigExtras.cmake:31 (find_package):
+[0.854s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[0.854s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[0.854s]   set the policy and suppress this warning.
+[0.854s] 
+[0.854s] Call Stack (most recent call first):
+[0.854s]   /opt/ros/humble/share/geometric_shapes/cmake/geometric_shapesConfig.cmake:41 (include)
+[0.855s]   /opt/ros/humble/share/moveit_core/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[0.855s]   /opt/ros/humble/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+[0.855s]   CMakeLists.txt:10 (find_package)
+[0.855s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.855s] [0m
+[0.857s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem
+[0.933s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[0.995s] -- Found Eigen3: TRUE (found version "3.4.0")
+[0.995s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.220s] -- Found trac_ik_lib: 2.2.0 (/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/cmake)
+[1.270s] -- Configuring done (1.2s)
+[1.286s] -- Generating done (0.0s)
+[1.289s] -- Build files have been written to: /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin
+[1.298s] Invoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_kinematics_plugin -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin
+[1.299s] Invoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin -- -j32 -l32
+[1.364s] [ 25%] [34m[1mRunning `/opt/ros/humble/bin/generate_parameter_library_cpp /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin/include/trac_ik_kinematics_plugin/trac_ik_kinematics_plugin_parameters.hpp /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_kinematics_plugin/src/trac_ik_kinematics_plugin_parameters.yaml `[0m
+[1.477s] [ 50%] [34m[1mCreating deprecated header file /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin/include/trac_ik_kinematics_plugin_parameters.hpp[0m
+[1.482s] [ 50%] Built target trac_ik_kinematics_plugin_parameters
+[1.490s] [ 75%] [32mBuilding CXX object CMakeFiles/trac_ik_kinematics_plugin.dir/src/trac_ik_kinematics_plugin.cpp.o[0m
+[5.791s] [100%] [32m[1mLinking CXX shared library libtrac_ik_kinematics_plugin.so[0m
+[5.961s] [100%] Built target trac_ik_kinematics_plugin
+[5.964s] Invoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin -- -j32 -l32
+[5.965s] Invoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin
+[6.019s] -- Install configuration: ""
+[6.019s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/include/trac_ik_kinematics_plugin
+[6.019s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/include/trac_ik_kinematics_plugin/trac_ik_kinematics_plugin_parameters.hpp
+[6.019s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/include
+[6.019s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/include/trac_ik
+[6.019s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/include/trac_ik/trac_ik_kinematics_plugin.hpp
+[6.019s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib/libtrac_ik_kinematics_plugin.so
+[6.020s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib/libtrac_ik_kinematics_plugin.so" to ""
+[6.020s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/trac_ik_kinematics_description.xml
+[6.020s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/environment/library_path.sh
+[6.020s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/environment/library_path.dsv
+[6.020s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/ament_index/resource_index/package_run_dependencies/trac_ik_kinematics_plugin
+[6.020s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/ament_index/resource_index/parent_prefix_path/trac_ik_kinematics_plugin
+[6.020s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/environment/ament_prefix_path.sh
+[6.020s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/environment/ament_prefix_path.dsv
+[6.020s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/environment/path.sh
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/environment/path.dsv
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/local_setup.bash
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/local_setup.sh
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/local_setup.zsh
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/local_setup.dsv
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.dsv
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/ament_index/resource_index/packages/trac_ik_kinematics_plugin
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/ament_index/resource_index/moveit_core__pluginlib__plugin/trac_ik_kinematics_plugin
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/cmake/export_trac_ik_kinematics_pluginExport.cmake
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/cmake/export_trac_ik_kinematics_pluginExport-noconfig.cmake
+[6.021s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.022s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/cmake/ament_cmake_export_targets-extras.cmake
+[6.022s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/cmake/trac_ik_kinematics_pluginConfig.cmake
+[6.022s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/cmake/trac_ik_kinematics_pluginConfig-version.cmake
+[6.022s] -- Installing: /home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.xml
+[6.023s] Invoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin

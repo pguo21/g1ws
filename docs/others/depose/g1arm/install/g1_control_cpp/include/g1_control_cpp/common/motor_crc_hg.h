@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp/include/common/motor_crc_hg.h

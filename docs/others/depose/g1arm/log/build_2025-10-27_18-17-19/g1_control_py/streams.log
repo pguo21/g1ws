@@ -1,0 +1,51 @@
+[0.908s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build
+[1.207s] running develop
+[1.426s] Removing /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1-control-py.egg-link (link to .)
+[1.453s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py' returned '0': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build
+[1.454s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_py': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1_control_py build --build-base /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build install --record /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/install.log --single-version-externally-managed install_data --force
+[1.775s] running egg_info
+[1.786s] writing ../../build/g1_control_py/g1_control_py.egg-info/PKG-INFO
+[1.786s] writing dependency_links to ../../build/g1_control_py/g1_control_py.egg-info/dependency_links.txt
+[1.786s] writing entry points to ../../build/g1_control_py/g1_control_py.egg-info/entry_points.txt
+[1.786s] writing requirements to ../../build/g1_control_py/g1_control_py.egg-info/requires.txt
+[1.786s] writing top-level names to ../../build/g1_control_py/g1_control_py.egg-info/top_level.txt
+[1.813s] reading manifest file '../../build/g1_control_py/g1_control_py.egg-info/SOURCES.txt'
+[1.814s] writing manifest file '../../build/g1_control_py/g1_control_py.egg-info/SOURCES.txt'
+[1.814s] running build
+[1.814s] running build_py
+[1.815s] copying g1_control_py/interactive_pose_control.py -> /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py
+[1.815s] copying g1_control_py/dummy_joint_state.py -> /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py
+[1.815s] running install
+[1.820s] running install_lib
+[1.837s] creating /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.837s] copying /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.837s] copying /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py/goal_pose_republisher.py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.837s] copying /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py/cmd_vel_translator.py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.837s] copying /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py/lowstate_translator.py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.837s] copying /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py/interactive_pose_control.py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.837s] copying /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py/dummy_joint_state.py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.837s] copying /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py/odom_translator.py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.837s] copying /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build/lib/g1_control_py/init_pelvis_pose.py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py
+[1.838s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py/__init__.py to __init__.cpython-310.pyc
+[1.838s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py/goal_pose_republisher.py to goal_pose_republisher.cpython-310.pyc
+[1.839s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py/cmd_vel_translator.py to cmd_vel_translator.cpython-310.pyc
+[1.839s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py/lowstate_translator.py to lowstate_translator.cpython-310.pyc
+[1.840s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py/interactive_pose_control.py to interactive_pose_control.cpython-310.pyc
+[1.841s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py/dummy_joint_state.py to dummy_joint_state.cpython-310.pyc
+[1.842s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py/odom_translator.py to odom_translator.cpython-310.pyc
+[1.842s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py/init_pelvis_pose.py to init_pelvis_pose.cpython-310.pyc
+[1.842s] running install_data
+[1.842s] copying resource/g1_control_py -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/share/ament_index/resource_index/packages
+[1.842s] copying package.xml -> /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/share/g1_control_py
+[1.843s] running install_egg_info
+[1.854s] Copying ../../build/g1_control_py/g1_control_py.egg-info to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages/g1_control_py-0.0.1-py3.10.egg-info
+[1.855s] running install_scripts
+[1.899s] Installing cmd_vel_translator script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.899s] Installing dummy_joint_state_publisher script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.899s] Installing goal_pose_republisher script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.899s] Installing init_pelvis_pose script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.899s] Installing interactive_pose_control script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.899s] Installing lowstate_translator script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.899s] Installing odom_translator script to /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/g1_control_py
+[1.899s] writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/install.log'
+[1.921s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_py' returned '0': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1_control_py build --build-base /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/build install --record /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_py/install.log --single-version-externally-managed install_data --force

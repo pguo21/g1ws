@@ -1,0 +1,46 @@
+targetDisplacementVelocity          0.5;
+targetRotationVelocity              0.3;
+
+comHeight                           0.82
+
+defaultJointState
+{
+   (0,0)  -0.2645   ; left_hip_pitch (from actual home_mode)
+   (1,0)   0.0234   ; left_hip_roll
+   (2,0)   0.0011   ; left_hip_yaw
+   (3,0)   0.4758   ; left_knee
+   (4,0)  -0.2273   ; left_ankle_pitch
+   (5,0)  -0.0224   ; left_ankle_roll
+   (6,0)  -0.2417   ; right_hip_pitch
+   (7,0)   0.0060   ; right_hip_roll
+   (8,0)  -0.0071   ; right_hip_yaw
+   (9,0)   0.4811   ; right_knee
+   (10,0) -0.2209   ; right_ankle_pitch
+   (11,0) -0.0102   ; right_ankle_roll
+}
+
+initialModeSchedule
+{
+  modeSequence
+  {
+    [0]  STANCE
+    [1]  STANCE
+  }
+  eventTimes
+  {
+    [0]  1000.0
+  }
+}
+
+defaultModeSequenceTemplate
+{
+  modeSequence
+  {
+    [0]  STANCE
+  }
+  switchingTimes
+  {
+    [0]  0.0
+    [1]  1000.0
+  }
+}

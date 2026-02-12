@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/ObjectIKInfo.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ActionComp.idl"
+#include "g1_interfaces/msg/ActionInfo.idl"
+#include "g1_interfaces/msg/ObjectInfo.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "ObjectIKInfo: 对应 object_ikINFO<ikJoints_INFO, Cost_Total>" "\n"
+      "用于 object_iKSorted[] 返回结果")
+    struct ObjectIKInfo {
+      @verbatim (language="comment", text=
+        "ikJoints_INFO 部分")
+      g1_interfaces::msg::ObjectInfo object_info;
+
+      g1_interfaces::msg::ActionInfo action_info;
+
+      g1_interfaces::msg::ActionComp action_comp;
+
+      int32 q_sol_id;
+
+      @verbatim (language="comment", text=
+        "Cost_Total: 来自 ik_jointCostFunction()")
+      double cost_total;
+    };
+  };
+};

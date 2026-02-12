@@ -1,0 +1,3 @@
+[ 13%] Built target g1_motion_controlros
+[ 20%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/ik_kinematic_functions.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/semantic_modules.cpp.o[0m

@@ -1,0 +1,65 @@
+[0.020s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/foxy:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp
+[0.098s] -- Found controller_manager: 2.52.0 (/opt/ros/humble/share/controller_manager/cmake)
+[0.101s] [33mCMake Warning (dev) at /opt/ros/foxy/share/ament_cmake_core/cmake/core/python.cmake:22 (find_package):
+[0.101s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[0.101s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[0.101s]   the cmake_policy command to set the policy and suppress this warning.
+[0.101s] 
+[0.101s] Call Stack (most recent call first):
+[0.101s]   /opt/ros/foxy/share/ament_cmake_core/cmake/core/all.cmake:53 (include)
+[0.101s]   /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_core-extras.cmake:17 (include)
+[0.101s]   /opt/ros/foxy/share/ament_cmake_core/cmake/ament_cmake_coreConfig.cmake:41 (include)
+[0.101s]   /opt/ros/humble/share/controller_manager/cmake/ament_cmake_export_dependencies-extras.cmake:15 (find_package)
+[0.102s]   /opt/ros/humble/share/controller_manager/cmake/controller_managerConfig.cmake:41 (include)
+[0.102s]   CMakeLists.txt:22 (find_package)
+[0.102s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.102s] [0m
+[0.133s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.327s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.359s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.361s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.366s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.379s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.396s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.897s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.902s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/share/rmw_cyclonedds_cpp/cmake)
+[0.930s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[1.156s] -- Found unitree_hg: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/share/unitree_hg/cmake)
+[1.271s] -- Configuring done (1.2s)
+[1.281s] -- Generating done (0.0s)
+[1.283s] -- Build files have been written to: /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp
+[1.287s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/foxy:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/g1arm/src/g1_control_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp
+[1.289s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/foxy:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp -- -j32 -l32
+[1.388s] [100%] Built target g1_control_cpp
+[1.392s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/foxy:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp -- -j32 -l32
+[1.469s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/foxy:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp
+[1.542s] -- Install configuration: "Release"
+[1.543s] -- Execute custom install script
+[1.543s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp//g1_control_cpp.xml
+[1.546s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/common/motor_crc_hg.h
+[1.550s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/include/g1_control_cpp/g1_control_cpp/g1_arm_sdk.hpp
+[1.553s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/launch/g1_control.launch.py
+[1.556s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/library_path.sh
+[1.559s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/library_path.dsv
+[1.563s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/package_run_dependencies/g1_control_cpp
+[1.567s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/parent_prefix_path/g1_control_cpp
+[1.570s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/ament_prefix_path.sh
+[1.572s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/ament_prefix_path.dsv
+[1.576s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/path.sh
+[1.579s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/environment/path.dsv
+[1.582s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.bash
+[1.585s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.sh
+[1.588s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.zsh
+[1.591s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/local_setup.dsv
+[1.595s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/package.dsv
+[1.599s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/packages/g1_control_cpp
+[1.602s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/g1_control_cpp
+[1.605s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/ament_cmake_export_targets-extras.cmake
+[1.608s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.611s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/g1_control_cppConfig.cmake
+[1.615s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/g1_control_cppConfig-version.cmake
+[1.619s] -- Symlinking: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/package.xml
+[1.622s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/lib/libg1_control_cpp.so
+[1.622s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/export_g1_control_cppExport.cmake
+[1.622s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_cpp/share/g1_control_cpp/cmake/export_g1_control_cppExport-release.cmake
+[1.623s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_control_py:/home/ntu/g1ws/ws_moveit/install/moveit_configs_utils:/home/ntu/g1ws/ws_moveit/install/launch_param_builder:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src:/home/ntu/fakhriG1_ws/imu_corrector/install/imu_correct:/opt/ros/foxy:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1arm/build/g1_control_cpp

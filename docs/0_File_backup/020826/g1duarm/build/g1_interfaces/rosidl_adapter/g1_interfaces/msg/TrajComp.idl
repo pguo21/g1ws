@@ -1,0 +1,73 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/TrajComp.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/TrajSegment.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "TrajComp: 对应 traj_COMP" "\n"
+      "轨迹详情 (v2.0 - 增加速度/加速度/时长统计，便于论文数据分析)")
+    struct TrajComp {
+      @verbatim (language="comment", text=
+        "===== 基础信息 =====" "\n"
+        "规划器名称 (e.g., \"RRTConnect\", \"RRTStar\", \"LIN\")")
+      string traj_planner;
+
+      @verbatim (language="comment", text=
+        "规划时间 (seconds)")
+      double plan_time;
+
+      @verbatim (language="comment", text=
+        "轨迹长度 (关节空间 L2 距离)")
+      double traj_distance;
+
+      @verbatim (language="comment", text=
+        "===== 时间统计 =====" "\n"
+        "轨迹执行总时长 (seconds)")
+      double traj_duration;
+
+      @verbatim (language="comment", text=
+        "===== 速度统计 =====" "\n"
+        "最大关节速度 (rad/s)")
+      double max_velocity;
+
+      @verbatim (language="comment", text=
+        "平均关节速度 (rad/s)")
+      double avg_velocity;
+
+      @verbatim (language="comment", text=
+        "===== 加速度统计 =====" "\n"
+        "最大关节加速度 (rad/s²)")
+      double max_acceleration;
+
+      @verbatim (language="comment", text=
+        "平均关节加速度 (rad/s²)")
+      double avg_acceleration;
+
+      @verbatim (language="comment", text=
+        "===== 轨迹点统计 =====" "\n"
+        "轨迹点数量")
+      int32 num_points;
+
+      @verbatim (language="comment", text=
+        "===== 阶段标记 =====" "\n"
+        "\"init\" / \"evaluate\" / \"execute\"")
+      string planning_stage;
+
+      @verbatim (language="comment", text=
+        "\"pre\" / \"ongoing\" / \"post\" / \"transition\"")
+      string segment_name;
+
+      @verbatim (language="comment", text=
+        "是否存入永久 Holder (false = quick planning, 计算后清除)")
+      boolean is_stored;
+
+      @verbatim (language="comment", text=
+        "===== 分段信息 =====" "\n"
+        "轨迹分段信息（用于 ExecutionMotion 分段执行）")
+      g1_interfaces::msg::TrajSegment traj_segment;
+    };
+  };
+};

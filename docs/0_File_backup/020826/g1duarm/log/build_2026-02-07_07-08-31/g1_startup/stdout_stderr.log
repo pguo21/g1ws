@@ -1,0 +1,19 @@
+running egg_info
+writing ../../../build/g1_startup/g1_startup.egg-info/PKG-INFO
+writing dependency_links to ../../../build/g1_startup/g1_startup.egg-info/dependency_links.txt
+writing requirements to ../../../build/g1_startup/g1_startup.egg-info/requires.txt
+writing top-level names to ../../../build/g1_startup/g1_startup.egg-info/top_level.txt
+reading manifest file '../../../build/g1_startup/g1_startup.egg-info/SOURCES.txt'
+writing manifest file '../../../build/g1_startup/g1_startup.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying config/joint_limits.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+copying config/kinematics.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/share/g1_startup/config
+running install_egg_info
+removing '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1_startup-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../../build/g1_startup/g1_startup.egg-info to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_startup/lib/python3.10/site-packages/g1_startup-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_startup/install.log'

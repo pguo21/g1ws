@@ -1,0 +1,53 @@
+**/build/
+**/.vscode/
+**/__pycache__/
+**/log/
+**/install/
+
+# ROS2 additional artifacts
+*.pyc
+.colcon/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled Object files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Bag files
+*.bag
+*.db3
+*.db3-*
+
+# Temporary files
+/tmp/
+*.tmp
+*.bak
+
+# Dot files
+frames.gv
+frames.pdf
+frames_*.gv
+frames_*.pdf
+
+# OS specific
+.DS_Store
+Thumbs.db

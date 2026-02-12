@@ -1,0 +1,25 @@
+[0.756s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build --no-deps symlink_data
+[1.034s] running develop
+[1.236s] running egg_info
+[1.247s] writing g1_test.egg-info/PKG-INFO
+[1.247s] writing dependency_links to g1_test.egg-info/dependency_links.txt
+[1.247s] writing entry points to g1_test.egg-info/entry_points.txt
+[1.247s] writing requirements to g1_test.egg-info/requires.txt
+[1.248s] writing top-level names to g1_test.egg-info/top_level.txt
+[1.271s] reading manifest file 'g1_test.egg-info/SOURCES.txt'
+[1.272s] writing manifest file 'g1_test.egg-info/SOURCES.txt'
+[1.284s] running build_ext
+[1.284s] Creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1-test.egg-link (link to .)
+[1.284s] Installing interactive_arm_controller script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+[1.284s] Installing mock_controlros script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+[1.284s] Installing mujoco_sim_node script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+[1.285s] Installing test_executor_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+[1.285s] Installing test_full_dataflow script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+[1.285s] Installing test_interface_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+[1.285s] Installing test_task_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+[1.285s] 
+[1.285s] Installed /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test
+[1.285s] running symlink_data
+[1.285s] symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/launch/mujoco_interactive.launch.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test/launch
+[1.285s] symbolically linking /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/config/mujoco_interactive.rviz -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test/config
+[1.312s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build --no-deps symlink_data

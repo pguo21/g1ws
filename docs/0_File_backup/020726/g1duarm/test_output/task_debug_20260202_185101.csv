@@ -1,0 +1,96 @@
+seq,timestamp,event,category,key,value,detail
+1,1770029439686409024,handlePTS_complete,glist,gTi_count,5,用户输入抓取点
+1,1770029439686409024,handlePTS_complete,glist,gTSys_count,5,系统生成对称点
+1,1770029439686409024,handlePTS_complete,glist,gTall_count,10,融合后总数
+1,1770029439686409024,handlePTS_complete,gTi,item_0,"id=1, name=long_scissors, type=ring","pos=(0.300, 0.120, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.95"
+1,1770029439686409024,handlePTS_complete,gTi,item_1,"id=2, name=short_scissors, type=ring","pos=(0.320, -0.170, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.92"
+1,1770029439686409024,handlePTS_complete,gTi,item_2,"id=4, name=flat_knife, type=nonring","pos=(0.280, -0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.91"
+1,1770029439686409024,handlePTS_complete,gTi,item_3,"id=5, name=tweezers_scissors, type=ring","pos=(0.290, 0.110, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.89"
+1,1770029439686409024,handlePTS_complete,gTi,item_4,"id=3, name=short_forceps, type=nonring","pos=(0.300, 0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.88"
+1,1770029439686409024,handlePTS_complete,gTSys,item_0,"id=1, name=long_scissors, type=ring, source=system_generated","pos=(0.300, 0.120, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000)"
+1,1770029439686409024,handlePTS_complete,gTSys,item_1,"id=2, name=short_scissors, type=ring, source=system_generated","pos=(0.320, -0.170, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000)"
+1,1770029439686409024,handlePTS_complete,gTSys,item_2,"id=4, name=flat_knife, type=nonring, source=system_generated","pos=(0.280, -0.100, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000)"
+1,1770029439686409024,handlePTS_complete,gTSys,item_3,"id=5, name=tweezers_scissors, type=ring, source=system_generated","pos=(0.290, 0.110, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000)"
+1,1770029439686409024,handlePTS_complete,gTSys,item_4,"id=3, name=short_forceps, type=nonring, source=system_generated","pos=(0.300, 0.100, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000)"
+1,1770029439686409024,handlePTS_complete,plist,target_count,5,放置点数量
+1,1770029439686409024,handlePTS_complete,plist,offset_count,5,offset后放置点数量
+1,1770029439686409024,handlePTS_complete,plist_target,item_0,"id=1, name=long_scissors, type=ring","pos=(0.200, -0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=1.0"
+1,1770029439686409024,handlePTS_complete,plist_target,item_1,"id=2, name=short_scissors, type=ring","pos=(0.200, -0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=1.0"
+1,1770029439686409024,handlePTS_complete,plist_target,item_2,"id=4, name=flat_knife, type=nonring","pos=(0.200, 0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=1.0"
+1,1770029439686409024,handlePTS_complete,plist_target,item_3,"id=5, name=tweezers_scissors, type=ring","pos=(0.200, -0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=1.0"
+1,1770029439686409024,handlePTS_complete,plist_target,item_4,"id=3, name=short_forceps, type=nonring","pos=(0.200, 0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=1.0"
+2,1770029439687463023,assignedPTS_complete,zone_summary,left_grasp,0,左区抓取点
+2,1770029439687463023,assignedPTS_complete,zone_summary,right_grasp,2,右区抓取点
+2,1770029439687463023,assignedPTS_complete,zone_summary,shared_grasp,4,共享区抓取点
+2,1770029439687463023,assignedPTS_complete,zone_summary,switch_grasp,4,跨区切换抓取点
+2,1770029439687463023,assignedPTS_complete,zone_summary,oob_grasp,0,超出边界抓取点
+2,1770029439687463023,assignedPTS_complete,zone_left_place,item_0,"id=4, name=flat_knife, type=nonring","pos=(0.200, 0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000)"
+2,1770029439687463023,assignedPTS_complete,zone_left_place,item_1,"id=3, name=short_forceps, type=nonring","pos=(0.200, 0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000)"
+2,1770029439687463023,assignedPTS_complete,zone_right_grasp,item_0,"id=2, name=short_scissors, type=ring","pos=(0.320, -0.170, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.92, src=original"
+2,1770029439687463023,assignedPTS_complete,zone_right_grasp,item_1,"id=2, name=short_scissors, type=ring","pos=(0.320, -0.170, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000), conf=0.92, src=symmetric"
+2,1770029439687463023,assignedPTS_complete,zone_right_place,item_0,"id=1, name=long_scissors, type=ring","pos=(0.200, -0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000)"
+2,1770029439687463023,assignedPTS_complete,zone_right_place,item_1,"id=2, name=short_scissors, type=ring","pos=(0.200, -0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000)"
+2,1770029439687463023,assignedPTS_complete,zone_right_place,item_2,"id=5, name=tweezers_scissors, type=ring","pos=(0.200, -0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000)"
+2,1770029439687463023,assignedPTS_complete,zone_shared_grasp,item_0,"id=4, name=flat_knife, type=nonring","pos=(0.280, -0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.91, src=original"
+2,1770029439687463023,assignedPTS_complete,zone_shared_grasp,item_1,"id=4, name=flat_knife, type=nonring","pos=(0.280, -0.100, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000), conf=0.91, src=symmetric"
+2,1770029439687463023,assignedPTS_complete,zone_shared_grasp,item_2,"id=3, name=short_forceps, type=nonring","pos=(0.300, 0.100, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.88, src=original"
+2,1770029439687463023,assignedPTS_complete,zone_shared_grasp,item_3,"id=3, name=short_forceps, type=nonring","pos=(0.300, 0.100, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000), conf=0.88, src=symmetric"
+2,1770029439687463023,assignedPTS_complete,zone_switch_grasp,item_0,"id=5, name=tweezers_scissors, type=ring","pos=(0.290, 0.110, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000), conf=0.89, src=symmetric"
+2,1770029439687463023,assignedPTS_complete,zone_switch_grasp,item_1,"id=5, name=tweezers_scissors, type=ring","pos=(0.290, 0.110, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.89, src=original"
+2,1770029439687463023,assignedPTS_complete,zone_switch_grasp,item_2,"id=1, name=long_scissors, type=ring","pos=(0.300, 0.120, 0.015), quat=(0.0000, 0.0000, 1.0000, 0.0000), conf=0.95, src=symmetric"
+2,1770029439687463023,assignedPTS_complete,zone_switch_grasp,item_3,"id=1, name=long_scissors, type=ring","pos=(0.300, 0.120, 0.015), quat=(0.0000, 0.0000, 0.0000, 1.0000), conf=0.95, src=original"
+3,1770029440710885512,plan_motion_init_result,info,zone,left,arm=LEFT
+3,1770029440710885512,plan_motion_init_result,place_ik,item_0,"id=4, success=True",cost=N/A
+3,1770029440710885512,plan_motion_init_result,place_ik,item_1,"id=3, success=True",cost=N/A
+4,1770029440711570157,zone_after_ik_reorder,info,zone_name,,IK重排序后
+5,1770029441739744842,plan_motion_init_result,info,zone,right,arm=RIGHT
+5,1770029441739744842,plan_motion_init_result,grasp_ik,item_0,"id=2, success=True",cost=N/A
+5,1770029441739744842,plan_motion_init_result,grasp_ik,item_1,"id=2, success=True",cost=N/A
+5,1770029441739744842,plan_motion_init_result,place_ik,item_0,"id=1, success=True",cost=N/A
+5,1770029441739744842,plan_motion_init_result,place_ik,item_1,"id=2, success=True",cost=N/A
+5,1770029441739744842,plan_motion_init_result,place_ik,item_2,"id=5, success=True",cost=N/A
+6,1770029441740495526,zone_after_ik_reorder,info,zone_name,,IK重排序后
+7,1770029443802662482,stage1_complete,stage_data,zone_summary,"{""left_grasp"": 4, ""left_place"": 2, ""right_grasp"": 2, ""right_place"": 3, ""shared_grasp"": 0, ""shared_place"": 0, ""oob_grasp"": 0, ""oob_place"": 0, ""switch_grasp"": 4, ""switch_place"": 0, ""double_check_grasp"": 0, ""double_check_place"": 0}",
+7,1770029443802662482,stage1_complete,stage_data,zones,"{""left"": {""glist_target_count"": 4, ""plist_target_count"": 2, ""glist_items"": [{""object_id"": 4, ""name"": ""flat_knife"", ""type"": ""nonring"", ""confidence"": 0.91, ""source"": ""original"", ""position"": {""x"": 0.28, ""y"": -0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}, {""object_id"": 4, ""name"": ""flat_knife"", ""type"": ""nonring"", ""confidence"": 0.91, ""source"": ""symmetric"", ""position"": {""x"": 0.28, ""y"": -0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 1.0, ""qw"": 0.0}}, {""object_id"": 3, ""name"": ""short_forceps"", ""type"": ""nonring"", ""confidence"": 0.88, ""source"": ""original"", ""position"": {""x"": 0.3, ""y"": 0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}, {""object_id"": 3, ""name"": ""short_forceps"", ""type"": ""nonring"", ""confidence"": 0.88, ""source"": ""symmetric"", ""position"": {""x"": 0.3, ""y"": 0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 1.0, ""qw"": 0.0}}], ""plist_items"": [{""object_id"": 4, ""name"": ""flat_knife"", ""type"": ""nonring"", ""position"": {""x"": 0.2, ""y"": 0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}, {""object_id"": 3, ""name"": ""short_forceps"", ""type"": ""nonring"", ""position"": {""x"": 0.2, ""y"": 0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}]}, ""right"": {""glist_target_count"": 2, ""plist_target_count"": 3, ""glist_items"": [{""object_id"": 2, ""name"": ""short_scissors"", ""type"": ""ring"", ""confidence"": 0.92, ""source"": ""original"", ""position"": {""x"": 0.32, ""y"": -0.17, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}, {""object_id"": 2, ""name"": ""short_scissors"", ""type"": ""ring"", ""confidence"": 0.92, ""source"": ""symmetric"", ""position"": {""x"": 0.32, ""y"": -0.17, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 1.0, ""qw"": 0.0}}], ""plist_items"": [{""object_id"": 1, ""name"": ""long_scissors"", ""type"": ""ring"", ""position"": {""x"": 0.2, ""y"": -0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}, {""object_id"": 2, ""name"": ""short_scissors"", ""type"": ""ring"", ""position"": {""x"": 0.2, ""y"": -0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}, {""object_id"": 5, ""name"": ""tweezers_scissors"", ""type"": ""ring"", ""position"": {""x"": 0.2, ""y"": -0.1, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}]}, ""shared"": {""glist_target_count"": 0, ""plist_target_count"": 0, ""glist_items"": [], ""plist_items"": []}, ""switch"": {""glist_target_count"": 4, ""plist_target_count"": 0, ""glist_items"": [{""object_id"": 5, ""name"": ""tweezers_scissors"", ""type"": ""ring"", ""confidence"": 0.89, ""source"": ""symmetric"", ""position"": {""x"": 0.29, ""y"": 0.11, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 1.0, ""qw"": 0.0}}, {""object_id"": 5, ""name"": ""tweezers_scissors"", ""type"": ""ring"", ""confidence"": 0.89, ""source"": ""original"", ""position"": {""x"": 0.29, ""y"": 0.11, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}, {""object_id"": 1, ""name"": ""long_scissors"", ""type"": ""ring"", ""confidence"": 0.95, ""source"": ""symmetric"", ""position"": {""x"": 0.3, ""y"": 0.12, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 1.0, ""qw"": 0.0}}, {""object_id"": 1, ""name"": ""long_scissors"", ""type"": ""ring"", ""confidence"": 0.95, ""source"": ""original"", ""position"": {""x"": 0.3, ""y"": 0.12, ""z"": 0.015, ""qx"": 0.0, ""qy"": 0.0, ""qz"": 0.0, ""qw"": 1.0}}], ""plist_items"": []}, ""double_check"": {""glist_target_count"": 0, ""plist_target_count"": 0, ""glist_items"": [], ""plist_items"": []}}",
+8,1770029443803888746,stage2_arm_dual_start,stage_data,total_objects,6,
+8,1770029443803888746,stage2_arm_dual_start,stage_data,zones_to_process,"[""left"", ""right""]",
+8,1770029443803888746,stage2_arm_dual_start,stage_data,shared_skipped,True,
+9,1770029443804142882,execute_dual_start,execute_data,left_object_id,4,
+9,1770029443804142882,execute_dual_start,execute_data,right_object_id,2,
+9,1770029443804142882,execute_dual_start,execute_data,completed,0,
+9,1770029443804142882,execute_dual_start,execute_data,total,6,
+10,1770029447364044809,execute_dual_result,execute_data,left_object_id,4,
+10,1770029447364044809,execute_dual_result,execute_data,left_success,True,
+10,1770029447364044809,execute_dual_result,execute_data,right_object_id,2,
+10,1770029447364044809,execute_dual_result,execute_data,right_success,True,
+11,1770029447365133444,execute_dual_start,execute_data,left_object_id,4,
+11,1770029447365133444,execute_dual_start,execute_data,right_object_id,2,
+11,1770029447365133444,execute_dual_start,execute_data,completed,2,
+11,1770029447365133444,execute_dual_start,execute_data,total,6,
+12,1770029450925851718,execute_dual_result,execute_data,left_object_id,4,
+12,1770029450925851718,execute_dual_result,execute_data,left_success,True,
+12,1770029450925851718,execute_dual_result,execute_data,right_object_id,2,
+12,1770029450925851718,execute_dual_result,execute_data,right_success,True,
+13,1770029450927292613,execute_dual_start,execute_data,left_object_id,3,
+13,1770029450927292613,execute_dual_start,execute_data,right_object_id,None,
+13,1770029450927292613,execute_dual_start,execute_data,completed,4,
+13,1770029450927292613,execute_dual_start,execute_data,total,6,
+14,1770029453463786135,execute_dual_result,execute_data,left_object_id,3,
+14,1770029453463786135,execute_dual_result,execute_data,left_success,True,
+14,1770029453463786135,execute_dual_result,execute_data,right_object_id,None,
+14,1770029453463786135,execute_dual_result,execute_data,right_success,False,
+15,1770029453464627084,execute_dual_start,execute_data,left_object_id,3,
+15,1770029453464627084,execute_dual_start,execute_data,right_object_id,None,
+15,1770029453464627084,execute_dual_start,execute_data,completed,5,
+15,1770029453464627084,execute_dual_start,execute_data,total,6,
+16,1770029456002485475,execute_dual_result,execute_data,left_object_id,3,
+16,1770029456002485475,execute_dual_result,execute_data,left_success,True,
+16,1770029456002485475,execute_dual_result,execute_data,right_object_id,None,
+16,1770029456002485475,execute_dual_result,execute_data,right_success,False,
+17,1770029456003773183,stage2_arm_dual_complete,stage_data,completed,6,
+17,1770029456003773183,stage2_arm_dual_complete,stage_data,total,6,
+17,1770029456003773183,stage2_arm_dual_complete,stage_data,shared_skipped,0,
+17,1770029456003773183,stage2_arm_dual_complete,stage_data,double_check_count,0,
+18,1770029456004210174,stage3_arm_reset_start,stage_data,double_check_count,0,
+19,1770029456207129714,stage3_arm_reset_complete,stage_data,success,True,
+19,1770029456207129714,stage3_arm_reset_complete,stage_data,message,Arms reset to GP state,

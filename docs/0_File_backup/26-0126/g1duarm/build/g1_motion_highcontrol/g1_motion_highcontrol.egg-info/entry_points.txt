@@ -1,0 +1,2 @@
+[console_scripts]
+g1_motion_highcontrol = g1_motion_highcontrol.g1_motion_highcontrol_node:main

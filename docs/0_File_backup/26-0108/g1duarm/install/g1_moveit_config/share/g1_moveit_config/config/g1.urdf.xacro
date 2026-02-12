@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="g1">
+    <!-- Import g1 urdf file -->
+    <xacro:include filename="$(find g1_description)/urdf/g1_body29_hand14.urdf" />
+
+    <!-- No ros2_control - using direct g1_moveit_bridge -->
+
+</robot>

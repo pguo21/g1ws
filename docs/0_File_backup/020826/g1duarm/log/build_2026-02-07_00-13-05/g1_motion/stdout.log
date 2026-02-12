@@ -1,0 +1,12 @@
+[ 13%] Built target g1_motion_controlros
+[ 20%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/ik_kinematic_functions.cpp.o[0m
+[ 26%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/utils/semantic_modules.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/modules/grasp_module.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/g1_motion_executor_lib.dir/src/modules/place_module.cpp.o[0m
+[ 46%] [32m[1mLinking CXX static library libg1_motion_executor_lib.a[0m
+[ 60%] Built target g1_motion_executor_lib
+[ 66%] [32mBuilding CXX object CMakeFiles/test_ik_functions.dir/src/test_ik_functions.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/test_planmotion_init.dir/src/test_planmotion_init.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/g1_motion_executor.dir/src/g1_motion_executor.cpp.o[0m
+[ 86%] [32m[1mLinking CXX executable g1_motion_executor[0m
+[ 86%] Built target g1_motion_executor

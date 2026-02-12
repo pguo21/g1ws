@@ -1,0 +1,18 @@
+# MoveIt Planning Parameters for G1 Robot Arms
+
+g1_controlmoveit:
+  ros__parameters:
+    # 活跃手臂选择
+    active_arm: "left_arm"  # "left_arm", "right_arm", or "dual_arm"
+    
+    # 规划参数
+    velocity_scaling: 0.5          # 速度缩放因子 (0.0-1.0)
+    acceleration_scaling: 0.5      # 加速度缩放因子 (0.0-1.0)
+    planning_time: 10.0            # 规划时间限制（秒）
+    planning_attempts: 5           # 规划尝试次数
+    orientation_tolerance: 0.17    # 姿态容差（弧度，约10度）
+    
+    # 抓取策略参数
+    approach_offset: 0.1          # 预抓取偏移距离（米，沿目标z轴向上）
+    approach_wait_time: 10.0        # 到达预抓取位置后的等待时间（秒）
+    final_approach_velocity: 0.1   # 最终接近速度（米/秒）

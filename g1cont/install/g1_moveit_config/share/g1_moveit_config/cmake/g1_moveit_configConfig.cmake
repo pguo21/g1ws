@@ -1,0 +1,1 @@
+/home/ntu/g1ws/g1cont/build/g1_moveit_config/ament_cmake_core/g1_moveit_configConfig.cmake

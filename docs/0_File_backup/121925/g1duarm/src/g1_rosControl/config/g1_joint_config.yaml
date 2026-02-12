@@ -1,0 +1,71 @@
+# G1 Robot Joint Configurations  
+# Motor indices: 0-5 (left leg), 6-11 (right leg), 12-14 (waist), 15-28 (arms)
+# All angles in radians
+
+# Home mode: All joints at standing pose from /lowstate (2025-12-15 actual data)
+home_mode:
+  joints:
+    motor_0_left_hip_pitch: -0.2645
+    motor_1_left_hip_roll: 0.0234
+    motor_2_left_hip_yaw: 0.0011
+    motor_3_left_knee: 0.4758
+    motor_4_left_ankle_pitch: -0.2273
+    motor_5_left_ankle_roll: -0.0224
+    motor_6_right_hip_pitch: -0.2417
+    motor_7_right_hip_roll: 0.0060
+    motor_8_right_hip_yaw: -0.0071
+    motor_9_right_knee: 0.4811
+    motor_10_right_ankle_pitch: -0.2209
+    motor_11_right_ankle_roll: -0.0102
+    motor_12_waist_yaw: 0.0
+    motor_13_waist_roll: 0.0
+    motor_14_waist_pitch: 0.0
+    motor_15_left_shoulder_pitch: 0.2961
+    motor_16_left_shoulder_roll: 0.2202
+    motor_17_left_shoulder_yaw: -0.0073
+    motor_18_left_elbow: 0.9820
+    motor_19_left_wrist_roll: 0.0851
+    motor_20_left_wrist_pitch: 0.0452
+    motor_21_left_wrist_yaw: -0.0075
+    motor_22_right_shoulder_pitch: 0.2949
+    motor_23_right_shoulder_roll: -0.2307
+    motor_24_right_shoulder_yaw: 0.0296
+    motor_25_right_elbow: 0.9809
+    motor_26_right_wrist_roll: -0.2446
+    motor_27_right_wrist_pitch: 0.0278
+    motor_28_right_wrist_yaw: 0.0064
+
+# Pre-grasp mode: Legs/waist at standing (updated to actual pose), arms at pre-grasp position
+pre_grasp_mode:
+  joints:
+    motor_0_left_hip_pitch: -0.2645
+    motor_1_left_hip_roll: 0.0
+    motor_2_left_hip_yaw: 0.0
+    motor_3_left_knee: 0.475
+    motor_4_left_ankle_pitch: -0.2200
+    motor_5_left_ankle_roll: -0.0200
+    motor_6_right_hip_pitch: -0.2645
+    motor_7_right_hip_roll: 0.0
+    motor_8_right_hip_yaw: 0.0
+    motor_9_right_knee: 0.475
+    motor_10_right_ankle_pitch: -0.2200
+    motor_11_right_ankle_roll: -0.0200
+    motor_12_waist_yaw: 0.0
+    motor_13_waist_roll: 0.0
+    motor_14_waist_pitch: 0.0
+    # left arm
+    motor_15_left_shoulder_pitch: 0.6
+    motor_16_left_shoulder_roll: 0.1
+    motor_17_left_shoulder_yaw: 0.0
+    motor_18_left_elbow: -0.7
+    motor_19_left_wrist_roll: 1.5708
+    motor_20_left_wrist_pitch: 0.0
+    motor_21_left_wrist_yaw: 0.0
+    # right arm
+    motor_22_right_shoulder_pitch: 0.6
+    motor_23_right_shoulder_roll: -0.1
+    motor_24_right_shoulder_yaw: 0.0
+    motor_25_right_elbow: -0.7
+    motor_26_right_wrist_roll: -1.5708
+    motor_27_right_wrist_pitch: 0.0
+    motor_28_right_wrist_yaw: 0.0

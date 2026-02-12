@@ -1,0 +1,33 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/GraspTarget.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/GraspPose.idl"
+#include "g1_interfaces/msg/ObjectInfo.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "GraspTarget: 对应文档中的 grasp_Target<header, object_INFO, grasp_pose>" "\n"
+      "Interface -> Task 的抓取目标" "\n"
+      "" "\n"
+      "完整结构:" "\n"
+      "- header: std_msgs/Header" "\n"
+      "- object_info: ObjectInfo<object_id, class<name, type>>" "\n"
+      "- grasp_pose: GraspPose<grasp_pose_stamped, grasp_comp>")
+    struct GraspTarget {
+      @verbatim (language="comment", text=
+        "独立的 header")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "object_INFO<object_id, class>")
+      g1_interfaces::msg::ObjectInfo object_info;
+
+      @verbatim (language="comment", text=
+        "grasp_pose<grasp_pose_stamped, grasp_comp>")
+      g1_interfaces::msg::GraspPose grasp_pose;
+    };
+  };
+};

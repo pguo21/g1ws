@@ -1,0 +1,18 @@
+[0.740s] Invoking command in '/home/ntu/g1ws/g1cont/build/g1_controller': PYTHONPATH=/home/ntu/g1ws/g1cont/build/g1_controller/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/g1cont/install/g1_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ntu/g1ws/g1cont/build/g1_controller/build --no-deps symlink_data
+[1.018s] running develop
+[1.218s] running egg_info
+[1.232s] writing g1_controller.egg-info/PKG-INFO
+[1.232s] writing dependency_links to g1_controller.egg-info/dependency_links.txt
+[1.232s] writing entry points to g1_controller.egg-info/entry_points.txt
+[1.232s] writing requirements to g1_controller.egg-info/requires.txt
+[1.232s] writing top-level names to g1_controller.egg-info/top_level.txt
+[1.254s] reading manifest file 'g1_controller.egg-info/SOURCES.txt'
+[1.255s] writing manifest file 'g1_controller.egg-info/SOURCES.txt'
+[1.266s] running build_ext
+[1.266s] Creating /home/ntu/g1ws/g1cont/install/g1_controller/lib/python3.10/site-packages/g1-controller.egg-link (link to .)
+[1.267s] Installing joint_trajectory_controller script to /home/ntu/g1ws/g1cont/install/g1_controller/lib/g1_controller
+[1.267s] Installing test_trajectory script to /home/ntu/g1ws/g1cont/install/g1_controller/lib/g1_controller
+[1.267s] 
+[1.267s] Installed /home/ntu/g1ws/g1cont/build/g1_controller
+[1.267s] running symlink_data
+[1.291s] Invoked command in '/home/ntu/g1ws/g1cont/build/g1_controller' returned '0': PYTHONPATH=/home/ntu/g1ws/g1cont/build/g1_controller/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/g1cont/install/g1_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ntu/g1ws/g1cont/build/g1_controller/build --no-deps symlink_data

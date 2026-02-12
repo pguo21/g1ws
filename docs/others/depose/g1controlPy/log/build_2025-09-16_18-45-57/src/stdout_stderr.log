@@ -1,0 +1,47 @@
+running egg_info
+creating ../build/src/src.egg-info
+writing ../build/src/src.egg-info/PKG-INFO
+writing dependency_links to ../build/src/src.egg-info/dependency_links.txt
+writing entry points to ../build/src/src.egg-info/entry_points.txt
+writing requirements to ../build/src/src.egg-info/requires.txt
+writing top-level names to ../build/src/src.egg-info/top_level.txt
+writing manifest file '../build/src/src.egg-info/SOURCES.txt'
+reading manifest file '../build/src/src.egg-info/SOURCES.txt'
+writing manifest file '../build/src/src.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build
+creating /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib
+creating /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+copying src/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+copying src/simple_control_arm.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+copying src/g1_console_decoder.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+copying src/g1_remote_control.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+copying src/simple_move_arm.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+running install
+running install_lib
+creating /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/simple_control_arm.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/g1_console_decoder.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/g1_remote_control.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/simple_move_arm.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/simple_control_arm.py to simple_control_arm.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/g1_console_decoder.py to g1_console_decoder.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/g1_remote_control.py to g1_remote_control.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/simple_move_arm.py to simple_move_arm.cpython-310.pyc
+running install_data
+creating /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/ament_index
+creating /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/ament_index/resource_index
+creating /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/ament_index/resource_index/packages
+copying resource/src -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/ament_index/resource_index/packages
+copying package.xml -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/src
+running install_egg_info
+Copying ../build/src/src.egg-info to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src-0.0.0-py3.10.egg-info
+running install_scripts
+Installing CPmove script to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/src
+Installing SPmove script to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/src
+Installing decoder script to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/src
+Installing teleop script to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/src
+writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1control_py/build/src/install.log'

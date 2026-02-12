@@ -1,0 +1,77 @@
+running egg_info
+creating ../../build/g1_test/g1_test.egg-info
+writing ../../build/g1_test/g1_test.egg-info/PKG-INFO
+writing dependency_links to ../../build/g1_test/g1_test.egg-info/dependency_links.txt
+writing entry points to ../../build/g1_test/g1_test.egg-info/entry_points.txt
+writing requirements to ../../build/g1_test/g1_test.egg-info/requires.txt
+writing top-level names to ../../build/g1_test/g1_test.egg-info/top_level.txt
+writing manifest file '../../build/g1_test/g1_test.egg-info/SOURCES.txt'
+reading manifest file '../../build/g1_test/g1_test.egg-info/SOURCES.txt'
+writing manifest file '../../build/g1_test/g1_test.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/test_full_dataflow.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/test_executor_layer.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/test_task_layer.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/experiment_b_guidance_quality.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/test_interface_layer.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/experiment_c_e2e_performance.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/interactive_arm_controller.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/mujoco_sim_node.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/experiment_a_linearity_validation.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+copying g1_test/mock_controlros.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test
+running install
+running install_lib
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/test_full_dataflow.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/test_executor_layer.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/test_task_layer.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/experiment_b_guidance_quality.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/test_interface_layer.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/experiment_c_e2e_performance.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/interactive_arm_controller.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/mujoco_sim_node.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/experiment_a_linearity_validation.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/build/lib/g1_test/mock_controlros.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/test_full_dataflow.py to test_full_dataflow.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/test_executor_layer.py to test_executor_layer.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/test_task_layer.py to test_task_layer.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/experiment_b_guidance_quality.py to experiment_b_guidance_quality.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/test_interface_layer.py to test_interface_layer.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/experiment_c_e2e_performance.py to experiment_c_e2e_performance.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/interactive_arm_controller.py to interactive_arm_controller.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/mujoco_sim_node.py to mujoco_sim_node.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/experiment_a_linearity_validation.py to experiment_a_linearity_validation.cpython-310.pyc
+byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test/mock_controlros.py to mock_controlros.cpython-310.pyc
+running install_data
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/ament_index
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/ament_index/resource_index
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/ament_index/resource_index/packages
+copying resource/g1_test -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/ament_index/resource_index/packages
+copying package.xml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test/launch
+copying launch/test_strategy_launch.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test/launch
+copying launch/mujoco_interactive.launch.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test/launch
+creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test/config
+copying config/test_config.yaml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test/config
+copying config/mujoco_interactive.rviz -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/share/g1_test/config
+running install_egg_info
+Copying ../../build/g1_test/g1_test.egg-info to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/python3.10/site-packages/g1_test-1.0.0-py3.10.egg-info
+running install_scripts
+Installing experiment_a_linearity_validation script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing experiment_b_guidance_quality script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing experiment_c_e2e_performance script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing interactive_arm_controller script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing mock_controlros script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing mujoco_sim_node script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing test_executor_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing test_full_dataflow script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing test_interface_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+Installing test_task_layer script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_test/lib/g1_test
+writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_test/install.log'

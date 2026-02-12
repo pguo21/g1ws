@@ -1,0 +1,1 @@
+seq,timestamp,arm_type,object_id,object_name,phase,joint_count,point_count,duration_sec,max_velocity,avg_velocity,max_acceleration,avg_acceleration,traj_distance

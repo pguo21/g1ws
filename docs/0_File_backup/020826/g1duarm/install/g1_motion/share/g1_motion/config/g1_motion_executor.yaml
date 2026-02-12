@@ -1,0 +1,40 @@
+# ============================================================================
+# G1 Motion Executor 参数配置
+# 对应 g1_motion_executor.hpp / g1_motion_executor.cpp
+# ============================================================================
+
+# --- 超时参数 (秒) ---
+timeouts:
+  action_server_wait: 5        # 等待 action server 就绪
+  action_goal_send: 30         # 发送 goal 超时
+  action_result_wait: 300      # 等待执行结果超时
+  gripper_service: 10          # Gripper 服务调用超时
+  joint_state_wait: 10         # 等待 joint_states 数据超时
+
+# --- 重试参数 ---
+retry:
+  max_retry_count: 3           # ExecutionMotion 最大重试次数
+
+# --- MoveIt 规划参数 ---
+moveit:
+  left_arm_group: "left_arm"   # MoveIt 左臂规划组名
+  right_arm_group: "right_arm" # MoveIt 右臂规划组名
+  ik_timeout: 0.1              # IK 求解超时 (秒)
+  ik_attempts: 10              # IK 求解尝试次数
+  planning_time: 5.0           # MoveIt 规划超时 (秒)
+
+# --- 轨迹平滑参数 ---
+smoothing:
+  jump_threshold: 0.08         # 跳变检测阈值 (rad, ≈4.6°)
+  max_velocity: 0.8            # HC 模式最大允许关节速度 (rad/s)
+  min_interp_points: 5         # 跳变处最少插值点数
+  hold_time: 1.0               # 轨迹末端 Hold 时间 (秒)
+
+# --- Place 位置验证阈值 ---
+validation:
+  place_thresh_exact_deg: 0.5  # 差异 < 此值(°) → 使用 q_current
+  place_thresh_tolerable_deg: 3.0  # 差异 < 此值(°) → 使用 q_expected; 否则 SKIP
+
+# --- 输出目录 ---
+output:
+  csv_dir: "~/g1ws/unitree_ros2/g1duarm/src/output"  # CSV 导出目录 (~ 会展开为 $HOME)

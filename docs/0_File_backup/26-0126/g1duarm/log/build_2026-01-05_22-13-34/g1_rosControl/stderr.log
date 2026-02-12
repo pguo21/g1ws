@@ -1,0 +1,7 @@
+In file included from /home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/common/base_client.hpp:11,
+                 from /home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/g1/g1_motion_switch_client.hpp:11,
+                 from /home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/include/g1_motion_controlros.hpp:28,
+                 from /home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:14:
+/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/common/ut_errror.hpp:13:59: warning: backslash-newline at end of file
+   13 | #define UT_PRINT_ERR(code, error)                         \
+      |                                                            

@@ -1,0 +1,33 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/PlaceTarget.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ObjectInfo.idl"
+#include "g1_interfaces/msg/PlacePose.idl"
+#include "std_msgs/msg/Header.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "PlaceTarget: 对应文档中的 place_Target<header, object_INFO, place_pose>" "\n"
+      "Interface -> Task 的放置目标" "\n"
+      "" "\n"
+      "完整结构:" "\n"
+      "- header: std_msgs/Header" "\n"
+      "- object_info: ObjectInfo<object_id, class<name, type>>" "\n"
+      "- place_pose: PlacePose<place_pose_stamped, place_comp>")
+    struct PlaceTarget {
+      @verbatim (language="comment", text=
+        "独立的 header")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "object_INFO<object_id, class>")
+      g1_interfaces::msg::ObjectInfo object_info;
+
+      @verbatim (language="comment", text=
+        "place_pose<place_pose_stamped, place_comp>")
+      g1_interfaces::msg::PlacePose place_pose;
+    };
+  };
+};

@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/PlanTargets.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ActionComp.idl"
+#include "g1_interfaces/msg/PlanTarget.idl"
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "PlanTargets: 规划目标数组" "\n"
+      "Task 层发送给 Executor 的规划请求 (Topic 方式)" "\n"
+      "" "\n"
+      "注: 通过 PlanMotion.action 传递时，使用 action_comp 字段")
+    struct PlanTargets {
+      @verbatim (language="comment", text=
+        "保留字符串字段用于兼容性 (可选)" "\n"
+        "\"GRASP\" / \"PLACE\" / \"BOTH\"")
+      string action_type;
+
+      @verbatim (language="comment", text=
+        "\"LEFT\" / \"RIGHT\" / \"DUAL\"")
+      string arm;
+
+      @verbatim (language="comment", text=
+        "优先使用 action_comp (如果设置)")
+      g1_interfaces::msg::ActionComp action_comp;
+
+      @verbatim (language="comment", text=
+        "目标数组")
+      sequence<g1_interfaces::msg::PlanTarget> targets;
+    };
+  };
+};

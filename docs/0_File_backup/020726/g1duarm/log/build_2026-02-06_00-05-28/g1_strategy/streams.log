@@ -1,0 +1,18 @@
+[0.822s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build --no-deps symlink_data
+[1.166s] running develop
+[1.401s] running egg_info
+[1.415s] writing g1_strategy.egg-info/PKG-INFO
+[1.415s] writing dependency_links to g1_strategy.egg-info/dependency_links.txt
+[1.415s] writing entry points to g1_strategy.egg-info/entry_points.txt
+[1.415s] writing requirements to g1_strategy.egg-info/requires.txt
+[1.415s] writing top-level names to g1_strategy.egg-info/top_level.txt
+[1.444s] reading manifest file 'g1_strategy.egg-info/SOURCES.txt'
+[1.445s] writing manifest file 'g1_strategy.egg-info/SOURCES.txt'
+[1.459s] running build_ext
+[1.459s] Creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1-strategy.egg-link (link to .)
+[1.460s] Installing g1_strategy_interface script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/g1_strategy
+[1.460s] Installing g1_strategy_task script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/g1_strategy
+[1.460s] 
+[1.460s] Installed /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy
+[1.460s] running symlink_data
+[1.495s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy/build --no-deps symlink_data

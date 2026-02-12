@@ -1,0 +1,42 @@
+[0.010s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl -- -j32 -l32
+[0.101s] [ 30%] Built target g1_controlros
+[0.101s] [ 50%] Built target g1_motion_planner_lib
+[0.105s] [ 60%] [32mBuilding CXX object CMakeFiles/g1_motion_controlros.dir/src/g1_motion_controlros.cpp.o[0m
+[0.119s] [ 80%] Built target g1_motion_executor
+[0.326s] In file included from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/common/base_client.hpp:11[m[K,
+[0.326s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/g1/g1_motion_switch_client.hpp:11[m[K,
+[0.326s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/include/g1_motion_controlros.hpp:28[m[K,
+[0.327s]                  from [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/src/g1_motion_controlros.cpp:14[m[K:
+[0.327s] [01m[K/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl/../../../example/src/include/common/ut_errror.hpp:13:59:[m[K [01;35m[Kwarning: [m[Kbackslash-newline at end of file
+[0.327s]    13 | #define UT_PRINT_ERR(code, error)                         \
+[0.327s]       |                                                            
+[10.196s] [ 90%] [32m[1mLinking CXX executable g1_motion_controlros[0m
+[10.970s] [100%] Built target g1_motion_controlros
+[10.974s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl -- -j32 -l32
+[11.030s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl
+[11.082s] -- Install configuration: ""
+[11.082s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_controlros
+[11.082s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_controlros
+[11.087s] -- Set non-toolchain portion of runtime path of "/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_controlros" to ""
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/g1_motion_executor
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/g1_rosControl/libg1_motion_planner_lib.a
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_motion_executor_config.yaml
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_motion_planner_config.yaml
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/config/g1_joint_config.yaml
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/package_run_dependencies/g1_rosControl
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/parent_prefix_path/g1_rosControl
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/ament_prefix_path.sh
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/ament_prefix_path.dsv
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/path.sh
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/environment/path.dsv
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.bash
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.sh
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.zsh
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/local_setup.dsv
+[11.087s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.dsv
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/ament_index/resource_index/packages/g1_rosControl
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/cmake/g1_rosControlConfig.cmake
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/cmake/g1_rosControlConfig-version.cmake
+[11.087s] -- Up-to-date: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.xml
+[11.088s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl

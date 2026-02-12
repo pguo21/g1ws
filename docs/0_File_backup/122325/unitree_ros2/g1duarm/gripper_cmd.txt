@@ -1,0 +1,11 @@
+Input: ssh unitree@192.168.123.164
+Input pwd: 123
+Input selection(foxy): 1 
+Source: source /opt/ros/foxy/setup.bash && source ~/Documents/jinyou_code/jy_ws/install/setup.bash
+Run: ros2 launch gripper_controller gripper.launch.py
+
+Open a new terminal: source /g1ws/unitree_ros2/setup.sh
+Run for open: ros2 service call /set_gripper std_srvs/srv/SetBool "{data: true}"
+Run for close: ros2 service call /set_gripper std_srvs/srv/SetBool "{data: false}"
+
+

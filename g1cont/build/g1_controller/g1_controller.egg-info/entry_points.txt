@@ -1,0 +1,3 @@
+[console_scripts]
+joint_trajectory_controller = g1_controller.joint_trajectory_controller:main
+test_trajectory = g1_controller.test_trajectory:main

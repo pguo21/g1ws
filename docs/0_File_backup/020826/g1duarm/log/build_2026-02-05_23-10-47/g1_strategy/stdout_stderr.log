@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing g1_strategy.egg-info/PKG-INFO
+writing dependency_links to g1_strategy.egg-info/dependency_links.txt
+writing entry points to g1_strategy.egg-info/entry_points.txt
+writing requirements to g1_strategy.egg-info/requires.txt
+writing top-level names to g1_strategy.egg-info/top_level.txt
+reading manifest file 'g1_strategy.egg-info/SOURCES.txt'
+writing manifest file 'g1_strategy.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/python3.10/site-packages/g1-strategy.egg-link (link to .)
+Installing g1_strategy_interface script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/g1_strategy
+Installing g1_strategy_task script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_strategy/lib/g1_strategy
+
+Installed /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_strategy
+running symlink_data

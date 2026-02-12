@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1arm/build/g1_bringup/ament_cmake_environment_hooks/local_setup.bash

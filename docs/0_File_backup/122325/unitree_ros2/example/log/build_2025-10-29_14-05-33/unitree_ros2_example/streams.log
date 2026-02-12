@@ -1,0 +1,85 @@
+[0.009s] Invoking command in '/home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example -- -j32 -l32
+[0.111s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.229s] -- Found unitree_go: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/share/unitree_go/cmake)
+[0.249s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.251s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.255s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.261s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.269s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.303s] -- Found unitree_hg: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/share/unitree_hg/cmake)
+[0.312s] -- Found unitree_api: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake)
+[0.323s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.340s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.341s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/share/rmw_cyclonedds_cpp/cmake)
+[0.355s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.379s] -- Found rosbag2_cpp: 0.15.15 (/opt/ros/humble/share/rosbag2_cpp/cmake)
+[0.455s] -- Found yaml-cpp version 0.7.0
+[0.459s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.520s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.524s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.525s] -- Configured cppcheck include dirs: /home/ntu/g1ws/unitree_ros2/example/src/include;/home/ntu/g1ws/unitree_ros2/example/src/include/common;/home/ntu/g1ws/unitree_ros2/example/src/include/nlohmann
+[0.525s] -- Configured cppcheck exclude dirs and/or files: 
+[0.529s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.529s] -- Configured cpplint exclude dirs and/or files: 
+[0.530s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.531s] -- Added test 'lint_cmake' to check CMake code style
+[0.532s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.536s] -- Added test 'uncrustify' to check C / C++ code style
+[0.536s] -- Configured uncrustify additional arguments: 
+[0.537s] -- Added test 'xmllint' to check XML markup files
+[0.537s] -- Configuring done
+[0.541s] [31mCMake Error at CMakeLists.txt:77 (add_executable):
+[0.541s]   Cannot find source file:
+[0.541s] 
+[0.541s]     src/b2w/b2w_sport_client.cpp
+[0.541s] 
+[0.541s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+[0.541s]   .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+[0.541s] 
+[0.541s] [0m
+[0.541s] [31mCMake Error at CMakeLists.txt:80 (add_executable):
+[0.541s]   Cannot find source file:
+[0.541s] 
+[0.541s]     src/b2w/b2w_stand_example.cpp
+[0.541s] 
+[0.541s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+[0.541s]   .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+[0.541s] 
+[0.541s] [0m
+[0.541s] [31mCMake Error at CMakeLists.txt:83 (add_executable):
+[0.541s]   Cannot find source file:
+[0.541s] 
+[0.541s]     src/b2/b2_stand_example.cpp
+[0.541s] 
+[0.541s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+[0.542s]   .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+[0.542s] 
+[0.542s] [0m
+[0.542s] [31mCMake Error at CMakeLists.txt:86 (add_executable):
+[0.542s]   Cannot find source file:
+[0.542s] 
+[0.542s]     src/b2/b2_sport_client.cpp
+[0.542s] 
+[0.542s]   Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h
+[0.542s]   .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc
+[0.542s] 
+[0.542s] [0m
+[0.543s] [31mCMake Error at CMakeLists.txt:77 (add_executable):
+[0.543s]   No SOURCES given to target: b2w_sport_client
+[0.543s] 
+[0.543s] [0m
+[0.543s] [31mCMake Error at CMakeLists.txt:80 (add_executable):
+[0.543s]   No SOURCES given to target: b2w_stand_example
+[0.543s] 
+[0.543s] [0m
+[0.543s] [31mCMake Error at CMakeLists.txt:83 (add_executable):
+[0.543s]   No SOURCES given to target: b2_stand_example
+[0.543s] 
+[0.543s] [0m
+[0.544s] [31mCMake Error at CMakeLists.txt:86 (add_executable):
+[0.544s]   No SOURCES given to target: b2_sport_client
+[0.544s] 
+[0.544s] [0m
+[0.544s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[0.548s] gmake: *** [Makefile:1075: cmake_check_build_system] Error 1
+[0.549s] Invoked command in '/home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/sam_vision_pkg:/home/ntu/g1ros2_ws/install/launch_pytest:/home/ntu/g1ros2_ws/install/launch_testing:/home/ntu/g1ros2_ws/install/launch_yaml:/home/ntu/g1ros2_ws/install/launch_xml:/home/ntu/g1ros2_ws/install/launch:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example -- -j32 -l32

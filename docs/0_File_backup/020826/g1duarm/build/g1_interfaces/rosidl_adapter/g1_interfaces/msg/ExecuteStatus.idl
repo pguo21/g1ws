@@ -1,0 +1,67 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/ExecuteStatus.msg
+// generated code does not contain a copyright notice
+
+#include "g1_interfaces/msg/ArmStates.idl"
+#include "g1_interfaces/msg/ErrMsg.idl"
+#include "g1_interfaces/msg/ObjectInfo.idl"
+
+module g1_interfaces {
+  module msg {
+    module ExecuteStatus_Constants {
+      @verbatim (language="comment", text=
+        "===== 执行阶段常量 (V2.3) =====" "\n"        "空闲")
+      const uint8 PHASE_IDLE = 0;
+      @verbatim (language="comment", text=
+        "阶段1: Grasp 接近")
+      const uint8 PHASE_1_GRASP_APPROACH = 1;
+      @verbatim (language="comment", text=
+        "阶段2: Gripper 关闭")
+      const uint8 PHASE_2_GRIPPER_CLOSE = 2;
+      @verbatim (language="comment", text=
+        "阶段3: Grasp 离开 + Place 接近")
+      const uint8 PHASE_3_RETREAT_APPROACH = 3;
+      @verbatim (language="comment", text=
+        "阶段4: Gripper 打开")
+      const uint8 PHASE_4_GRIPPER_OPEN = 4;
+      @verbatim (language="comment", text=
+        "阶段5: Place 离开")
+      const uint8 PHASE_5_PLACE_RETREAT = 5;
+      @verbatim (language="comment", text=
+        "执行完成")
+      const uint8 PHASE_COMPLETE = 6;
+    };
+    @verbatim (language="comment", text=
+      "ExecuteStatus: 对应文档 execute_Status<object_INFO, timeUSE, string>" "\n"
+      "轨迹执行结果/状态信息 (V2.3)")
+    struct ExecuteStatus {
+      @verbatim (language="comment", text=
+        "===== 文档定义字段 =====" "\n"
+        "object_INFO<object_id, class>")
+      g1_interfaces::msg::ObjectInfo object_info;
+
+      @verbatim (language="comment", text=
+        "轨迹开始执行了多久 (seconds)")
+      float time_use;
+
+      @verbatim (language="comment", text=
+        "反馈的信息 INFO")
+      string info;
+
+      @verbatim (language="comment", text=
+        "===== 扩展字段 =====" "\n"
+        "当前执行阶段 (V2.3)")
+      uint8 current_phase;
+
+      boolean success;
+
+      g1_interfaces::msg::ErrMsg err;
+
+      g1_interfaces::msg::ArmStates arm_states;
+
+      @verbatim (language="comment", text=
+        "\"none\", \"retryable\", \"cannot retry\"")
+      string retryable;
+    };
+  };
+};

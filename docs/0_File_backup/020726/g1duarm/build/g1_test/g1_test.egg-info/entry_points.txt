@@ -1,0 +1,8 @@
+[console_scripts]
+interactive_arm_controller = g1_test.interactive_arm_controller:main
+mock_controlros = g1_test.mock_controlros:main
+mujoco_sim_node = g1_test.mujoco_sim_node:main
+test_executor_layer = g1_test.test_executor_layer:main
+test_full_dataflow = g1_test.test_full_dataflow:main
+test_interface_layer = g1_test.test_interface_layer:main
+test_task_layer = g1_test.test_task_layer:main

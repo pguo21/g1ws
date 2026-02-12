@@ -1,0 +1,49 @@
+[0.645s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1control_py/src': CONDA_PROMPT_MODIFIER=(tv) PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1control_py/build/src/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/src build --build-base /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build install --record /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/install.log --single-version-externally-managed install_data
+[0.911s] running egg_info
+[0.912s] creating ../build/src/src.egg-info
+[0.921s] writing ../build/src/src.egg-info/PKG-INFO
+[0.921s] writing dependency_links to ../build/src/src.egg-info/dependency_links.txt
+[0.921s] writing entry points to ../build/src/src.egg-info/entry_points.txt
+[0.921s] writing requirements to ../build/src/src.egg-info/requires.txt
+[0.922s] writing top-level names to ../build/src/src.egg-info/top_level.txt
+[0.922s] writing manifest file '../build/src/src.egg-info/SOURCES.txt'
+[0.942s] reading manifest file '../build/src/src.egg-info/SOURCES.txt'
+[0.942s] writing manifest file '../build/src/src.egg-info/SOURCES.txt'
+[0.942s] running build
+[0.942s] running build_py
+[0.942s] creating /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build
+[0.942s] creating /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib
+[0.943s] creating /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+[0.943s] copying src/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+[0.943s] copying src/simple_control_arm.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+[0.943s] copying src/g1_console_decoder.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+[0.943s] copying src/g1_remote_control.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+[0.943s] copying src/simple_move_arm.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src
+[0.943s] running install
+[0.947s] running install_lib
+[0.956s] creating /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+[0.956s] copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+[0.956s] copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/simple_control_arm.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+[0.956s] copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/g1_console_decoder.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+[0.956s] copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/g1_remote_control.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+[0.956s] copying /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build/lib/src/simple_move_arm.py -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src
+[0.957s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/__init__.py to __init__.cpython-310.pyc
+[0.957s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/simple_control_arm.py to simple_control_arm.cpython-310.pyc
+[0.958s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/g1_console_decoder.py to g1_console_decoder.cpython-310.pyc
+[0.958s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/g1_remote_control.py to g1_remote_control.cpython-310.pyc
+[0.959s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src/simple_move_arm.py to simple_move_arm.cpython-310.pyc
+[0.960s] running install_data
+[0.960s] creating /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/ament_index
+[0.960s] creating /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/ament_index/resource_index
+[0.960s] creating /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/ament_index/resource_index/packages
+[0.960s] copying resource/src -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/ament_index/resource_index/packages
+[0.960s] copying package.xml -> /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/share/src
+[0.960s] running install_egg_info
+[0.970s] Copying ../build/src/src.egg-info to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages/src-0.0.0-py3.10.egg-info
+[0.971s] running install_scripts
+[1.009s] Installing CPmove script to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/src
+[1.009s] Installing SPmove script to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/src
+[1.009s] Installing decoder script to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/src
+[1.009s] Installing teleop script to /home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/src
+[1.010s] writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1control_py/build/src/install.log'
+[1.034s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1control_py/src' returned '0': CONDA_PROMPT_MODIFIER=(tv) PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1control_py/build/src/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1control_py/install/src/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/src build --build-base /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/build install --record /home/ntu/g1ws/unitree_ros2/g1control_py/build/src/install.log --single-version-externally-managed install_data

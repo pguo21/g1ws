@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/PKG-INFO
+../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/SOURCES.txt
+../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/dependency_links.txt
+../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/entry_points.txt
+../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/requires.txt
+../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/top_level.txt
+../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/zip-safe
+g1_motion_highcontrol/__init__.py
+g1_motion_highcontrol/g1_motion_highcontrol_node.py
+resource/g1_motion_highcontrol

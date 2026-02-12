@@ -1,0 +1,4 @@
+[ 30%] Built target g1_controlros
+[ 50%] Built target g1_motion_planner_lib
+[ 60%] [32mBuilding CXX object CMakeFiles/g1_motion_controlros.dir/src/g1_motion_controlros.cpp.o[0m
+[ 80%] Built target g1_motion_executor

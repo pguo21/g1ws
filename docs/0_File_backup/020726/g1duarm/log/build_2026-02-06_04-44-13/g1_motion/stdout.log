@@ -1,0 +1,5 @@
+[ 13%] Built target g1_motion_controlros
+[ 60%] Built target g1_motion_executor_lib
+[ 73%] [32mBuilding CXX object CMakeFiles/g1_motion_executor.dir/src/g1_motion_executor.cpp.o[0m
+[ 80%] Built target test_ik_functions
+[ 93%] Built target test_planmotion_init

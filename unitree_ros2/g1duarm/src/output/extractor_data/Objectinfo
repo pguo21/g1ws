@@ -1,0 +1,58 @@
+
+PT2: lagou_pose1
+header:
+  stamp:
+    sec: 1770642361
+    nanosec: 270504714
+  frame_id: torso_link
+detections:
+- object_id: 2
+  object_name: lagou
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770642361
+      nanosec: 270504714
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.3183554672246508
+      y: 0.11042392024830189
+      z: -0.03856702415717195
+    orientation:
+      x: -0.3575940895239544
+      y: 0.9338771156514835
+      z: 0.0
+      w: 0.0
+  confidence: 0.9204457998275757
+
+
+
+PT2: lagou_pose2
+header:
+  stamp:
+    sec: 1770642524
+    nanosec: 166904017
+  frame_id: torso_link
+detections:
+- object_id: 2
+  object_name: lagou
+  object_type: nonring
+  header:
+    stamp:
+      sec: 1770642524
+      nanosec: 166904017
+    frame_id: torso_link
+  pose:
+    position:
+      x: 0.32402993622892057
+      y: 0.08491879438357733
+      z: -0.04153148195315859
+    orientation:
+      x: 0.6003725097742916
+      y: 0.7997204821106674
+      z: 0.0
+      w: 0.0
+  confidence: 0.5090619921684265
+
+  

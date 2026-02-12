@@ -1,0 +1,26 @@
+# Goal (Task -> Executor)
+# 对应文档: PlanMotionAction_Client_.goal(header, action_INFO, action_COMP, plan_target[])
+std_msgs/Header header
+ActionInfo action_info
+ActionComp action_comp
+PlanTarget[] plan_target
+
+# 继承自interface layer
+# "single" - 单臂执行 (plan_target 包含1个物体)
+# "multi" - 双臂执行 (plan_target 包含2个物体，通过 arm 字段区分左/右臂)
+string arm_num
+---
+# Result (Executor -> Task)
+# 对应文档: object_iKSorted[], plan_Msg[], planINFO[]
+std_msgs/Header header
+ActionInfo action_info
+ObjectIKSorted[] object_ik_sorted
+PlanMsg[] plan_msg
+PlanOneInfo[] plan_info  # 规划结果的 planINFO (包含 traj_id 等索引信息)
+---
+# Feedback (Executor -> Task)
+# 对应文档: plan_Status
+std_msgs/Header header
+ActionInfo action_info
+ActionComp action_comp
+PlanStatus plan_status

@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing g1_controller.egg-info/PKG-INFO
+writing dependency_links to g1_controller.egg-info/dependency_links.txt
+writing entry points to g1_controller.egg-info/entry_points.txt
+writing requirements to g1_controller.egg-info/requires.txt
+writing top-level names to g1_controller.egg-info/top_level.txt
+reading manifest file 'g1_controller.egg-info/SOURCES.txt'
+writing manifest file 'g1_controller.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/ntu/g1ws/g1cont/install/g1_controller/lib/python3.10/site-packages/g1-controller.egg-link (link to .)
+Installing joint_trajectory_controller script to /home/ntu/g1ws/g1cont/install/g1_controller/lib/g1_controller
+Installing test_trajectory script to /home/ntu/g1ws/g1cont/install/g1_controller/lib/g1_controller
+
+Installed /home/ntu/g1ws/g1cont/build/g1_controller
+running symlink_data

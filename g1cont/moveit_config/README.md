@@ -1,0 +1,1 @@
+G1 MoveIt2配置包，包含URDF、SRDF、控制和launch文件。

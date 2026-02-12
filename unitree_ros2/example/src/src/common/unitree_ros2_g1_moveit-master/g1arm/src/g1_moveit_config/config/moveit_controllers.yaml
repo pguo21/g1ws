@@ -1,0 +1,43 @@
+# MoveIt uses this configuration for controller management
+
+moveit_controller_manager: moveit_simple_controller_manager/MoveItSimpleControllerManager
+
+moveit_simple_controller_manager:
+  controller_names:
+    - dual_arm_controller
+
+  # dual_arm_controller 控制所有14个关节
+  # 当规划left_arm或right_arm时，MoveIt2会只更新规划的关节，其他关节保持当前状态
+  dual_arm_controller:
+    type: FollowJointTrajectory
+    joints:
+      # 左臂7个关节
+      - left_shoulder_pitch_joint
+      - left_shoulder_roll_joint
+      - left_shoulder_yaw_joint
+      - left_elbow_joint
+      - left_wrist_roll_joint
+      - left_wrist_pitch_joint
+      - left_wrist_yaw_joint
+      
+      # 右臂7个关节
+      - right_shoulder_pitch_joint
+      - right_shoulder_roll_joint
+      - right_shoulder_yaw_joint
+      - right_elbow_joint
+      - right_wrist_roll_joint
+      - right_wrist_pitch_joint
+      - right_wrist_yaw_joint
+    action_ns: follow_joint_trajectory
+    default: true
+
+# 为每个规划组指定使用dual_arm_controller
+# 这样无论规划哪个组，都会使用同一个controller，保证14个关节都被发送
+left_arm:
+  - dual_arm_controller
+
+right_arm:
+  - dual_arm_controller
+
+dual_arm:
+  - dual_arm_controller

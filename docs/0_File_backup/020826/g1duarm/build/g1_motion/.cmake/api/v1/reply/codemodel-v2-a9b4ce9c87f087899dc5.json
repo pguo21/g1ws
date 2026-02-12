@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-2287c8acc18f00356937.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "g1_motion",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_motion_controlros::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_motion_controlros-Release-53445b7982aaf8d36cb7.json",
+					"name" : "g1_motion_controlros",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_motion_executor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_motion_executor-Release-98fc04777bc96cfbf6dc.json",
+					"name" : "g1_motion_executor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_motion_executor_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_motion_executor_lib-Release-d649d4a03d2a4425f24b.json",
+					"name" : "g1_motion_executor_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "g1_motion_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-g1_motion_uninstall-Release-8abdcc40ccdb9db59242.json",
+					"name" : "g1_motion_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-a1743a9ad8cd39557a34.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion",
+		"source" : "/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

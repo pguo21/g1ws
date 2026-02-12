@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/PlaceCOMP.msg
+// generated code does not contain a copyright notice
+
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "PlaceCOMP: 对应文档中的 place_COMP" "\n"
+      "放置点额外信息 (与 placePose_stamped 同级)" "\n"
+      "" "\n"
+      "注意: 此结构体可扩展，目前只有 confidence" "\n"
+      "文档说明: \"如果没有就为空\"" "\n"
+      "未来可能添加: placement_stability, clearance, etc.")
+    struct PlaceCOMP {
+      @verbatim (language="comment", text=
+        "放置置信度 [0, 1]，可选，无则为 0")
+      double confidence;
+    };
+  };
+};

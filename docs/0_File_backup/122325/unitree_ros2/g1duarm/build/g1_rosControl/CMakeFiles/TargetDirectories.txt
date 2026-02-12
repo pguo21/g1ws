@@ -1,0 +1,12 @@
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/uninstall.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/g1_rosControl_uninstall.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/g1_controlros.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/g1_motion_planner_lib.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/g1_motion_executor.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/test.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/edit_cache.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/rebuild_cache.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/list_install_components.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/install.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/install/local.dir
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl/CMakeFiles/install/strip.dir

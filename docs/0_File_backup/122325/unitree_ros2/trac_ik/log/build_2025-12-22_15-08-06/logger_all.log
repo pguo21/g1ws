@@ -1,0 +1,309 @@
+[0.097s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/home/ntu/.local/bin/colcon', 'build'][0m
+[0.097s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x71613a870310>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x71613a985960>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x71613a985960>>, mixin_verb=('build',))[0m
+[0.236s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.236s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.236s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.236s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.236s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.236s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.236s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/ntu/g1ws/unitree_ros2/trac_ik'
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.236s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.245s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.245s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.245s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.245s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.245s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extension 'ignore'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extension 'ignore_ament_install'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extensions ['colcon_pkg']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extension 'colcon_pkg'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extensions ['colcon_meta']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extension 'colcon_meta'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extensions ['ros']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extension 'ros'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extensions ['cmake', 'python']
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extension 'cmake'
+[0.246s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extension 'python'
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extensions ['python_setup_py']
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik) by extension 'python_setup_py'
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extension 'ignore'
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extension 'ignore_ament_install'
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extensions ['colcon_pkg']
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extension 'colcon_pkg'
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extensions ['colcon_meta']
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extension 'colcon_meta'
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extensions ['ros']
+[0.247s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik) by extension 'ros'
+[0.248s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/trac_ik/trac_ik' with type 'ros.ament_cmake' and name 'trac_ik'[0m
+[0.248s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_examples) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_examples) by extension 'ignore'
+[0.248s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_examples) ignored
+[0.248s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extension 'ignore'
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extension 'ignore_ament_install'
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extensions ['colcon_pkg']
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extension 'colcon_pkg'
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extensions ['colcon_meta']
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extension 'colcon_meta'
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extensions ['ros']
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_kinematics_plugin) by extension 'ros'
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/trac_ik/trac_ik_kinematics_plugin' with type 'ros.ament_cmake' and name 'trac_ik_kinematics_plugin'[0m
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extension 'ignore'
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extension 'ignore_ament_install'
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extensions ['colcon_pkg']
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extension 'colcon_pkg'
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extensions ['colcon_meta']
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extension 'colcon_meta'
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extensions ['ros']
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_lib) by extension 'ros'
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/trac_ik/trac_ik_lib' with type 'ros.ament_cmake' and name 'trac_ik_lib'[0m
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_python) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_python) by extension 'ignore'
+[0.250s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/trac_ik/trac_ik_python) ignored
+[0.250s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.251s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.251s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.251s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.251s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.261s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) check parameters
+[0.261s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) discover
+[0.262s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 1 installed packages in /home/ntu/g1ros2_ws/install[0m
+[0.263s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 422 installed packages in /opt/ros/humble[0m
+[0.264s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) using defaults
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'cmake_args' from command line to 'None'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'cmake_target' from command line to 'None'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'cmake_clean_cache' from command line to 'False'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'cmake_clean_first' from command line to 'False'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'cmake_force_configure' from command line to 'False'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'ament_cmake_args' from command line to 'None'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'catkin_cmake_args' from command line to 'None'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_lib' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.292s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'trac_ik_lib' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib', 'merge_install': False, 'path': '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_lib', 'symlink_install': False, 'test_result_base': None}[0m
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'cmake_args' from command line to 'None'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'cmake_target' from command line to 'None'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'cmake_clean_cache' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'cmake_clean_first' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'cmake_force_configure' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'ament_cmake_args' from command line to 'None'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'catkin_cmake_args' from command line to 'None'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik_kinematics_plugin' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'trac_ik_kinematics_plugin' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin', 'merge_install': False, 'path': '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_kinematics_plugin', 'symlink_install': False, 'test_result_base': None}[0m
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'cmake_args' from command line to 'None'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'cmake_target' from command line to 'None'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'cmake_clean_cache' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'cmake_clean_first' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'cmake_force_configure' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'ament_cmake_args' from command line to 'None'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'catkin_cmake_args' from command line to 'None'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'trac_ik' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.293s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'trac_ik' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik', 'merge_install': False, 'path': '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik', 'symlink_install': False, 'test_result_base': None}[0m
+[0.293s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.294s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.294s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_lib' with build type 'ament_cmake'
+[0.294s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_lib'
+[0.295s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.296s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.296s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.300s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_lib -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib[0m
+[1.233s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_lib -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib[0m
+[1.235s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib -- -j32 -l32[0m
+[6.596s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib -- -j32 -l32[0m
+[6.647s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib[0m
+[6.703s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(trac_ik_lib)
+[6.703s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_lib[0m
+[6.706s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib' for CMake module files
+[6.706s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib' for CMake config files
+[6.706s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik_lib', 'cmake_prefix_path')
+[6.707s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/cmake_prefix_path.ps1'
+[6.707s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/cmake_prefix_path.dsv'
+[6.708s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/cmake_prefix_path.sh'
+[6.708s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib'
+[6.708s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik_lib', 'ld_library_path_lib')
+[6.709s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/ld_library_path_lib.ps1'
+[6.709s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/ld_library_path_lib.dsv'
+[6.709s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/ld_library_path_lib.sh'
+[6.710s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/bin'
+[6.710s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib/pkgconfig/trac_ik_lib.pc'
+[6.710s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib/python3.10/site-packages'
+[6.710s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/bin'
+[6.710s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.ps1'
+[6.711s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.dsv'
+[6.712s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.sh'
+[6.712s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.bash'
+[6.712s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.zsh'
+[6.713s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/colcon-core/packages/trac_ik_lib)
+[6.713s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(trac_ik_lib)
+[6.713s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib' for CMake module files
+[6.713s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib' for CMake config files
+[6.714s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik_lib', 'cmake_prefix_path')
+[6.714s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/cmake_prefix_path.ps1'
+[6.714s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/cmake_prefix_path.dsv'
+[6.714s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/cmake_prefix_path.sh'
+[6.714s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib'
+[6.714s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik_lib', 'ld_library_path_lib')
+[6.714s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/ld_library_path_lib.ps1'
+[6.715s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/ld_library_path_lib.dsv'
+[6.715s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/hook/ld_library_path_lib.sh'
+[6.715s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/bin'
+[6.715s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib/pkgconfig/trac_ik_lib.pc'
+[6.715s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib/python3.10/site-packages'
+[6.715s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/bin'
+[6.716s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.ps1'
+[6.716s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.dsv'
+[6.716s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.sh'
+[6.716s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.bash'
+[6.716s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/trac_ik_lib/package.zsh'
+[6.717s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/share/colcon-core/packages/trac_ik_lib)
+[6.717s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_kinematics_plugin' with build type 'ament_cmake'
+[6.717s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_kinematics_plugin'
+[6.717s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.717s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[6.724s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_kinematics_plugin -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin[0m
+[8.015s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik_kinematics_plugin -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin[0m
+[8.016s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin -- -j32 -l32[0m
+[12.682s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin -- -j32 -l32[0m
+[12.683s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin[0m
+[12.741s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(trac_ik_kinematics_plugin)
+[12.741s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik_kinematics_plugin[0m
+[12.741s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin' for CMake module files
+[12.741s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin' for CMake config files
+[12.741s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik_kinematics_plugin', 'cmake_prefix_path')
+[12.742s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/cmake_prefix_path.ps1'
+[12.742s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/cmake_prefix_path.dsv'
+[12.742s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/cmake_prefix_path.sh'
+[12.742s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib'
+[12.742s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik_kinematics_plugin', 'ld_library_path_lib')
+[12.742s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/ld_library_path_lib.ps1'
+[12.743s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/ld_library_path_lib.dsv'
+[12.743s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/ld_library_path_lib.sh'
+[12.743s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/bin'
+[12.743s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib/pkgconfig/trac_ik_kinematics_plugin.pc'
+[12.743s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib/python3.10/site-packages'
+[12.743s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/bin'
+[12.743s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.ps1'
+[12.744s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.dsv'
+[12.744s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.sh'
+[12.744s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.bash'
+[12.744s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.zsh'
+[12.744s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/colcon-core/packages/trac_ik_kinematics_plugin)
+[12.745s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(trac_ik_kinematics_plugin)
+[12.745s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin' for CMake module files
+[12.745s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin' for CMake config files
+[12.745s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik_kinematics_plugin', 'cmake_prefix_path')
+[12.745s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/cmake_prefix_path.ps1'
+[12.745s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/cmake_prefix_path.dsv'
+[12.746s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/cmake_prefix_path.sh'
+[12.746s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib'
+[12.746s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik_kinematics_plugin', 'ld_library_path_lib')
+[12.746s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/ld_library_path_lib.ps1'
+[12.746s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/ld_library_path_lib.dsv'
+[12.746s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/hook/ld_library_path_lib.sh'
+[12.747s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/bin'
+[12.747s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib/pkgconfig/trac_ik_kinematics_plugin.pc'
+[12.747s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib/python3.10/site-packages'
+[12.747s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/bin'
+[12.747s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.ps1'
+[12.747s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.dsv'
+[12.748s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.sh'
+[12.748s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.bash'
+[12.748s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/trac_ik_kinematics_plugin/package.zsh'
+[12.748s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/share/colcon-core/packages/trac_ik_kinematics_plugin)
+[12.748s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik' with build type 'ament_cmake'
+[12.748s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik'
+[12.749s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.749s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[12.757s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik[0m
+[13.254s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/trac_ik/src/trac_ik/trac_ik -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik[0m
+[13.255s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik -- -j32 -l32[0m
+[13.314s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik -- -j32 -l32[0m
+[13.315s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik[0m
+[13.368s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(trac_ik)
+[13.368s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik' for CMake module files
+[13.369s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik' returned '0': AMENT_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib:/usr/local/lib/cmake/realsense2:/usr/local/lib/cmake/realsense2:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble LD_LIBRARY_PATH=/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_kinematics_plugin/lib:/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik_lib/lib:${LD_LIBRARY_PATH} /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/trac_ik/build/trac_ik[0m
+[13.369s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik' for CMake config files
+[13.369s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik', 'cmake_prefix_path')
+[13.369s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/hook/cmake_prefix_path.ps1'
+[13.369s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/hook/cmake_prefix_path.dsv'
+[13.369s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/hook/cmake_prefix_path.sh'
+[13.370s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/bin'
+[13.370s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/lib/pkgconfig/trac_ik.pc'
+[13.370s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/lib/python3.10/site-packages'
+[13.370s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/bin'
+[13.370s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.ps1'
+[13.370s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.dsv'
+[13.371s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.sh'
+[13.371s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.bash'
+[13.371s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.zsh'
+[13.371s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/colcon-core/packages/trac_ik)
+[13.372s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(trac_ik)
+[13.372s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik' for CMake module files
+[13.372s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik' for CMake config files
+[13.372s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('trac_ik', 'cmake_prefix_path')
+[13.372s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/hook/cmake_prefix_path.ps1'
+[13.372s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/hook/cmake_prefix_path.dsv'
+[13.373s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/hook/cmake_prefix_path.sh'
+[13.373s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/bin'
+[13.373s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/lib/pkgconfig/trac_ik.pc'
+[13.373s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/lib/python3.10/site-packages'
+[13.373s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/bin'
+[13.373s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.ps1'
+[13.374s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.dsv'
+[13.374s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.sh'
+[13.374s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.bash'
+[13.374s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/trac_ik/package.zsh'
+[13.374s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/ntu/g1ws/unitree_ros2/trac_ik/install/trac_ik/share/colcon-core/packages/trac_ik)
+[13.374s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[13.375s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[13.375s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[13.375s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[13.378s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[13.378s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[13.378s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[13.384s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[13.384s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/local_setup.ps1'
+[13.385s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/ntu/g1ws/unitree_ros2/trac_ik/install/_local_setup_util_ps1.py'
+[13.386s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/setup.ps1'
+[13.387s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/local_setup.sh'
+[13.387s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/ntu/g1ws/unitree_ros2/trac_ik/install/_local_setup_util_sh.py'
+[13.387s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/setup.sh'
+[13.388s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/local_setup.bash'
+[13.388s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/setup.bash'
+[13.388s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/local_setup.zsh'
+[13.389s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/ntu/g1ws/unitree_ros2/trac_ik/install/setup.zsh'

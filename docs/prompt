@@ -1,0 +1,97 @@
+假设你是一名专业的机器人工程师，我现在需要你帮我构建一个抓取流程，并最后建立脚本来实现抓取。你先git clone到我本地的g1arm文件夹中，然后阅读所有文档。
+
+在抓取流程中，我使用 PyBullet编写了一些程序来执行获取末端执行器-> 发送到moveit2 -> 执行规划并输出轨迹 -> ros2 controller接收轨迹并让g1机器人执行动作。我用pybullet来验证了控制器，全部文件都在 "g1ws/test_pipeline" 文件夹下。test pipeline的目的是验证整个工作流 (workflow) 是否可行，这个工作流是在 "g1ws/unitree_ros2/g1arm" 中构建的，并且这个controller是在https://github.com/aukilabs/auki_robotics_g1_humanoid_ros2。此外，所有物理 G1 机器人的设置都是在 "g1ws/unitree_ros2" 文件夹下完成的，遵循了这个手册：https://github.com/unitreerobotics/unitree_ros2
+
+你创建个文件夹：g1arm
+
+关于执行抓取部分，我还希望你写一个py文件，目的是作为策略层去判断，我到底是用左臂还是右臂去实现功能。我的基础设想是，如果是单纯的位置，一律用右臂进行抓取。假如有别的信息输入（例如周围环境的点云，用于判断障碍物之类的），那么需要进一步判断，但这个判断逻辑你先空出来，我后期写入。
+
+关于任务驱动脚本，我希望它能驱动3个ros2 node：
+1. 驱动 MoveIt2 node并打开RViz。通过获取末端执行器 (end-effector) 的位置，生成轨迹，并且将轨迹发送到 ROS2控制器 (ros2 controller)，让g1机器人上的特定手臂移动到期望的位置；
+2. 驱动ros2 controller，接收来自moveit2的轨迹；
+3. 驱动末端执行器位置生成器node，我可以在打开这个node的terminal手动输入end-effector)的位置，格式为“left" + “笛卡尔坐标系” + "转动角度”
+
+最后，无论是任何情况下，我都希望你全程用中文跟我交谈，即便我用英文跟你交流。
+
+
+
+请把deployment里面没用的文件清除，再执行下一步动作
+
+1. 仔细读取deployment文件，没用的文件清除掉
+2. 你每次生成总结文档前，先检查当前文件夹有没有重复的总结文档，同时也包括程序。如果有，修改总结文档/程序即可，我不需要一个文件夹里面有超过一个总结文档/重复功能的程序
+3. 关于启动脚本，你只要一个py文件即可驱动所有ros2节点
+
+你别给我总结了，请严格执行我之前告诉你的事情，只能有一个说明文档！！！阅读deployment里面的全部文件！！！删除全部不需要的文件！！！
+把所有不需要的py文件删除！！！完成后直接驱动节点程序来实现功能！！！
+
+你确定？里面有节点是驱动g1arm里面的controller么？你有读取g1arm文件夹吗？
+
+好的，接下来我们运行吧
+
+你可以看下我的g1_armControl这个遥操文件，再看下g1arm的内容还有你在depolyment写的程序，然后做下面这几件事：
+1. 在驱动那3个ros2节点（moveit2节点、ros2 controller节点、末端位置输入节点）时，分别用3个terminal启动
+2. 我的g1_armControl文件是可实现功能的，g1arm只是在仿真中验证过，所以你看着办
+
+
+你搞错了，你要用ros2节点去发布给g1，不要直接用dds！！！
+
+
+你现在看下我的3个节点的terminal，看下问题在哪里？
+
+你检查下g1arm中，关于moveit2部分是怎么驱动的？然后在g1ws/ws_moveit有moveit2的全部文件。然后，g1机器人应该实时在发布消息的，你验证下。最后，确认下controller驱动那边是否正常？
+
+你现在仔细看terminal，你要cd g1ws/unitree_ros2 && source setup.sh才行
+要不现在这样，你根据刚才的这些对话，你清空deployment里面的全部文件，我们重新一步步来。我们先验证ros2 controller是能用的（g1arm是ros2 controller的部署地方，然后这是它的github：https://github.com/aukilabs/auki_robotics_g1_humanoid_ros2），然后我们再验证moveit2 node是能用的
+
+
+
+
+算了，你现在检查下xr_teleoperate/teleop/g1_armControl.py文件，看下这个文件是如何控制g1机器人的。然后，我需要你仿造这个方式，在deployment文件内创建ros2节点文件来实现这个控制功能（输入是机器人关节角度）。其次，参考我在test_pipeline中是如何用moveit2实现输入末端关节并规划出机器人关节角度的，然后写个ros2节点是实现
+
+你现在先看一遍g1arm里面的所有文件夹，我们先确保实际的g1能在moveit2中的RViz展示出来，并且/tf & /tf_static的关系是对的
+我觉得你先解读下g1arm中关于moveit的一切给我听，我现在就是个小白
+所以文件夹里面有move_group这个node？
+但是，文件夹里面还有很多没用或者只有几行的py是为什么？那么在这些文件里面，我能动哪一些？检查g1_moveit_config/launch里面的文件，哪些是有问题的？ 优化表达方式，去掉没必要的东西
+
+算了，现在我想做的是确保moveit2和我的机器人有正常沟通。那么，我的做法是希望你把g1arm关于moveit和controller的内容看一次，然后也看下g1ws/ws_moveit。我的目标是希望我在移动机器人的关节时，RViz和tf能显示出来
+
+请你严格按照以下要求跟我聊天：
+1. 使用中文
+2. 清晰易懂的方式
+3. 帮助我实现目标
+
+你看下上面的内容，重新理解下，然后帮我实现目标
+怎么用g1_real_robot?请不要写文档了
+解决下terminal说的问题
+你看下我的terminal，为什么RViz的界面没有显示？我需要这个界面
+可视化界面没有打开，已经有了，你看下terminal的情况
+setup.sh里面是正确的配置，如果错误那肯定是别的设置问题
+
+你检查下关于joint_state的一切，到底是哪里出问题？你检查整个文件夹 
+
+你看下结果继续 但是RVIz没有启动
+你跟我说清除为什么有这些影响？你脚本做的事情会给我后续带来什么坏处？
+
+有安装的，你可以检查下，然后我的moveit在g1ws/ws_moveit
+
+现在你能确保我运行g1 real robot节点时能跑rviz吗？
+
+不行，你这样会有问题，换个方法
+
+你现在检查下g1arm下面的ros2 controller，有问题就修改下，然后启动ros2 controller节点。最后，写一个我可以手动输入物体位姿的节点，具体的位姿输入逻辑参考other/test pipeline文件夹
+
+我让你检查的是g1arm/g1_control_py & g1arm/g1_control_cpp的整个控制逻辑和它的节点交流，是否能和moveit2和机器人沟通，我看的是这个
+
+已经clone了 你直接去g1arm里面看，文件都在了
+你别找了，我提取了核心文件放在g1arm了
+你看下这个工作，和我的抓取任务适配吗？
+你现在尝试下分别用terminal来驱动g1arm里面的moveit2和g1控制器吧，使得我输入末端位置，moveit2能规划过去，机器人能真实动起来
+
+报错了没看到么 
+
+
+
+
+
+
+我放弃了，我想从头搭建了。你先去unitree ros2下了解下自带的包，然后创建一个文件夹：g1cont。你从g1arm提取g1 description到新文件夹下的moveit folder中（创建g1cont/moveit_config)，然后参考g1arm下面的文件来搭建好moveit2要用的东西。我的moveit文件在g1ws/ws_moveit，你按照moveit2的部署方法，把我的机器人模型部署好。最后，参考g1ws/xr_teleoperate/teleop/g1_armControl.py，建立个ros2节点来专门接收moveit2发布的joint trajectory。

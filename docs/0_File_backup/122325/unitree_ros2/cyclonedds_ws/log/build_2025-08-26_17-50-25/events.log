@@ -1,0 +1,673 @@
+[0.000000] (-) TimerEvent: {}
+[0.000393] (-) JobUnselected: {'identifier': 'rmw_cyclonedds_cpp'}
+[0.000469] (-) JobUnselected: {'identifier': 'unitree_api'}
+[0.000496] (-) JobUnselected: {'identifier': 'unitree_go'}
+[0.000516] (-) JobUnselected: {'identifier': 'unitree_hg'}
+[0.000538] (cyclonedds) JobQueued: {'identifier': 'cyclonedds', 'dependencies': OrderedDict()}
+[0.000562] (cyclonedds) JobStarted: {'identifier': 'cyclonedds'}
+[0.005108] (cyclonedds) JobProgress: {'identifier': 'cyclonedds', 'progress': 'cmake'}
+[0.005401] (cyclonedds) Command: {'cmd': ['/usr/bin/cmake', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/src/cyclonedds', '-DBUILD_IDLC=AUTO', '-DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds'], 'cwd': '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ntu'), ('LC_TIME', 'en_SG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm/lib:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/local/lib:'), ('HOME', '/home/ntu'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('CYCLONEDDS_URI', '<CycloneDDS><Domain><General><Interfaces>\n                            <NetworkInterface name="eno1" priority="default" multicast="default" />\n                        </Interfaces></General></Domain></CycloneDDS>'), ('OLDPWD', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/src'), ('TERM_PROGRAM_VERSION', '1.103.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1132'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1312'), ('BUNDLED_DEBUGPY_PATH', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '18551'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install:/home/ntu/g1ws/unitree_ros2/g1arm/install:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install:/home/ntu/g1ws/unitree_ros2/example/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ntu'), ('JOURNAL_STREAM', '8:391'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt/bin:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc/bin:/opt/ros/humble/bin:/home/ntu/.local/bin:/home/ntu/miniconda3/condabin:/home/ntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/ntu-MIC-770V3W:@/tmp/.ICE-unix/1277,unix/ntu-MIC-770V3W:/tmp/.ICE-unix/1277'), ('INVOCATION_ID', '5c85e5a7afa94f3d8e7cac1edfc81d5c'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_SG.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-4fe9653daed52efe.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_SG.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7DEJB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cbaff5b926.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/ntu/miniconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_SG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_SG.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/ntu/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_SG.UTF-8'), ('LC_PAPER', 'en_SG.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/opt/ros/humble')]), 'shell': False}
+[0.046917] (cyclonedds) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.054017] (cyclonedds) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.099770] (-) TimerEvent: {}
+[0.107215] (cyclonedds) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.112142] (cyclonedds) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.112325] (cyclonedds) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.112571] (cyclonedds) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.112846] (cyclonedds) StdoutLine: {'line': b"-- Setting build type to 'RelWithDebInfo' as none was specified.\n"}
+[0.115600] (cyclonedds) StdoutLine: {'line': b'-- Looking for getopt.h\n'}
+[0.164613] (cyclonedds) StdoutLine: {'line': b'-- Looking for getopt.h - found\n'}
+[0.199851] (-) TimerEvent: {}
+[0.208331] (cyclonedds) StdoutLine: {'line': b'-- Building with OpenSSL support\n'}
+[0.213241] (cyclonedds) StdoutLine: {'line': b'-- Looking for stdint.h\n'}
+[0.260690] (cyclonedds) StdoutLine: {'line': b'-- Looking for stdint.h - found\n'}
+[0.260859] (cyclonedds) StdoutLine: {'line': b'-- Looking for inttypes.h\n'}
+[0.299929] (-) TimerEvent: {}
+[0.309594] (cyclonedds) StdoutLine: {'line': b'-- Looking for inttypes.h - found\n'}
+[0.309847] (cyclonedds) StdoutLine: {'line': b'-- Looking for sys/types.h\n'}
+[0.357525] (cyclonedds) StdoutLine: {'line': b'-- Looking for sys/types.h - found\n'}
+[0.357681] (cyclonedds) StdoutLine: {'line': b'-- Looking for stdint.h\n'}
+[0.400006] (-) TimerEvent: {}
+[0.404101] (cyclonedds) StdoutLine: {'line': b'-- Looking for stdint.h - found\n'}
+[0.404247] (cyclonedds) StdoutLine: {'line': b'-- Looking for stddef.h\n'}
+[0.449319] (cyclonedds) StdoutLine: {'line': b'-- Looking for stddef.h - found\n'}
+[0.449501] (cyclonedds) StdoutLine: {'line': b'-- Check size of intmax_t\n'}
+[0.500098] (-) TimerEvent: {}
+[0.501723] (cyclonedds) StdoutLine: {'line': b'-- Check size of intmax_t - done\n'}
+[0.502190] (cyclonedds) StdoutLine: {'line': b'-- Looking for stpcpy\n'}
+[0.552832] (cyclonedds) StdoutLine: {'line': b'-- Looking for stpcpy - found\n'}
+[0.553019] (cyclonedds) StdoutLine: {'line': b'-- Looking for strlcpy\n'}
+[0.571004] (cyclonedds) StdoutLine: {'line': b'-- Looking for strlcpy - not found\n'}
+[0.571204] (cyclonedds) StdoutLine: {'line': b'-- Looking for strlcat\n'}
+[0.592051] (cyclonedds) StdoutLine: {'line': b'-- Looking for strlcat - not found\n'}
+[0.592864] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY\n'}
+[0.600154] (-) TimerEvent: {}
+[0.639582] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success\n'}
+[0.639925] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY\n'}
+[0.685390] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Failed\n'}
+[0.685569] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_DEPRECATED_ATTR\n'}
+[0.700227] (-) TimerEvent: {}
+[0.736266] (cyclonedds) StdoutLine: {'line': b'-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success\n'}
+[0.739713] (cyclonedds) StdoutLine: {'line': b'-- Looking for gethostname\n'}
+[0.791456] (cyclonedds) StdoutLine: {'line': b'-- Looking for gethostname - found\n'}
+[0.791679] (cyclonedds) StdoutLine: {'line': b'-- Looking for inet_ntop\n'}
+[0.800291] (-) TimerEvent: {}
+[0.846735] (cyclonedds) StdoutLine: {'line': b'-- Looking for inet_ntop - found\n'}
+[0.846942] (cyclonedds) StdoutLine: {'line': b'-- Looking for inet_pton\n'}
+[0.897758] (cyclonedds) StdoutLine: {'line': b'-- Looking for inet_pton - found\n'}
+[0.897949] (cyclonedds) StdoutLine: {'line': b'-- Looking for getaddrinfo\n'}
+[0.900351] (-) TimerEvent: {}
+[0.945835] (cyclonedds) StdoutLine: {'line': b'-- Looking for getaddrinfo - found\n'}
+[0.946030] (cyclonedds) StdoutLine: {'line': b'-- Looking for gethostbyname_r\n'}
+[1.000455] (-) TimerEvent: {}
+[1.002167] (cyclonedds) StdoutLine: {'line': b'-- Looking for gethostbyname_r - found\n'}
+[1.002361] (cyclonedds) StdoutLine: {'line': b'-- Check size of struct sockaddr_in6\n'}
+[1.053689] (cyclonedds) StdoutLine: {'line': b'-- Check size of struct sockaddr_in6 - done\n'}
+[1.054262] (cyclonedds) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.100535] (-) TimerEvent: {}
+[1.103717] (cyclonedds) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.103835] (cyclonedds) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.154336] (cyclonedds) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.155067] (cyclonedds) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.155232] (cyclonedds) StdoutLine: {'line': b'-- Looking for clock_gettime in c\n'}
+[1.200618] (-) TimerEvent: {}
+[1.206177] (cyclonedds) StdoutLine: {'line': b'-- Looking for clock_gettime in c - found\n'}
+[1.300699] (-) TimerEvent: {}
+[1.400892] (-) TimerEvent: {}
+[1.405424] (cyclonedds) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.442918] (cyclonedds) StdoutLine: {'line': b'-- Generating done\n'}
+[1.449644] (cyclonedds) StdoutLine: {'line': b'-- Build files have been written to: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds\n'}
+[1.453570] (cyclonedds) CommandEnded: {'returncode': 0}
+[1.453898] (cyclonedds) JobProgress: {'identifier': 'cyclonedds', 'progress': 'build'}
+[1.454372] (cyclonedds) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds', '--', '-j32', '-l32'], 'cwd': '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ntu'), ('LC_TIME', 'en_SG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm/lib:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/local/lib:'), ('HOME', '/home/ntu'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('CYCLONEDDS_URI', '<CycloneDDS><Domain><General><Interfaces>\n                            <NetworkInterface name="eno1" priority="default" multicast="default" />\n                        </Interfaces></General></Domain></CycloneDDS>'), ('OLDPWD', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/src'), ('TERM_PROGRAM_VERSION', '1.103.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1132'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1312'), ('BUNDLED_DEBUGPY_PATH', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '18551'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install:/home/ntu/g1ws/unitree_ros2/g1arm/install:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install:/home/ntu/g1ws/unitree_ros2/example/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ntu'), ('JOURNAL_STREAM', '8:391'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt/bin:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc/bin:/opt/ros/humble/bin:/home/ntu/.local/bin:/home/ntu/miniconda3/condabin:/home/ntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/ntu-MIC-770V3W:@/tmp/.ICE-unix/1277,unix/ntu-MIC-770V3W:/tmp/.ICE-unix/1277'), ('INVOCATION_ID', '5c85e5a7afa94f3d8e7cac1edfc81d5c'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_SG.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-4fe9653daed52efe.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_SG.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7DEJB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cbaff5b926.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/ntu/miniconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_SG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_SG.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/ntu/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_SG.UTF-8'), ('LC_PAPER', 'en_SG.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/opt/ros/humble')]), 'shell': False}
+[1.481798] (cyclonedds) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating src/md5.c\x1b[0m\n'}
+[1.483729] (cyclonedds) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating include/idl/endian.h\x1b[0m\n'}
+[1.483937] (cyclonedds) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating include/idl/attributes.h\x1b[0m\n'}
+[1.484025] (cyclonedds) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating include/idl/md5.h\x1b[0m\n'}
+[1.484095] (cyclonedds) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating include/idl/misc.h\x1b[0m\n'}
+[1.492649] (cyclonedds) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/directive.c.o\x1b[0m\n'}
+[1.492962] (cyclonedds) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/eval.c.o\x1b[0m\n'}
+[1.493055] (cyclonedds) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/main.c.o\x1b[0m\n'}
+[1.493136] (cyclonedds) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/system.c.o\x1b[0m\n'}
+[1.493214] (cyclonedds) StdoutLine: {'line': b'[  3%] Built target _confgen\n'}
+[1.493289] (cyclonedds) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/io.c.o\x1b[0m\n'}
+[1.493363] (cyclonedds) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/log.c.o\x1b[0m\n'}
+[1.493449] (cyclonedds) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/mbchar.c.o\x1b[0m\n'}
+[1.493576] (cyclonedds) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/expand.c.o\x1b[0m\n'}
+[1.493647] (cyclonedds) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/retcode.c.o\x1b[0m\n'}
+[1.493807] (cyclonedds) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/avl.c.o\x1b[0m\n'}
+[1.493949] (cyclonedds) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/atomics.c.o\x1b[0m\n'}
+[1.494028] (cyclonedds) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/bswap.c.o\x1b[0m\n'}
+[1.494101] (cyclonedds) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/support.c.o\x1b[0m\n'}
+[1.494169] (cyclonedds) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/strtol.c.o\x1b[0m\n'}
+[1.494241] (cyclonedds) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/mh3.c.o\x1b[0m\n'}
+[1.494313] (cyclonedds) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/environ.c.o\x1b[0m\n'}
+[1.494450] (cyclonedds) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/strtod.c.o\x1b[0m\n'}
+[1.494584] (cyclonedds) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/hopscotch.c.o\x1b[0m\n'}
+[1.494702] (cyclonedds) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/fibheap.c.o\x1b[0m\n'}
+[1.494864] (cyclonedds) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/string.c.o\x1b[0m\n'}
+[1.495099] (cyclonedds) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/expand_vars.c.o\x1b[0m\n'}
+[1.495589] (cyclonedds) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets.c.o\x1b[0m\n'}
+[1.495791] (cyclonedds) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/circlist.c.o\x1b[0m\n'}
+[1.496174] (cyclonedds) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/md5.c.o\x1b[0m\n'}
+[1.496253] (cyclonedds) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/threads.c.o\x1b[0m\n'}
+[1.498811] (cyclonedds) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/xmlparser.c.o\x1b[0m\n'}
+[1.501334] (cyclonedds) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/ifaddrs.c.o\x1b[0m\n'}
+[1.501533] (-) TimerEvent: {}
+[1.502456] (cyclonedds) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/time.c.o\x1b[0m\n'}
+[1.502569] (cyclonedds) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/cdtors.c.o\x1b[0m\n'}
+[1.502643] (cyclonedds) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/random.c.o\x1b[0m\n'}
+[1.511797] (cyclonedds) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/symbol.c.o\x1b[0m\n'}
+[1.522967] (cyclonedds) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_eth.c.o\x1b[0m\n'}
+[1.528528] (cyclonedds) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ssl.c.o\x1b[0m\n'}
+[1.528787] (cyclonedds) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tran.c.o\x1b[0m\n'}
+[1.528875] (cyclonedds) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tcp.c.o\x1b[0m\n'}
+[1.532328] (cyclonedds) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/directive.c.o\x1b[0m\n'}
+[1.535431] (cyclonedds) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/ifaddrs/posix/ifaddrs.c.o\x1b[0m\n'}
+[1.536681] (cyclonedds) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets/posix/socket.c.o\x1b[0m\n'}
+[1.542873] (cyclonedds) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets/posix/gethostname.c.o\x1b[0m\n'}
+[1.548218] (cyclonedds) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/expression.c.o\x1b[0m\n'}
+[1.558789] (cyclonedds) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_udp.c.o\x1b[0m\n'}
+[1.577944] (cyclonedds) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_raweth.c.o\x1b[0m\n'}
+[1.583468] (cyclonedds) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/heap/posix/heap.c.o\x1b[0m\n'}
+[1.587558] (cyclonedds) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/file.c.o\x1b[0m\n'}
+[1.587776] (cyclonedds) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/environ/posix/environ.c.o\x1b[0m\n'}
+[1.587871] (cyclonedds) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/dynlib/posix/dynlib.c.o\x1b[0m\n'}
+[1.590865] (cyclonedds) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_vnet.c.o\x1b[0m\n'}
+[1.599073] (cyclonedds) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/processor.c.o\x1b[0m\n'}
+[1.601646] (-) TimerEvent: {}
+[1.610564] (cyclonedds) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/filesystem/posix/filesystem.c.o\x1b[0m\n'}
+[1.610791] (cyclonedds) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/scanner.c.o\x1b[0m\n'}
+[1.613427] (cyclonedds) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ipaddr.c.o\x1b[0m\n'}
+[1.626512] (cyclonedds) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/string.c.o\x1b[0m\n'}
+[1.627213] (cyclonedds) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/annotation.c.o\x1b[0m\n'}
+[1.636051] (cyclonedds) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/scope.c.o\x1b[0m\n'}
+[1.636265] (cyclonedds) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/process/posix/process.c.o\x1b[0m\n'}
+[1.642212] (cyclonedds) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/tree.c.o\x1b[0m\n'}
+[1.644233] (cyclonedds) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/random/posix/random.c.o\x1b[0m\n'}
+[1.644395] (cyclonedds) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/visit.c.o\x1b[0m\n'}
+[1.663773] (cyclonedds) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/print.c.o\x1b[0m\n'}
+[1.667826] (cyclonedds) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/keylist.c.o\x1b[0m\n'}
+[1.672562] (cyclonedds) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sync/posix/sync.c.o\x1b[0m\n'}
+[1.679606] (cyclonedds) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/threads/posix/threads.c.o\x1b[0m\n'}
+[1.687590] (cyclonedds) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_mcgroup.c.o\x1b[0m\n'}
+[1.687768] (cyclonedds) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/hashid.c.o\x1b[0m\n'}
+[1.701753] (-) TimerEvent: {}
+[1.707126] (cyclonedds) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/parser.c.o\x1b[0m\n'}
+[1.724109] (cyclonedds) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_util.c.o\x1b[0m\n'}
+[1.747616] (cyclonedds) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_omg.c.o\x1b[0m\n'}
+[1.750144] (cyclonedds) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_portmapping.c.o\x1b[0m\n'}
+[1.751350] (cyclonedds) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding C object src/idl/CMakeFiles/idl.dir/src/md5.c.o\x1b[0m\n'}
+[1.756008] (cyclonedds) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_handshake.c.o\x1b[0m\n'}
+[1.764085] (cyclonedds) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata.c.o\x1b[0m\n'}
+[1.769765] (cyclonedds) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_default.c.o\x1b[0m\n'}
+[1.771583] (cyclonedds) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/netstat/linux/netstat.c.o\x1b[0m\n'}
+[1.771768] (cyclonedds) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/time/posix/time.c.o\x1b[0m\n'}
+[1.785737] (cyclonedds) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_pserop.c.o\x1b[0m\n'}
+[1.801872] (-) TimerEvent: {}
+[1.805151] (cyclonedds) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/rusage/posix/rusage.c.o\x1b[0m\n'}
+[1.818514] (cyclonedds) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_plist.c.o\x1b[0m\n'}
+[1.818803] (cyclonedds) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype.c.o\x1b[0m\n'}
+[1.818907] (cyclonedds) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_default.c.o\x1b[0m\n'}
+[1.839910] (cyclonedds) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_pserop.c.o\x1b[0m\n'}
+[1.841051] (cyclonedds) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_plist.c.o\x1b[0m\n'}
+[1.843586] (cyclonedds) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertopic.c.o\x1b[0m\n'}
+[1.857910] (cyclonedds) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_iid.c.o\x1b[0m\n'}
+[1.861515] (cyclonedds) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_statistics.c.o\x1b[0m\n'}
+[1.870379] (cyclonedds) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tkmap.c.o\x1b[0m\n'}
+[1.892593] (cyclonedds) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_threadmon.c.o\x1b[0m\n'}
+[1.901987] (-) TimerEvent: {}
+[1.924142] (cyclonedds) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_vendor.c.o\x1b[0m\n'}
+[1.927047] (cyclonedds) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_rhc.c.o\x1b[0m\n'}
+[1.932075] (cyclonedds) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity_index.c.o\x1b[0m\n'}
+[1.932898] (cyclonedds) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_pmd.c.o\x1b[0m\n'}
+[1.937378] (cyclonedds) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_deadline.c.o\x1b[0m\n'}
+[1.948278] (cyclonedds) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_deliver_locally.c.o\x1b[0m\n'}
+[1.969476] (cyclonedds) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_plist.c.o\x1b[0m\n'}
+[1.973627] (cyclonedds) StdoutLine: {'line': b'[ 38%] \x1b[32m\x1b[1mLinking C static library ../../lib/libddsrt-internal.a\x1b[0m\n'}
+[1.984363] (cyclonedds) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_cdrstream.c.o\x1b[0m\n'}
+[2.001588] (cyclonedds) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ownip.c.o\x1b[0m\n'}
+[2.001831] (cyclonedds) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_time.c.o\x1b[0m\n'}
+[2.001930] (cyclonedds) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_config.c.o\x1b[0m\n'}
+[2.002013] (-) TimerEvent: {}
+[2.013019] (cyclonedds) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_acknack.c.o\x1b[0m\n'}
+[2.016974] (cyclonedds) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_list_genptr.c.o\x1b[0m\n'}
+[2.037619] (cyclonedds) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_wraddrset.c.o\x1b[0m\n'}
+[2.041664] (cyclonedds) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typelib.c.o\x1b[0m\n'}
+[2.041922] (cyclonedds) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity.c.o\x1b[0m\n'}
+[2.055498] (cyclonedds) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity_match.c.o\x1b[0m\n'}
+[2.057375] (cyclonedds) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_proxy_participant.c.o\x1b[0m\n'}
+[2.057624] (cyclonedds) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_participant.c.o\x1b[0m\n'}
+[2.068565] (cyclonedds) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_topic.c.o\x1b[0m\n'}
+[2.071039] (cyclonedds) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_endpoint.c.o\x1b[0m\n'}
+[2.081580] (cyclonedds) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_proxy_endpoint.c.o\x1b[0m\n'}
+[2.089907] (cyclonedds) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_addrset.c.o\x1b[0m\n'}
+[2.104600] (cyclonedds) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_bitset_inlines.c.o\x1b[0m\n'}
+[2.105278] (-) TimerEvent: {}
+[2.114490] (cyclonedds) StdoutLine: {'line': b'[ 45%] Built target ddsrt-internal\n'}
+[2.162862] (cyclonedds) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_ddsi_discovery.c.o\x1b[0m\n'}
+[2.181642] (cyclonedds) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_bswap.c.o\x1b[0m\n'}
+[2.202603] (cyclonedds) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_gc.c.o\x1b[0m\n'}
+[2.204637] (cyclonedds) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_debmon.c.o\x1b[0m\n'}
+[2.205491] (-) TimerEvent: {}
+[2.208968] (cyclonedds) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_init.c.o\x1b[0m\n'}
+[2.308612] (-) TimerEvent: {}
+[2.359793] (cyclonedds) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_lease.c.o\x1b[0m\n'}
+[2.387737] (cyclonedds) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_lat_estim.c.o\x1b[0m\n'}
+[2.409623] (-) TimerEvent: {}
+[2.450896] (cyclonedds) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_misc.c.o\x1b[0m\n'}
+[2.517586] (-) TimerEvent: {}
+[2.601830] (cyclonedds) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_pcap.c.o\x1b[0m\n'}
+[2.617772] (-) TimerEvent: {}
+[2.657019] (cyclonedds) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_qosmatch.c.o\x1b[0m\n'}
+[2.657440] (cyclonedds) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_radmin.c.o\x1b[0m\n'}
+[2.695612] (cyclonedds) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_receive.c.o\x1b[0m\n'}
+[2.706244] (cyclonedds) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_sockwaitset.c.o\x1b[0m\n'}
+[2.721480] (cyclonedds) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_thread.c.o\x1b[0m\n'}
+[2.721747] (-) TimerEvent: {}
+[2.758849] (cyclonedds) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_transmit.c.o\x1b[0m\n'}
+[2.761753] (cyclonedds) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_inverse_uint32_set.c.o\x1b[0m\n'}
+[2.774487] (cyclonedds) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_whc.c.o\x1b[0m\n'}
+[2.776791] (cyclonedds) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_xevent.c.o\x1b[0m\n'}
+[2.790510] (cyclonedds) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_xmsg.c.o\x1b[0m\n'}
+[2.793410] (cyclonedds) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_freelist.c.o\x1b[0m\n'}
+[2.821876] (-) TimerEvent: {}
+[2.825481] (cyclonedds) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/sysdeps.c.o\x1b[0m\n'}
+[2.829561] (cyclonedds) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_lifespan.c.o\x1b[0m\n'}
+[2.843212] (cyclonedds) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typeinfo.c.o\x1b[0m\n'}
+[2.844722] (cyclonedds) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typelookup.c.o\x1b[0m\n'}
+[2.856552] (cyclonedds) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typemap.c.o\x1b[0m\n'}
+[2.887846] (cyclonedds) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typelookup.c.o\x1b[0m\n'}
+[2.891860] (cyclonedds) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typewrap.c.o\x1b[0m\n'}
+[2.899121] (cyclonedds) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typebuilder.c.o\x1b[0m\n'}
+[2.900216] (cyclonedds) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_msg.c.o\x1b[0m\n'}
+[2.903596] (cyclonedds) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_exchange.c.o\x1b[0m\n'}
+[2.915490] (cyclonedds) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_shm_transport.c.o\x1b[0m\n'}
+[2.919551] (cyclonedds) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsi/defconfig.c.o\x1b[0m\n'}
+[2.919787] (cyclonedds) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_alloc.c.o\x1b[0m\n'}
+[2.921979] (-) TimerEvent: {}
+[2.938886] (cyclonedds) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_builtin.c.o\x1b[0m\n'}
+[2.945111] (cyclonedds) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_coherent.c.o\x1b[0m\n'}
+[2.955979] (cyclonedds) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_participant.c.o\x1b[0m\n'}
+[2.963723] (cyclonedds) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_reader.c.o\x1b[0m\n'}
+[2.964533] (cyclonedds) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking C static library ../../../lib/libidlpp.a\x1b[0m\n'}
+[2.996425] (cyclonedds) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_writer.c.o\x1b[0m\n'}
+[2.997940] (cyclonedds) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_init.c.o\x1b[0m\n'}
+[3.008565] (cyclonedds) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_publisher.c.o\x1b[0m\n'}
+[3.010034] (cyclonedds) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_rhc.c.o\x1b[0m\n'}
+[3.022110] (-) TimerEvent: {}
+[3.035128] (cyclonedds) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_rhc_default.c.o\x1b[0m\n'}
+[3.036688] (cyclonedds) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_domain.c.o\x1b[0m\n'}
+[3.062520] (cyclonedds) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_qos.c.o\x1b[0m\n'}
+[3.062787] (cyclonedds) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_instance.c.o\x1b[0m\n'}
+[3.073149] (cyclonedds) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_handles.c.o\x1b[0m\n'}
+[3.081103] (cyclonedds) StdoutLine: {'line': b'[ 63%] Built target idlpp\n'}
+[3.094460] (cyclonedds) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_entity.c.o\x1b[0m\n'}
+[3.108571] (cyclonedds) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_matched.c.o\x1b[0m\n'}
+[3.122236] (-) TimerEvent: {}
+[3.150737] (cyclonedds) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_querycond.c.o\x1b[0m\n'}
+[3.159260] (cyclonedds) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_topic.c.o\x1b[0m\n'}
+[3.176387] (cyclonedds) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_listener.c.o\x1b[0m\n'}
+[3.187535] (cyclonedds) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_read.c.o\x1b[0m\n'}
+[3.201498] (cyclonedds) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_waitset.c.o\x1b[0m\n'}
+[3.203614] (cyclonedds) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking C shared library ../../lib/libcycloneddsidl.so\x1b[0m\n'}
+[3.220333] (cyclonedds) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_readcond.c.o\x1b[0m\n'}
+[3.223632] (-) TimerEvent: {}
+[3.255575] (cyclonedds) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_guardcond.c.o\x1b[0m\n'}
+[3.272811] (cyclonedds) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_statistics.c.o\x1b[0m\n'}
+[3.286292] (cyclonedds) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_subscriber.c.o\x1b[0m\n'}
+[3.297979] (cyclonedds) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_write.c.o\x1b[0m\n'}
+[3.300651] (cyclonedds) StdoutLine: {'line': b'[ 68%] Built target idl\n'}
+[3.303156] (cyclonedds) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_whc.c.o\x1b[0m\n'}
+[3.305328] (cyclonedds) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_whc_builtintopic.c.o\x1b[0m\n'}
+[3.316506] (cyclonedds) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_serdata_builtintopic.c.o\x1b[0m\n'}
+[3.323765] (-) TimerEvent: {}
+[3.374631] (cyclonedds) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_sertype_builtintopic.c.o\x1b[0m\n'}
+[3.377066] (cyclonedds) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_data_allocator.c.o\x1b[0m\n'}
+[3.392826] (cyclonedds) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_loan.c.o\x1b[0m\n'}
+[3.393015] (cyclonedds) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/ddsc/src/shm_monitor.c.o\x1b[0m\n'}
+[3.393088] (cyclonedds) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_serialize.c.o\x1b[0m\n'}
+[3.403778] (cyclonedds) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_utils.c.o\x1b[0m\n'}
+[3.405220] (cyclonedds) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_plugins.c.o\x1b[0m\n'}
+[3.421455] (cyclonedds) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/shared_secret.c.o\x1b[0m\n'}
+[3.425154] (-) TimerEvent: {}
+[3.453473] (cyclonedds) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_fsm.c.o\x1b[0m\n'}
+[3.480580] (cyclonedds) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_timed_cb.c.o\x1b[0m\n'}
+[3.480800] (cyclonedds) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/atomics.c.o\x1b[0m\n'}
+[3.499579] (cyclonedds) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/avl.c.o\x1b[0m\n'}
+[3.514505] (cyclonedds) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/bswap.c.o\x1b[0m\n'}
+[3.514790] (cyclonedds) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/io.c.o\x1b[0m\n'}
+[3.516957] (cyclonedds) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/log.c.o\x1b[0m\n'}
+[3.525268] (-) TimerEvent: {}
+[3.528042] (cyclonedds) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/retcode.c.o\x1b[0m\n'}
+[3.534253] (cyclonedds) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/strtod.c.o\x1b[0m\n'}
+[3.540260] (cyclonedds) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/strtol.c.o\x1b[0m\n'}
+[3.567964] (cyclonedds) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/mh3.c.o\x1b[0m\n'}
+[3.573515] (cyclonedds) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/expand_vars.c.o\x1b[0m\n'}
+[3.573782] (cyclonedds) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/environ.c.o\x1b[0m\n'}
+[3.573903] (cyclonedds) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/fibheap.c.o\x1b[0m\n'}
+[3.574109] (cyclonedds) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/hopscotch.c.o\x1b[0m\n'}
+[3.580649] (cyclonedds) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/circlist.c.o\x1b[0m\n'}
+[3.581757] (cyclonedds) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/threads.c.o\x1b[0m\n'}
+[3.599655] (cyclonedds) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/string.c.o\x1b[0m\n'}
+[3.603295] (cyclonedds) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets.c.o\x1b[0m\n'}
+[3.612076] (cyclonedds) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/md5.c.o\x1b[0m\n'}
+[3.620270] (cyclonedds) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/xmlparser.c.o\x1b[0m\n'}
+[3.625221] (cyclonedds) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/ifaddrs.c.o\x1b[0m\n'}
+[3.626271] (-) TimerEvent: {}
+[3.626453] (cyclonedds) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/cdtors.c.o\x1b[0m\n'}
+[3.632763] (cyclonedds) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/random.c.o\x1b[0m\n'}
+[3.634776] (cyclonedds) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/time.c.o\x1b[0m\n'}
+[3.638477] (cyclonedds) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/ifaddrs/posix/ifaddrs.c.o\x1b[0m\n'}
+[3.646307] (cyclonedds) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets/posix/socket.c.o\x1b[0m\n'}
+[3.651629] (cyclonedds) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets/posix/gethostname.c.o\x1b[0m\n'}
+[3.654546] (cyclonedds) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/heap/posix/heap.c.o\x1b[0m\n'}
+[3.655161] (cyclonedds) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/dynlib/posix/dynlib.c.o\x1b[0m\n'}
+[3.684928] (cyclonedds) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/filesystem/posix/filesystem.c.o\x1b[0m\n'}
+[3.685189] (cyclonedds) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/environ/posix/environ.c.o\x1b[0m\n'}
+[3.689993] (cyclonedds) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/process/posix/process.c.o\x1b[0m\n'}
+[3.692051] (cyclonedds) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/random/posix/random.c.o\x1b[0m\n'}
+[3.695262] (cyclonedds) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sync/posix/sync.c.o\x1b[0m\n'}
+[3.699053] (cyclonedds) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/threads/posix/threads.c.o\x1b[0m\n'}
+[3.702539] (cyclonedds) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/netstat/linux/netstat.c.o\x1b[0m\n'}
+[3.707728] (cyclonedds) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/time/posix/time.c.o\x1b[0m\n'}
+[3.714934] (cyclonedds) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/rusage/posix/rusage.c.o\x1b[0m\n'}
+[3.728504] (-) TimerEvent: {}
+[3.828902] (-) TimerEvent: {}
+[3.929206] (-) TimerEvent: {}
+[4.029465] (-) TimerEvent: {}
+[4.129724] (-) TimerEvent: {}
+[4.229941] (-) TimerEvent: {}
+[4.330148] (-) TimerEvent: {}
+[4.430321] (-) TimerEvent: {}
+[4.474014] (cyclonedds) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library ../../lib/libddsc.so\x1b[0m\n'}
+[4.530388] (-) TimerEvent: {}
+[4.608912] (cyclonedds) StdoutLine: {'line': b'[ 87%] Built target ddsc\n'}
+[4.624715] (cyclonedds) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_objects.c.o\x1b[0m\n'}
+[4.625005] (cyclonedds) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_key_exchange.c.o\x1b[0m\n'}
+[4.625092] (cyclonedds) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_key_factory.c.o\x1b[0m\n'}
+[4.625175] (cyclonedds) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/src/authentication.c.o\x1b[0m\n'}
+[4.625313] (cyclonedds) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/src/auth_utils.c.o\x1b[0m\n'}
+[4.625353] (cyclonedds) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control.c.o\x1b[0m\n'}
+[4.625383] (cyclonedds) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object src/tools/idlc/CMakeFiles/idlc.dir/src/types.c.o\x1b[0m\n'}
+[4.625420] (cyclonedds) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/__/__/openssl/src/openssl_support.c.o\x1b[0m\n'}
+[4.625698] (cyclonedds) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/cryptography.c.o\x1b[0m\n'}
+[4.625842] (cyclonedds) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_parser.c.o\x1b[0m\n'}
+[4.626276] (cyclonedds) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_transform.c.o\x1b[0m\n'}
+[4.626401] (cyclonedds) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_utils.c.o\x1b[0m\n'}
+[4.626497] (cyclonedds) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/__/__/openssl/src/openssl_support.c.o\x1b[0m\n'}
+[4.626580] (cyclonedds) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object src/tools/idlc/CMakeFiles/idlc.dir/src/idlc.c.o\x1b[0m\n'}
+[4.626709] (cyclonedds) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object src/tools/idlc/CMakeFiles/idlc.dir/src/descriptor.c.o\x1b[0m\n'}
+[4.626819] (cyclonedds) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object src/tools/idlc/CMakeFiles/idlc.dir/src/plugin.c.o\x1b[0m\n'}
+[4.626897] (cyclonedds) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object src/tools/idlc/CMakeFiles/idlc.dir/src/generator.c.o\x1b[0m\n'}
+[4.627035] (cyclonedds) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object src/tools/idlc/CMakeFiles/idlc.dir/src/options.c.o\x1b[0m\n'}
+[4.627108] (cyclonedds) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_cipher.c.o\x1b[0m\n'}
+[4.627516] (cyclonedds) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object src/tools/idlc/CMakeFiles/idlc.dir/src/descriptor_type_meta.c.o\x1b[0m\n'}
+[4.627818] (cyclonedds) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/__/__/openssl/src/openssl_support.c.o\x1b[0m\n'}
+[4.627944] (cyclonedds) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_objects.c.o\x1b[0m\n'}
+[4.628083] (cyclonedds) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_utils.c.o\x1b[0m\n'}
+[4.630458] (-) TimerEvent: {}
+[4.730746] (-) TimerEvent: {}
+[4.831089] (-) TimerEvent: {}
+[4.931394] (-) TimerEvent: {}
+[5.031668] (-) TimerEvent: {}
+[5.054840] (cyclonedds) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared library ../../../../lib/libdds_security_crypto.so\x1b[0m\n'}
+[5.059767] (cyclonedds) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library ../../../../lib/libdds_security_ac.so\x1b[0m\n'}
+[5.109653] (cyclonedds) StdoutLine: {'line': b'[ 97%] Built target dds_security_crypto\n'}
+[5.110125] (cyclonedds) StdoutLine: {'line': b'[ 97%] Built target dds_security_ac\n'}
+[5.131727] (-) TimerEvent: {}
+[5.170383] (cyclonedds) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library ../../../../lib/libdds_security_auth.so\x1b[0m\n'}
+[5.216783] (cyclonedds) StdoutLine: {'line': b'[ 97%] Built target dds_security_auth\n'}
+[5.231792] (-) TimerEvent: {}
+[5.256727] (cyclonedds) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C executable ../../../bin/idlc\x1b[0m\n'}
+[5.320981] (cyclonedds) StdoutLine: {'line': b'[ 97%] Built target idlc\n'}
+[5.331852] (-) TimerEvent: {}
+[5.336412] (cyclonedds) StdoutLine: {'line': b'[ 97%] \x1b[34m\x1b[1mGenerating ddsperf_types.c, ddsperf_types.h\x1b[0m\n'}
+[5.360957] (cyclonedds) StdoutLine: {'line': b'[ 97%] Built target ddsperf_types_generate\n'}
+[5.376121] (cyclonedds) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/cputime.c.o\x1b[0m\n'}
+[5.376375] (cyclonedds) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/netload.c.o\x1b[0m\n'}
+[5.377094] (cyclonedds) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/ddsperf.c.o\x1b[0m\n'}
+[5.377372] (cyclonedds) StdoutLine: {'line': b'[ 99%] \x1b[32mBuilding C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/ddsperf_types.c.o\x1b[0m\n'}
+[5.377435] (cyclonedds) StdoutLine: {'line': b'[ 99%] \x1b[32mBuilding C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/async_listener.c.o\x1b[0m\n'}
+[5.431958] (-) TimerEvent: {}
+[5.532201] (-) TimerEvent: {}
+[5.632469] (-) TimerEvent: {}
+[5.732685] (-) TimerEvent: {}
+[5.832883] (-) TimerEvent: {}
+[5.866118] (cyclonedds) StdoutLine: {'line': b'[ 99%] \x1b[32m\x1b[1mLinking C executable ../../../bin/ddsperf\x1b[0m\n'}
+[5.927967] (cyclonedds) StdoutLine: {'line': b'[100%] Built target ddsperf\n'}
+[5.932933] (-) TimerEvent: {}
+[5.937039] (cyclonedds) CommandEnded: {'returncode': 0}
+[5.937565] (cyclonedds) JobProgress: {'identifier': 'cyclonedds', 'progress': 'install'}
+[5.943206] (cyclonedds) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds'], 'cwd': '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ntu'), ('LC_TIME', 'en_SG.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm/lib:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/lib:/usr/local/lib:'), ('HOME', '/home/ntu'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '0'), ('CYCLONEDDS_URI', '<CycloneDDS><Domain><General><Interfaces>\n                            <NetworkInterface name="eno1" priority="default" multicast="default" />\n                        </Interfaces></General></Domain></CycloneDDS>'), ('OLDPWD', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/src'), ('TERM_PROGRAM_VERSION', '1.103.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1132'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1312'), ('BUNDLED_DEBUGPY_PATH', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '18551'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install:/home/ntu/g1ws/unitree_ros2/g1arm/install:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install:/home/ntu/g1ws/unitree_ros2/example/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ntu'), ('JOURNAL_STREAM', '8:391'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/x86_64-linux-gnu/pkgconfig:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ntu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt/bin:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc/bin:/opt/ros/humble/bin:/home/ntu/.local/bin:/home/ntu/miniconda3/condabin:/home/ntu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/scripts/noConfigScripts:/home/ntu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand'), ('SESSION_MANAGER', 'local/ntu-MIC-770V3W:@/tmp/.ICE-unix/1277,unix/ntu-MIC-770V3W:/tmp/.ICE-unix/1277'), ('INVOCATION_ID', '5c85e5a7afa94f3d8e7cac1edfc81d5c'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_SG.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/ntu/.vscode/extensions/ms-python.debugpy-2025.10.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-4fe9653daed52efe.txt'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'en_SG.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.7DEJB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-cbaff5b926.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/ntu/miniconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_SG.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_SG.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'en_SG.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/build/cyclonedds'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/ntu/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/local/lib/python3.10/dist-packages:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt/lib/python3.10/site-packages:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_SG.UTF-8'), ('LC_PAPER', 'en_SG.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/ntu/g1ws/unitree_ros2/g1armTest/install/g1comm:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1comm:/home/ntu/g1ws/unitree_ros2/unitree_sdk2/install/unitree_sdk2:/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_rt:/home/ntu/g1ws/unitree_ros2/g1arm/install/g1_motionseq_cyc:/opt/ros/humble')]), 'shell': False}
+[5.949746] (cyclonedds) StdoutLine: {'line': b'-- Install configuration: "RelWithDebInfo"\n'}
+[5.949889] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/CycloneDDSConfig.cmake\n'}
+[5.949980] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/CycloneDDSConfigVersion.cmake\n'}
+[5.950075] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/CycloneDDSTargets.cmake\n'}
+[5.950145] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/CycloneDDSTargets-relwithdebinfo.cmake\n'}
+[5.950229] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/pkgconfig/CycloneDDS.pc\n'}
+[5.950525] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idlc\n'}
+[5.950606] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idlc/generator.h\n'}
+[5.950692] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idlc/options.h\n'}
+[5.950755] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin/idlc\n'}
+[5.951284] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin/idlc" to "$ORIGIN/../lib"\n'}
+[5.951362] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/cmake/CycloneDDS/idlc/Generate.cmake\n'}
+[5.951473] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin/ddsperf\n'}
+[5.951700] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/bin/ddsperf" to "$ORIGIN/../lib"\n'}
+[5.951788] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include\n'}
+[5.951861] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[5.951945] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt\n'}
+[5.952011] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/ifaddrs.h\n'}
+[5.952074] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads.h\n'}
+[5.952164] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sockets.h\n'}
+[5.952238] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/hopscotch.h\n'}
+[5.952300] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/filesystem.h\n'}
+[5.952361] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/process.h\n'}
+[5.952453] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/mh3.h\n'}
+[5.952533] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/cdtors.h\n'}
+[5.952595] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/attributes.h\n'}
+[5.952657] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/string.h\n'}
+[5.952736] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync.h\n'}
+[5.952780] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/expand_vars.h\n'}
+[5.952811] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/xmlparser.h\n'}
+[5.952842] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/io.h\n'}
+[5.952870] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics.h\n'}
+[5.952901] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/countargs.h\n'}
+[5.952930] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/random.h\n'}
+[5.952959] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sched.h\n'}
+[5.953010] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/environ.h\n'}
+[5.953079] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/dynlib.h\n'}
+[5.953112] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/log.h\n'}
+[5.953143] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/strtol.h\n'}
+[5.953173] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics\n'}
+[5.953203] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics/gcc.h\n'}
+[5.953233] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics/sun.h\n'}
+[5.953262] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics/msvc.h\n'}
+[5.953291] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/atomics/arm.h\n'}
+[5.953319] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types\n'}
+[5.953348] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types/posix.h\n'}
+[5.953377] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types/vxworks.h\n'}
+[5.953410] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types/windows.h\n'}
+[5.953441] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads\n'}
+[5.953486] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads/freertos.h\n'}
+[5.953540] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads/posix.h\n'}
+[5.953587] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/threads/windows.h\n'}
+[5.953623] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/netstat.h\n'}
+[5.953653] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sockets\n'}
+[5.953682] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sockets/posix.h\n'}
+[5.953710] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sockets/windows.h\n'}
+[5.953737] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/md5.h\n'}
+[5.953764] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/fibheap.h\n'}
+[5.953792] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/align.h\n'}
+[5.953821] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/misc.h\n'}
+[5.953849] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync\n'}
+[5.953877] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync/freertos.h\n'}
+[5.953905] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync/posix.h\n'}
+[5.953968] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/sync/windows.h\n'}
+[5.953994] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/strtod.h\n'}
+[5.954023] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/arch.h\n'}
+[5.954051] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/time\n'}
+[5.954081] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/time/freertos.h\n'}
+[5.954108] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/heap.h\n'}
+[5.954135] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/bswap.h\n'}
+[5.954162] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/iovec.h\n'}
+[5.954189] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/types.h\n'}
+[5.954256] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/filesystem\n'}
+[5.954335] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/filesystem/posix.h\n'}
+[5.954362] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/filesystem/windows.h\n'}
+[5.954391] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/circlist.h\n'}
+[5.954455] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/static_assert.h\n'}
+[5.954482] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/retcode.h\n'}
+[5.954511] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/time.h\n'}
+[5.954538] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/avl.h\n'}
+[5.954563] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/endian.h\n'}
+[5.954615] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsrt/rusage.h\n'}
+[5.954644] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include\n'}
+[5.954671] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[5.954742] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/version.h\n'}
+[5.954769] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/features.h\n'}
+[5.954798] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/config.h\n'}
+[5.954828] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl\n'}
+[5.954856] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/visit.h\n'}
+[5.954905] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/string.h\n'}
+[5.954961] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/expression.h\n'}
+[5.954991] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/tree.h\n'}
+[5.955019] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/symbol.h\n'}
+[5.955087] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/file.h\n'}
+[5.955115] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/processor.h\n'}
+[5.955144] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/scope.h\n'}
+[5.955171] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/retcode.h\n'}
+[5.955198] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/print.h\n'}
+[5.955264] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/stream.h\n'}
+[5.955292] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl\n'}
+[5.955321] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/attributes.h\n'}
+[5.955350] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/export.h\n'}
+[5.955378] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/md5.h\n'}
+[5.955426] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/misc.h\n'}
+[5.955487] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/version.h\n'}
+[5.955514] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/idl/endian.h\n'}
+[5.955541] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libcycloneddsidl.so.0.10.5\n'}
+[5.955842] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libcycloneddsidl.so.0\n'}
+[5.955927] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libcycloneddsidl.so.0.10.5" to "$ORIGIN/../lib"\n'}
+[5.955974] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libcycloneddsidl.so\n'}
+[5.956136] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include\n'}
+[5.956191] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[5.956219] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security\n'}
+[5.956266] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_authentication.h\n'}
+[5.956336] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_err.h\n'}
+[5.956366] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_defs.h\n'}
+[5.956417] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api.h\n'}
+[5.956478] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_access_control.h\n'}
+[5.956509] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_types.h\n'}
+[5.956554] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/dds_security_api_cryptography.h\n'}
+[5.956629] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/core/\n'}
+[5.956670] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/core//shared_secret.h\n'}
+[5.956717] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_serialize.h\n'}
+[5.956765] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_plugins.h\n'}
+[5.956807] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_fsm.h\n'}
+[5.956847] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_utils.h\n'}
+[5.956887] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_types.h\n'}
+[5.956931] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/security/core//dds_security_timed_cb.h\n'}
+[5.957193] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libdds_security_ac.so\n'}
+[5.957455] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libdds_security_ac.so" to "$ORIGIN/../lib"\n'}
+[5.957565] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libdds_security_auth.so\n'}
+[5.957797] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libdds_security_auth.so" to "$ORIGIN/../lib"\n'}
+[5.957902] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libdds_security_crypto.so\n'}
+[5.958191] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libdds_security_crypto.so" to "$ORIGIN/../lib"\n'}
+[5.958309] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include\n'}
+[5.958353] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[5.958378] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi\n'}
+[5.958417] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_participant.h\n'}
+[5.958455] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_plist.h\n'}
+[5.958497] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_cfgelems.h\n'}
+[5.958587] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_sertype.h\n'}
+[5.958630] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_tkmap.h\n'}
+[5.958671] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_security_msg.h\n'}
+[5.958714] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_pmd.h\n'}
+[5.958756] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_protocol.h\n'}
+[5.958799] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_radmin.h\n'}
+[5.958840] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_serdata_pserop.h\n'}
+[5.958884] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typeinfo.h\n'}
+[5.958929] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_debmon.h\n'}
+[5.958967] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_feature_check.h\n'}
+[5.959008] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_entity_index.h\n'}
+[5.959052] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_config.h\n'}
+[5.959095] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_lifespan.h\n'}
+[5.959136] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_proxy_participant.h\n'}
+[5.959175] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_tcp.h\n'}
+[5.959218] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_bswap.h\n'}
+[5.959255] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_mcgroup.h\n'}
+[5.959299] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_domaingv.h\n'}
+[5.959338] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_list_genptr.h\n'}
+[5.959379] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_typelookup.h\n'}
+[5.959426] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_security_util.h\n'}
+[5.959471] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_serdata_plist.h\n'}
+[5.959513] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_log.h\n'}
+[5.959556] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_xmsg.h\n'}
+[5.959599] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_misc.h\n'}
+[5.959645] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_security_omg.h\n'}
+[5.959686] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/sysdeps.h\n'}
+[5.959727] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_serdata_default.h\n'}
+[5.959767] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_xevent.h\n'}
+[5.959808] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_raweth.h\n'}
+[5.959851] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_lat_estim.h\n'}
+[5.959894] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typelookup.h\n'}
+[5.959933] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_bitset.h\n'}
+[5.959970] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_plist_generic.h\n'}
+[5.960014] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_tran.h\n'}
+[5.960052] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_typebuilder.h\n'}
+[5.960091] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_config_impl.h\n'}
+[5.960127] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_handshake.h\n'}
+[5.960170] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_endpoint.h\n'}
+[5.960210] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_udp.h\n'}
+[5.960255] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_sockwaitset.h\n'}
+[5.960299] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_impl.h\n'}
+[5.960340] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_inverse_uint32_set.h\n'}
+[5.960384] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_init.h\n'}
+[5.960430] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_whc.h\n'}
+[5.960468] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_portmapping.h\n'}
+[5.960509] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_ipaddr.h\n'}
+[5.960546] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_unused.h\n'}
+[5.960583] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_hbcontrol.h\n'}
+[5.960619] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_sertopic.h\n'}
+[5.960661] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_typelib.h\n'}
+[5.960703] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_ssl.h\n'}
+[5.960742] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_qosmatch.h\n'}
+[5.960781] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_list_tmpl.h\n'}
+[5.960838] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_topic.h\n'}
+[5.960882] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_ddsi_discovery.h\n'}
+[5.960925] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_keyhash.h\n'}
+[5.960966] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_receive.h\n'}
+[5.961008] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typemap.h\n'}
+[5.961051] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_gc.h\n'}
+[5.961089] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_statistics.h\n'}
+[5.961134] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_serdata.h\n'}
+[5.961177] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_iid.h\n'}
+[5.961216] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_cfgunits.h\n'}
+[5.961256] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_proxy_endpoint.h\n'}
+[5.961298] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_guid.h\n'}
+[5.961344] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_builtin_topic_if.h\n'}
+[5.961386] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_typewrap.h\n'}
+[5.961430] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_pcap.h\n'}
+[5.961469] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typeinfo.idl\n'}
+[5.961521] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_security_exchange.h\n'}
+[5.961562] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_locator.h\n'}
+[5.961603] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_shm_transport.h\n'}
+[5.961643] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_lease.h\n'}
+[5.961687] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_deadline.h\n'}
+[5.961726] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_freelist.h\n'}
+[5.961768] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_vnet.h\n'}
+[5.961812] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_time.h\n'}
+[5.961853] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_vendor.h\n'}
+[5.961902] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_cdrstream.h\n'}
+[5.961942] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_ownip.h\n'}
+[5.961984] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typemap.idl\n'}
+[5.962029] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xt_typelookup.idl\n'}
+[5.962070] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_transmit.h\n'}
+[5.962111] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_addrset.h\n'}
+[5.962155] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_rtps.h\n'}
+[5.962200] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_entity.h\n'}
+[5.962244] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_wraddrset.h\n'}
+[5.962287] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_threadmon.h\n'}
+[5.962330] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_acknack.h\n'}
+[5.962373] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_deliver_locally.h\n'}
+[5.962515] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/q_thread.h\n'}
+[5.962549] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_xqos.h\n'}
+[5.962592] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_entity_match.h\n'}
+[5.962618] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsi/ddsi_rhc.h\n'}
+[5.962658] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include\n'}
+[5.962684] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/ddsc\n'}
+[5.962722] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/ddsc/dds.h\n'}
+[5.962764] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[5.962789] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/dds.h\n'}
+[5.962885] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc\n'}
+[5.962918] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_impl.h\n'}
+[5.962953] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_rhc.h\n'}
+[5.962989] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_status.h\n'}
+[5.963038] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_listener.h\n'}
+[5.963090] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_statistics.h\n'}
+[5.963127] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_data_allocator.h\n'}
+[5.963167] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_opcodes.h\n'}
+[5.963210] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_internal_api.h\n'}
+[5.963246] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_qos.h\n'}
+[5.963297] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_qosdefs.h\n'}
+[5.963334] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_alloc.h\n'}
+[5.963374] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_basic_types.h\n'}
+[5.963409] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_public_error.h\n'}
+[5.963451] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/ddsc/dds_loan_api.h\n'}
+[5.963492] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include\n'}
+[5.963520] (cyclonedds) StdoutLine: {'line': b'-- Up-to-date: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds\n'}
+[5.963558] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/include/dds/export.h\n'}
+[5.963595] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libddsc.so.0.10.5\n'}
+[5.967018] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libddsc.so.0\n'}
+[5.967109] (cyclonedds) StdoutLine: {'line': b'-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libddsc.so.0.10.5" to "$ORIGIN/../lib"\n'}
+[5.967146] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/lib/libddsc.so\n'}
+[5.967311] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/CONTRIBUTING.md\n'}
+[5.967356] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/CYCLONEDDS_QUALITY_DECLARATION.md\n'}
+[5.967400] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/LICENSE\n'}
+[5.967445] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/NOTICE.md\n'}
+[5.967484] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/README.md\n'}
+[5.967528] (cyclonedds) StdoutLine: {'line': b'-- Installing: /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/cyclonedds/share/doc/CycloneDDS/CHANGELOG.rst\n'}
+[5.968630] (cyclonedds) CommandEnded: {'returncode': 0}
+[5.979602] (cyclonedds) JobEnded: {'identifier': 'cyclonedds', 'rc': 0}
+[5.980050] (-) EventReactorShutdown: {}

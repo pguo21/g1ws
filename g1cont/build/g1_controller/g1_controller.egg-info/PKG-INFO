@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: g1-controller
+Version: 1.0.0
+Summary: G1 robot controller for receiving MoveIt2 joint trajectories
+Maintainer: Your Name
+Maintainer-email: your@email.com
+License: Apache-2.0

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="AR4_SG1_assembly">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.00086843 0.00033466 0.021162"
+        rpy="0 0 0" />
+      <mass
+        value="0.33472" />
+      <inertia
+        ixx="0.00012303"
+        ixy="7.8392E-07"
+        ixz="2.2277E-06"
+        iyy="5.5608E-05"
+        iyz="-1.166E-06"
+        izz="0.00015213" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://AR4_SG1_assembly/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://AR4_SG1_assembly/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="gripper_arm_link">
+    <inertial>
+      <origin
+        xyz="0.0079936 -5.1711E-05 0.0070887"
+        rpy="0 0 0" />
+      <mass
+        value="0.013374" />
+      <inertia
+        ixx="1.3019E-06"
+        ixy="2.9391E-10"
+        ixz="-6.4953E-08"
+        iyy="1.0778E-06"
+        iyz="1.595E-09"
+        izz="4.0243E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://AR4_SG1_assembly/meshes/gripper_arm_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://AR4_SG1_assembly/meshes/gripper_arm_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_joint_arm"
+    type="revolute">
+    <origin
+      xyz="0.0207 -0.01 0.019226"
+      rpy="0.53717 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="gripper_arm_link" />
+    <axis
+      xyz="-1 0 0" />
+    <limit
+      lower="0"
+      upper="0.6632"
+      effort="100"
+      velocity="1.0" />
+  </joint>
+  <link
+    name="gripper_jaw1_link">
+    <inertial>
+      <origin
+        xyz="0.0015278 -0.0050986 0.0097662"
+        rpy="0 0 0" />
+      <mass
+        value="0.037144" />
+      <inertia
+        ixx="6.8846E-06"
+        ixy="-2.8248E-07"
+        ixz="9.8327E-07"
+        iyy="8.192E-06"
+        iyz="-1.7847E-07"
+        izz="3.2309E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://AR4_SG1_assembly/meshes/gripper_jaw1_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://AR4_SG1_assembly/meshes/gripper_jaw1_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_BT1_joint"
+    type="prismatic">
+    <origin
+      xyz="0.0018 -0.015 0.045976"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="gripper_jaw1_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0.015"
+      effort="50"
+      velocity="0.5" />
+    <mimic
+      joint="base_joint_arm"
+      multiplier="0.02261"
+      offset="0" />
+  </joint>
+  <link
+    name="gripper_jaw2_link">
+    <inertial>
+      <origin
+        xyz="-0.0014385 0.0049303 0.010728"
+        rpy="0 0 0" />
+      <mass
+        value="0.036993" />
+      <inertia
+        ixx="7.2707E-06"
+        ixy="-2.8278E-07"
+        ixz="-9.5727E-07"
+        iyy="8.5625E-06"
+        iyz="2.0907E-07"
+        izz="3.1282E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://AR4_SG1_assembly/meshes/gripper_jaw2_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://AR4_SG1_assembly/meshes/gripper_jaw2_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_BT2_joint"
+    type="prismatic">
+    <origin
+      xyz="0.0018 0.015 0.045976"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="gripper_jaw2_link" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="0.015"
+      effort="50"
+      velocity="0.5" />
+    <mimic
+      joint="base_BT1_joint"
+      multiplier="-0.02261"
+      offset="0" />
+  </joint>
+
+  <!-- Gazebo specific tags -->
+  <gazebo reference="base_link">
+    <material>Gazebo/White</material>
+  </gazebo>
+  
+  <gazebo reference="gripper_arm_link">
+    <material>Gazebo/Blue</material>
+  </gazebo>
+  
+  <gazebo reference="gripper_jaw1_link">
+    <material>Gazebo/Black</material>
+  </gazebo>
+  
+  <gazebo reference="gripper_jaw2_link">
+    <material>Gazebo/Black</material>
+  </gazebo>
+
+  <!-- Gazebo ros2_control plugin -->
+  <gazebo>
+    <plugin filename="libgazebo_ros2_control.so" name="gazebo_ros2_control">
+      <parameters>$(find AR4_SG1_assembly)/config/gripper_controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+
+</robot>

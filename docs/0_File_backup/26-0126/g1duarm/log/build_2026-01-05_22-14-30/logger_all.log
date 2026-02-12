@@ -1,0 +1,210 @@
+[0.099s] colcon DEBUG Command line arguments: ['/home/ntu/.local/bin/colcon', 'build', '--packages-select', 'g1_rosControl']
+[0.099s] colcon DEBUG Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['g1_rosControl'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x710a1bce9d50>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x710a1be473a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x710a1be473a0>>, mixin_verb=('build',))
+[0.241s] colcon.colcon_core.package_discovery Level 1 discover_packages(colcon_meta) check parameters
+[0.241s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) check parameters
+[0.241s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) check parameters
+[0.241s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) check parameters
+[0.241s] colcon.colcon_core.package_discovery Level 1 discover_packages(colcon_meta) discover
+[0.241s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) discover
+[0.241s] colcon.colcon_core.package_discovery INFO Crawling recursively for packages in '/home/ntu/g1ws/unitree_ros2/g1duarm'
+[0.241s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ignore'
+[0.241s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ignore_ament_install'
+[0.241s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['colcon_pkg']
+[0.241s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'colcon_pkg'
+[0.241s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['colcon_meta']
+[0.241s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'colcon_meta'
+[0.242s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['ros']
+[0.242s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'ros'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['cmake', 'python']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'cmake'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'python'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(.) by extensions ['python_setup_py']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(.) by extension 'python_setup_py'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(build) by extension 'ignore'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(build) ignored
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(install) by extension 'ignore'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(install) ignored
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(log) by extension 'ignore'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(log) ignored
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ignore'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ignore_ament_install'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['colcon_pkg']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'colcon_pkg'
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['colcon_meta']
+[0.251s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'colcon_meta'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['ros']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'ros'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['cmake', 'python']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'cmake'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'python'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src) by extensions ['python_setup_py']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src) by extension 'python_setup_py'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extension 'ignore'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extension 'ignore_ament_install'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extensions ['colcon_pkg']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extension 'colcon_pkg'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extensions ['colcon_meta']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extension 'colcon_meta'
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extensions ['ros']
+[0.252s] colcon.colcon_core.package_identification Level 1 _identify(src/AR4_SG1_assembly) by extension 'ros'
+[0.254s] colcon.colcon_core.package_identification DEBUG Package 'src/AR4_SG1_assembly' with type 'ros.ament_cmake' and name 'AR4_SG1_assembly'
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extension 'ignore'
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extension 'ignore_ament_install'
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extensions ['colcon_pkg']
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extension 'colcon_pkg'
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extensions ['colcon_meta']
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extension 'colcon_meta'
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extensions ['ros']
+[0.254s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_control_stag) by extension 'ros'
+[0.255s] colcon.colcon_core.package_identification DEBUG Package 'src/g1_control_stag' with type 'ros.ament_python' and name 'g1_control_stag'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extension 'ignore'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extension 'ignore_ament_install'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extensions ['colcon_pkg']
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extension 'colcon_pkg'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extensions ['colcon_meta']
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extension 'colcon_meta'
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extensions ['ros']
+[0.255s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_description) by extension 'ros'
+[0.256s] colcon.colcon_core.package_identification DEBUG Package 'src/g1_description' with type 'ros.ament_cmake' and name 'g1_description'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extension 'ignore'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extension 'ignore_ament_install'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extensions ['colcon_pkg']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extension 'colcon_pkg'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extensions ['colcon_meta']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extension 'colcon_meta'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extensions ['ros']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_motion_highcontrol) by extension 'ros'
+[0.256s] colcon.colcon_core.package_identification DEBUG Package 'src/g1_motion_highcontrol' with type 'ros.ament_python' and name 'g1_motion_highcontrol'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extension 'ignore'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extension 'ignore_ament_install'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extensions ['colcon_pkg']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extension 'colcon_pkg'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extensions ['colcon_meta']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extension 'colcon_meta'
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extensions ['ros']
+[0.256s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_moveit_config) by extension 'ros'
+[0.257s] colcon.colcon_core.package_identification DEBUG Package 'src/g1_moveit_config' with type 'ros.ament_cmake' and name 'g1_moveit_config'
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extensions ['ignore', 'ignore_ament_install']
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extension 'ignore'
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extension 'ignore_ament_install'
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extensions ['colcon_pkg']
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extension 'colcon_pkg'
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extensions ['colcon_meta']
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extension 'colcon_meta'
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extensions ['ros']
+[0.257s] colcon.colcon_core.package_identification Level 1 _identify(src/g1_rosControl) by extension 'ros'
+[0.258s] colcon.colcon_core.package_identification DEBUG Package 'src/g1_rosControl' with type 'ros.ament_cmake' and name 'g1_rosControl'
+[0.258s] colcon.colcon_core.package_discovery Level 1 discover_packages(recursive) using defaults
+[0.258s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) discover
+[0.258s] colcon.colcon_core.package_discovery Level 1 discover_packages(ignore) using defaults
+[0.258s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) discover
+[0.258s] colcon.colcon_core.package_discovery Level 1 discover_packages(path) using defaults
+[0.269s] colcon.colcon_core.package_selection INFO Skipping not selected package 'AR4_SG1_assembly' in 'src/AR4_SG1_assembly'
+[0.269s] colcon.colcon_core.package_selection INFO Skipping not selected package 'g1_control_stag' in 'src/g1_control_stag'
+[0.269s] colcon.colcon_core.package_selection INFO Skipping not selected package 'g1_description' in 'src/g1_description'
+[0.269s] colcon.colcon_core.package_selection INFO Skipping not selected package 'g1_motion_highcontrol' in 'src/g1_motion_highcontrol'
+[0.269s] colcon.colcon_core.package_selection INFO Skipping not selected package 'g1_moveit_config' in 'src/g1_moveit_config'
+[0.270s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) check parameters
+[0.270s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) discover
+[0.271s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 6 installed packages in /home/ntu/g1ws/unitree_ros2/g1duarm/install
+[0.271s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 3 installed packages in /home/ntu/g1ws/unitree_ros2/trac_ik/install
+[0.272s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 1 installed packages in /home/ntu/g1ros2_ws/install
+[0.272s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 22 installed packages in /home/ntu/g1ws/unitree_ros2/ocs2_ros2/install
+[0.272s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 1 installed packages in /home/ntu/g1ws/unitree_ros2/example/install
+[0.273s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 5 installed packages in /home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install
+[0.274s] colcon.colcon_installed_package_information.package_discovery DEBUG Found 422 installed packages in /opt/ros/humble
+[0.275s] colcon.colcon_core.package_discovery Level 1 discover_packages(prefix_path) using defaults
+[0.305s] colcon.colcon_core.package_selection WARNING Some selected packages are already built in one or more underlay workspaces:
+	'g1_rosControl' is in: /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding g1_rosControl
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.305s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'cmake_args' from command line to 'None'
+[0.305s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'cmake_target' from command line to 'None'
+[0.305s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.306s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'cmake_clean_cache' from command line to 'False'
+[0.306s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'cmake_clean_first' from command line to 'False'
+[0.306s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'cmake_force_configure' from command line to 'False'
+[0.306s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'ament_cmake_args' from command line to 'None'
+[0.306s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'catkin_cmake_args' from command line to 'None'
+[0.306s] colcon.colcon_core.verb Level 5 set package 'g1_rosControl' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.306s] colcon.colcon_core.verb DEBUG Building package 'g1_rosControl' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl', 'merge_install': False, 'path': '/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl', 'symlink_install': False, 'test_result_base': None}
+[0.306s] colcon.colcon_core.executor INFO Executing jobs using 'parallel' executor
+[0.306s] colcon.colcon_parallel_executor.executor.parallel DEBUG run_until_complete
+[0.307s] colcon.colcon_ros.task.ament_cmake.build INFO Building ROS package in '/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl' with build type 'ament_cmake'
+[0.307s] colcon.colcon_cmake.task.cmake.build INFO Building CMake package in '/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_rosControl'
+[0.308s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.308s] colcon.colcon_core.shell INFO Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.308s] colcon.colcon_core.shell DEBUG Skip shell extension 'dsv' for command environment
+[0.317s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl -- -j32 -l32
+[10.969s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl -- -j32 -l32
+[11.023s] colcon.colcon_core.event_handler.log_command DEBUG Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl
+[11.084s] colcon.colcon_core.environment Level 1 create_environment_scripts_only(g1_rosControl)
+[11.084s] colcon.colcon_core.event_handler.log_command DEBUG Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_rosControl
+[11.085s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl' for CMake module files
+[11.086s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl' for CMake config files
+[11.086s] colcon.colcon_core.shell Level 1 create_environment_hook('g1_rosControl', 'cmake_prefix_path')
+[11.086s] colcon.colcon_core.shell INFO Creating environment hook '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/hook/cmake_prefix_path.ps1'
+[11.086s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/hook/cmake_prefix_path.dsv'
+[11.087s] colcon.colcon_core.shell INFO Creating environment hook '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/hook/cmake_prefix_path.sh'
+[11.087s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib'
+[11.087s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/bin'
+[11.087s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/pkgconfig/g1_rosControl.pc'
+[11.087s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/python3.10/site-packages'
+[11.087s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/bin'
+[11.088s] colcon.colcon_core.shell INFO Creating package script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.ps1'
+[11.088s] colcon.colcon_core.shell INFO Creating package descriptor '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.dsv'
+[11.088s] colcon.colcon_core.shell INFO Creating package script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.sh'
+[11.089s] colcon.colcon_core.shell INFO Creating package script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.bash'
+[11.089s] colcon.colcon_core.shell INFO Creating package script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.zsh'
+[11.089s] colcon.colcon_core.environment Level 1 create_file_with_runtime_dependencies(/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/colcon-core/packages/g1_rosControl)
+[11.090s] colcon.colcon_core.environment Level 1 create_environment_scripts_only(g1_rosControl)
+[11.090s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl' for CMake module files
+[11.090s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl' for CMake config files
+[11.090s] colcon.colcon_core.shell Level 1 create_environment_hook('g1_rosControl', 'cmake_prefix_path')
+[11.090s] colcon.colcon_core.shell INFO Creating environment hook '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/hook/cmake_prefix_path.ps1'
+[11.091s] colcon.colcon_core.shell INFO Creating environment descriptor '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/hook/cmake_prefix_path.dsv'
+[11.091s] colcon.colcon_core.shell INFO Creating environment hook '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/hook/cmake_prefix_path.sh'
+[11.091s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib'
+[11.091s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/bin'
+[11.091s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/pkgconfig/g1_rosControl.pc'
+[11.091s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/lib/python3.10/site-packages'
+[11.091s] colcon.colcon_core.environment Level 1 checking '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/bin'
+[11.091s] colcon.colcon_core.shell INFO Creating package script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.ps1'
+[11.092s] colcon.colcon_core.shell INFO Creating package descriptor '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.dsv'
+[11.092s] colcon.colcon_core.shell INFO Creating package script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.sh'
+[11.092s] colcon.colcon_core.shell INFO Creating package script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.bash'
+[11.092s] colcon.colcon_core.shell INFO Creating package script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/g1_rosControl/package.zsh'
+[11.092s] colcon.colcon_core.environment Level 1 create_file_with_runtime_dependencies(/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_rosControl/share/colcon-core/packages/g1_rosControl)
+[11.093s] colcon.colcon_parallel_executor.executor.parallel DEBUG closing loop
+[11.093s] colcon.colcon_parallel_executor.executor.parallel DEBUG loop closed
+[11.093s] colcon.colcon_parallel_executor.executor.parallel DEBUG run_until_complete finished with '0'
+[11.093s] colcon.colcon_core.event_reactor DEBUG joining thread
+[11.096s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[11.096s] colcon.colcon_core.plugin_system INFO Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[11.096s] colcon.colcon_notification.desktop_notification INFO Sending desktop notification using 'notify2'
+[11.102s] colcon.colcon_core.event_reactor DEBUG joined thread
+[11.102s] colcon.colcon_core.shell INFO Creating prefix script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/local_setup.ps1'
+[11.103s] colcon.colcon_core.shell INFO Creating prefix util module '/home/ntu/g1ws/unitree_ros2/g1duarm/install/_local_setup_util_ps1.py'
+[11.104s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/setup.ps1'
+[11.105s] colcon.colcon_core.shell INFO Creating prefix script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/local_setup.sh'
+[11.105s] colcon.colcon_core.shell INFO Creating prefix util module '/home/ntu/g1ws/unitree_ros2/g1duarm/install/_local_setup_util_sh.py'
+[11.105s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/setup.sh'
+[11.106s] colcon.colcon_core.shell INFO Creating prefix script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/local_setup.bash'
+[11.107s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/setup.bash'
+[11.108s] colcon.colcon_core.shell INFO Creating prefix script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/local_setup.zsh'
+[11.108s] colcon.colcon_core.shell INFO Creating prefix chain script '/home/ntu/g1ws/unitree_ros2/g1duarm/install/setup.zsh'

@@ -1,0 +1,37 @@
+[1.020s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion_highcontrol': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1_motion_highcontrol build --build-base /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build install --record /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/install.log --single-version-externally-managed install_data
+[1.315s] running egg_info
+[1.315s] creating ../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info
+[1.326s] writing ../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/PKG-INFO
+[1.326s] writing dependency_links to ../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/dependency_links.txt
+[1.326s] writing entry points to ../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/entry_points.txt
+[1.326s] writing requirements to ../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/requires.txt
+[1.326s] writing top-level names to ../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/top_level.txt
+[1.327s] writing manifest file '../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/SOURCES.txt'
+[1.349s] reading manifest file '../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/SOURCES.txt'
+[1.349s] writing manifest file '../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info/SOURCES.txt'
+[1.349s] running build
+[1.349s] running build_py
+[1.349s] creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build
+[1.349s] creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build/lib
+[1.349s] creating /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build/lib/g1_motion_highcontrol
+[1.350s] copying g1_motion_highcontrol/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build/lib/g1_motion_highcontrol
+[1.350s] copying g1_motion_highcontrol/g1_motion_highcontrol_node.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build/lib/g1_motion_highcontrol
+[1.350s] running install
+[1.353s] running install_lib
+[1.364s] creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/python3.10/site-packages/g1_motion_highcontrol
+[1.364s] copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build/lib/g1_motion_highcontrol/__init__.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/python3.10/site-packages/g1_motion_highcontrol
+[1.364s] copying /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build/lib/g1_motion_highcontrol/g1_motion_highcontrol_node.py -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/python3.10/site-packages/g1_motion_highcontrol
+[1.364s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/python3.10/site-packages/g1_motion_highcontrol/__init__.py to __init__.cpython-310.pyc
+[1.364s] byte-compiling /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/python3.10/site-packages/g1_motion_highcontrol/g1_motion_highcontrol_node.py to g1_motion_highcontrol_node.cpython-310.pyc
+[1.365s] running install_data
+[1.365s] creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/share/ament_index
+[1.365s] creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/share/ament_index/resource_index
+[1.365s] creating /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/share/ament_index/resource_index/packages
+[1.365s] copying resource/g1_motion_highcontrol -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/share/ament_index/resource_index/packages
+[1.365s] copying package.xml -> /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/share/g1_motion_highcontrol
+[1.366s] running install_egg_info
+[1.377s] Copying ../../build/g1_motion_highcontrol/g1_motion_highcontrol.egg-info to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/python3.10/site-packages/g1_motion_highcontrol-0.1.0-py3.10.egg-info
+[1.378s] running install_scripts
+[1.422s] Installing g1_motion_highcontrol script to /home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/g1_motion_highcontrol
+[1.422s] writing list of installed files to '/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/install.log'
+[1.448s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion_highcontrol' returned '0': PYTHONPATH=/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/prefix_override:/home/ntu/.local/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/g1_motion_highcontrol build --build-base /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/build install --record /home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_motion_highcontrol/install.log --single-version-externally-managed install_data

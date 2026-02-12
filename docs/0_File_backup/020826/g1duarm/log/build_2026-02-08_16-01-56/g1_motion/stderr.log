@@ -1,0 +1,4 @@
+/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/src/utils/ik_kinematic_functions.cpp: In member function ‘std::vector<std::vector<double, std::allocator<double> > > g1_motion::executor::IKKinematicFunctions::ik_nullSpaceSeeding(const std::vector<double, std::allocator<double> >&, const PoseStamped&, const g1_motion::executor::IKSeedConfig&)’:
+/home/ntu/g1ws/unitree_ros2/g1duarm/src/g1_motion/g1_motion/src/utils/ik_kinematic_functions.cpp:237:21: warning: variable ‘sw’ set but not used [-Wunused-but-set-variable]
+  237 |     Eigen::Vector3d sw = p_wrist - p_shoulder;     // shoulder → wrist (仅用于方向参考)
+      |                     ^~

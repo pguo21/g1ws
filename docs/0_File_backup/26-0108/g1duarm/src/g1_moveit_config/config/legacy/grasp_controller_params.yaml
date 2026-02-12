@@ -1,0 +1,23 @@
+# G1 Grasp Controller 配置参数
+
+g1_grasp_controller:
+  ros__parameters:
+    # 坐标系配置
+    robot_base_frame: "torso_link"                    # 机器人基座坐标系
+    camera_frame: "camera_link"                       # YOLO发布的相机坐标系
+    
+    # 活动手臂选择
+    active_arm: "left_arm"                            # 使用左臂 ("left_arm" 或 "right_arm")
+    
+    # 平滑滤波参数
+    smoothing_window_size: 5                          # 滑动窗口大小（5帧平均）
+    
+    # 抓取运动参数（新策略：侧向接近）
+    lateral_offset_y: 0.20                            # 侧向偏移距离（米）- 避开垫子
+    pre_grasp_offset_z: 0.15                          # 预抓取高度偏移（米）
+    retreat_offset_z: 0.15                            # 退出高度偏移（米）
+    
+    # 速度控制
+    approach_velocity_scaling: 0.1                    # 下降速度（10%最大速度）
+    retreat_velocity_scaling: 0.2                     # 上升速度（20%最大速度）
+    extend_velocity_scaling: 0.15                     # 伸展速度（15%最大速度）

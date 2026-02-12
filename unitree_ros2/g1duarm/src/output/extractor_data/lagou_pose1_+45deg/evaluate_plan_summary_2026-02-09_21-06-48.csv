@@ -1,0 +1,2 @@
+timestamp,object_id,object_name,arm,action_type,segment_type,traj_id,traj_planner,plan_time,traj_distance,traj_duration,max_velocity,avg_velocity,max_acceleration,avg_acceleration,num_points,q_start,q_end
+2026-02-09_21-06-48,2,"lagou","LEFT","BOTH","FREE_SPACE",1,"RRTstar",5.423416,3.217880,3.002501,0.750000,0.332751,2.000000,0.270667,32,"[0.7866;0.2847;-0.0075;-0.7716;0.0003;0.0071;-0.0009]","[-1.1840;0.3860;-1.3294;0.7256;-0.8400;1.2348;-0.5090]"

@@ -1,0 +1,65 @@
+[0.021s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/g1duarm/src/AR4_SG1_assembly -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly
+[0.295s] -- The C compiler identification is GNU 11.4.0
+[0.296s] -- The CXX compiler identification is GNU 11.4.0
+[0.296s] -- Detecting C compiler ABI info
+[0.296s] -- Detecting C compiler ABI info - done
+[0.296s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.296s] -- Detecting C compile features
+[0.296s] -- Detecting C compile features - done
+[0.296s] -- Detecting CXX compiler ABI info
+[0.296s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.296s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.296s]   CMake.
+[0.297s] 
+[0.297s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.297s]   to tell CMake that the project requires at least <min> but has been updated
+[0.297s]   to work with policies introduced by <max> or earlier.
+[0.297s] 
+[0.297s] [0m
+[0.298s] -- Detecting CXX compiler ABI info - done
+[0.317s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.317s] -- Detecting CXX compile features
+[0.318s] -- Detecting CXX compile features - done
+[0.327s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.489s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.613s] WARNING: Package name "AR4_SG1_assembly" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[0.620s] -- Configuring done (0.5s)
+[0.622s] -- Generating done (0.0s)
+[0.623s] -- Build files have been written to: /home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly
+[0.626s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake /home/ntu/g1ws/unitree_ros2/g1duarm/src/AR4_SG1_assembly -DCMAKE_INSTALL_PREFIX=/home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly
+[0.627s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly -- -j32 -l32
+[0.743s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --build /home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly -- -j32 -l32
+[0.745s] Invoking command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly
+[0.798s] -- Install configuration: ""
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/config
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/config/joint_names_AR4_SG1_assembly.yaml
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/meshes
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/meshes/gripper_arm_link.STL
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/meshes/base_link.STL
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/meshes/gripper_jaw2_link.STL
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/meshes/gripper_jaw1_link.STL
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/urdf
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/urdf/AR4_SG1_assembly.csv
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/urdf/AR4_SG1_assembly.urdf
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/launch
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/launch/gazebo.launch
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/launch/display.launch.py
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/launch/gazebo.launch.py
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/launch/gazebo_simple.launch.py
+[0.798s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/launch/display.launch
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/ament_index/resource_index/package_run_dependencies/AR4_SG1_assembly
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/ament_index/resource_index/parent_prefix_path/AR4_SG1_assembly
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/environment/ament_prefix_path.sh
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/environment/ament_prefix_path.dsv
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/environment/path.sh
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/environment/path.dsv
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/local_setup.bash
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/local_setup.sh
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/local_setup.zsh
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/local_setup.dsv
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/package.dsv
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/ament_index/resource_index/packages/AR4_SG1_assembly
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/cmake/AR4_SG1_assemblyConfig.cmake
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/cmake/AR4_SG1_assemblyConfig-version.cmake
+[0.799s] -- Installing: /home/ntu/g1ws/unitree_ros2/g1duarm/install/AR4_SG1_assembly/share/AR4_SG1_assembly/package.xml
+[0.800s] Invoked command in '/home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_motion_highcontrol:/home/ntu/g1ws/unitree_ros2/g1duarm/install/g1_control_stag:/home/ntu/g1ros2_ws/install/active_vision_pkg:/opt/ros/humble /home/ntu/.local/bin/cmake --install /home/ntu/g1ws/unitree_ros2/g1duarm/build/AR4_SG1_assembly

@@ -1,0 +1,216 @@
+ntu@ntu-MIC-770V3W:~$ source /opt/ros/humble/setup.bash 
+ntu@ntu-MIC-770V3W:~$ cd ~/g1ws/unitree_ros
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros$ cd ./example
+bash: cd: ./example: No such file or directory
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws$ cd unitree_ros2
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+--- stderr: unitree_ros2_example                         
+CMake Error at CMakeLists.txt:34 (find_package):
+  By not providing "Findunitree_go.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "unitree_go", but CMake did not find one.
+
+  Could not find a package configuration file provided by "unitree_go" with
+  any of the following names:
+
+    unitree_goConfig.cmake
+    unitree_go-config.cmake
+
+  Add the installation prefix of "unitree_go" to CMAKE_PREFIX_PATH or set
+  "unitree_go_DIR" to a directory containing one of the above files.  If
+  "unitree_go" provides a separate development package or SDK, be sure it has
+  been installed.
+
+
+---
+Failed   <<< unitree_ros2_example [0.47s, exited with code 1]
+
+Summary: 0 packages finished [0.66s]
+  1 package failed: unitree_ros2_example
+  1 package had stderr output: unitree_ros2_example
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [7.69s]                     
+
+Summary: 1 package finished [7.84s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 topic list
+/EstimatorData
+/SymState
+/SymState_back
+/api/bashrunner/request
+/api/bashrunner/response
+/api/config/request
+/api/config/response
+/api/loco/request
+/api/loco/response
+/api/motion_switcher/request
+/api/motion_switcher/response
+/api/robot_state/request
+/api/robot_state/response
+/arm_sdk
+/audiosender
+/config_change_status
+/dex3/left/cmd
+/dex3/left/state
+/dex3/right/cmd
+/dex3/right/state
+/frontvideostream
+/gnss
+/lf/bmsstate
+/lf/dex3/left/state
+/lf/dex3/right/state
+/lf/lowstate
+/lf/lowstate_doubleimu
+/lf/mainboardstate
+/lf/odommodestate
+/loco_sdk
+/lowcmd
+/lowstate
+/lowstate_doubleimu
+/multiplestate
+/odommodestate
+/parameter_events
+/public_network_status
+/rosout
+/rtc/state
+/rtc_status
+/selftest
+/servicestate
+/servicestateactivate
+/videohub/inner
+/webrtcreq
+/webrtcres
+/wirelesscontroller
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+Package 'unitree_ros2_example' not found
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ ros2 run unitree_ros2_example g1_low_level_test eno1
+Package 'unitree_ros2_example' not found
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ ros2 run unitree_ros2_example g1_low_level_test
+Package 'unitree_ros2_example' not found
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ source setup.sh
+bash: setup.sh: No such file or directory
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup_g1.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749115210.876385585] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749115347.404749920] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.05s]                    
+
+Summary: 1 package finished [5.19s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup_g1.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749115635.125539540] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_example eno1
+^C[INFO] [1749115671.621351527] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.05s]                    
+
+Summary: 1 package finished [5.19s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup_g1.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749116135.836829884] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.02s]                    
+
+Summary: 1 package finished [5.17s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup_g1.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749116182.582141038] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.02s]                    
+
+Summary: 1 package finished [5.17s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup_g1.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749118614.041796292] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.01s]                    
+
+Summary: 1 package finished [5.15s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup_g1.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749118937.546488262] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.01s]                    
+
+Summary: 1 package finished [5.15s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749119051.875055339] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.00s]                    
+
+Summary: 1 package finished [5.15s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749119158.723578140] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.03s]                    
+
+Summary: 1 package finished [5.18s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup_g1.sh
+Setup unitree ros2 environment
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749119229.659990191] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.01s]                    
+
+Summary: 1 package finished [5.15s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749119336.476835195] [rclcpp]: signal_handler(signum=2)
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ cd example/
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ colcon build
+Starting >>> unitree_ros2_example
+Finished <<< unitree_ros2_example [5.02s]                    
+
+Summary: 1 package finished [5.17s]
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2/example$ cd ..
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ source setup_g1.sh
+Setup unitree ros2 environment
+^[[Antu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ 
+ntu@ntu-MIC-770V3W:~/g1ws/unitree_ros2$ ros2 run unitree_ros2_example g1_low_level_test eno1
+^C[INFO] [1749119447.029316645] [rclcpp]: signal_handler(signum=2)

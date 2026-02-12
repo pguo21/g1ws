@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1arm/g1_moveit_config/launch/rsp.launch.py

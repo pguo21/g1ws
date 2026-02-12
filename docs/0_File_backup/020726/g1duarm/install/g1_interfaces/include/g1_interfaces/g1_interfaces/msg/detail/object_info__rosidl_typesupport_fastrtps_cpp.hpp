@@ -1,0 +1,1 @@
+/home/ntu/g1ws/unitree_ros2/g1duarm/build/g1_interfaces/rosidl_typesupport_fastrtps_cpp/g1_interfaces/msg/detail/object_info__rosidl_typesupport_fastrtps_cpp.hpp

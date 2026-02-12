@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>g1_motion</name>
+  <version>2.0.0</version>
+  <description>
+    G1 ROS2 Control Bridge - 3-Module Architecture
+    • G1MotionPlanner: Pure planning algorithms (策略库)
+    • G1MotionExecutor: Task orchestration (大脑)
+    • G1ControlROS: Hardware driver (小脑)
+  </description>
+  <maintainer email="user@example.com">G1 Developer</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Core dependencies (same as example) -->
+  <depend>rclcpp</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>unitree_hg</depend>
+  <depend>unitree_go</depend>
+  <depend>unitree_api</depend>
+  <depend>ament_index_cpp</depend>
+  <depend>yaml-cpp</depend>
+  
+  <!-- MoveIt2 integration dependencies -->
+  <depend>trajectory_msgs</depend>
+  <depend>control_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>rclcpp_action</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+  <depend>moveit_ros_planning_interface</depend>
+  <depend>g1_interfaces</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

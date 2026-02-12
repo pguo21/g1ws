@@ -1,0 +1,112 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found unitree_go: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_go/share/unitree_go/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found unitree_hg: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_hg/share/unitree_hg/cmake)
+-- Found unitree_api: 0.0.0 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/unitree_api/share/unitree_api/cmake)
+-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 1.3.4 (/home/ntu/g1ws/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found rosbag2_cpp: 0.15.15 (/opt/ros/humble/share/rosbag2_cpp/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/ntu/g1ws/unitree_ros2/example/src/include;/home/ntu/g1ws/unitree_ros2/example/src/include/common;/home/ntu/g1ws/unitree_ros2/example/src/include/nlohmann
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ntu/g1ws/unitree_ros2/example/build/unitree_ros2_example
+[35m[1mConsolidate compiler generated dependencies of target g1_low_level_example[0m
+[35m[1mConsolidate compiler generated dependencies of target go2_stand_example[0m
+[35m[1mConsolidate compiler generated dependencies of target go2_sport_client[0m
+[35m[1mConsolidate compiler generated dependencies of target g1_arm_sdk_dds_example[0m
+[35m[1mConsolidate compiler generated dependencies of target go2_robot_state_client[0m
+[35m[1mConsolidate compiler generated dependencies of target g1_loco_client_example[0m
+[35m[1mConsolidate compiler generated dependencies of target g1_dex3_example[0m
+[35m[1mConsolidate compiler generated dependencies of target g1_ankle_swing_example[0m
+[35m[1mConsolidate compiler generated dependencies of target low_level_ctrl[0m
+[35m[1mConsolidate compiler generated dependencies of target low_level_ctrl_hg[0m
+[35m[1mConsolidate compiler generated dependencies of target read_low_state_hg[0m
+[35m[1mConsolidate compiler generated dependencies of target read_low_state[0m
+[35m[1mConsolidate compiler generated dependencies of target read_wireless_controller[0m
+[35m[1mConsolidate compiler generated dependencies of target read_motion_state[0m
+[35m[1mConsolidate compiler generated dependencies of target g1_arm_action_example[0m
+[35m[1mConsolidate compiler generated dependencies of target g1_dual_arm_example[0m
+[35m[1mConsolidate compiler generated dependencies of target g1_audio_client_example[0m
+[  6%] Built target g1_arm_sdk_dds_example
+[ 19%] Built target go2_sport_client
+[ 19%] Built target g1_loco_client_example
+[ 23%] Built target read_low_state
+[ 30%] Built target go2_robot_state_client
+[ 36%] Built target g1_low_level_example
+[ 43%] Built target go2_stand_example
+[ 47%] Built target read_low_state_hg
+[ 54%] Built target g1_ankle_swing_example
+[ 60%] Built target low_level_ctrl_hg
+[ 65%] Built target read_motion_state
+[ 71%] Built target g1_dual_arm_example
+[ 78%] Built target low_level_ctrl
+[ 82%] Built target g1_audio_client_example
+[ 86%] Built target read_wireless_controller
+[ 93%] Built target g1_arm_action_example
+[100%] Built target g1_dex3_example
+-- Install configuration: ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/low_level_ctrl
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/low_level_ctrl" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/low_level_ctrl_hg
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/low_level_ctrl_hg" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_low_level_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_low_level_example" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/read_low_state
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/read_low_state" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/read_low_state_hg
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/read_low_state_hg" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/read_motion_state
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/read_motion_state" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/read_wireless_controller
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/read_wireless_controller" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/go2_sport_client
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/go2_sport_client" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/go2_stand_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/go2_stand_example" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/go2_robot_state_client
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/go2_robot_state_client" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_arm_sdk_dds_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_arm_sdk_dds_example" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_arm_action_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_arm_action_example" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_dex3_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_dex3_example" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_loco_client_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_loco_client_example" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_ankle_swing_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_ankle_swing_example" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_dual_arm_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_dual_arm_example" to ""
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_audio_client_example
+-- Set runtime path of "/home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/lib/unitree_ros2_example/g1_audio_client_example" to ""
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/ament_index/resource_index/package_run_dependencies/unitree_ros2_example
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/ament_index/resource_index/parent_prefix_path/unitree_ros2_example
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.sh
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.sh
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/environment/path.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.bash
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.sh
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.zsh
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/local_setup.dsv
+-- Installing: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/package.dsv
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/ament_index/resource_index/packages/unitree_ros2_example
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/cmake/unitree_ros2_exampleConfig-version.cmake
+-- Up-to-date: /home/ntu/g1ws/unitree_ros2/example/install/unitree_ros2_example/share/unitree_ros2_example/package.xml

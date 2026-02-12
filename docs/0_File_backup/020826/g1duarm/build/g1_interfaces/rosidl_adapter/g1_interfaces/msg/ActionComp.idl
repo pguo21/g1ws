@@ -1,0 +1,25 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from g1_interfaces/msg/ActionComp.msg
+// generated code does not contain a copyright notice
+
+
+module g1_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "ActionComp: 动作组件信息" "\n"
+      "对应文档 0.2: action_COMP<type, stage, arm>")
+    struct ActionComp {
+      @verbatim (language="comment", text=
+        "动作类型 \"GRASP\" / \"PLACE\" / \"BOTH\"")
+      string type;
+
+      @verbatim (language="comment", text=
+        "阶段 \"init\" / \"evaluate\" / \"execute\"")
+      string stage;
+
+      @verbatim (language="comment", text=
+        "手臂 \"LEFT\" / \"RIGHT\" / \"DUAL\"")
+      string arm;
+    };
+  };
+};

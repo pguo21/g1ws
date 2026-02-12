@@ -1,0 +1,62 @@
+# ============================================================
+# G1 Motion Planner Configuration
+# 规划算法模块配置
+# ============================================================
+
+g1_motion_executor:
+  ros__parameters:
+    # ========== Motion Planner Configuration ==========
+    g1_motion_planner:
+      planning:
+        velocity_scaling: 0.5
+        acceleration_scaling: 0.5
+        planning_time: 10.0
+        planning_attempts: 5
+        orientation_tolerance: 0.17
+        planner_id: "RRTConnect"
+      
+      grasp_strategy:
+        approach_offset: 0.05
+        approach_wait_time: 3.0
+        final_approach_velocity: 0.1
+      
+      home:
+        velocity_scaling: 0.3
+        acceleration_scaling: 0.3
+      
+      collision:
+        plane_size_x: 2.0
+        plane_size_y: 2.0
+        plane_thickness: 0.01
+        scene_update_delay_ms: 150
+      
+      arm_selection:
+        mode: "LEFT_FIRST"
+        preferred_arm: "left_arm"
+# 
+# Planning Parameters:
+#   - velocity_scaling: Controls maximum velocity as a percentage of the arm's capability
+#   - acceleration_scaling: Controls maximum acceleration as a percentage of the arm's capability
+#   - planning_time: Maximum time allowed for the planner to find a solution
+#   - planning_attempts: Number of times to retry planning if it fails
+#   - orientation_tolerance: Acceptable deviation from target orientation (smaller = stricter)
+#   - planner_id: MoveIt planner algorithm selection
+#
+# Grasp Strategy:
+#   - approach_offset: Distance to stay above target before final descent (safety buffer)
+#   - approach_wait_time: Stabilization time at approach position (allows settling)
+#   - final_approach_velocity: Reserved parameter for slow final approach control
+#
+# Home Position:
+#   - Slower velocity/acceleration for safe return to standing pose
+#
+# Collision Management:
+#   - plane_size_*: Dimensions of virtual collision plane below grasp target
+#   - plane_thickness: Thin box to simulate 2D plane in 3D space
+#   - scene_update_delay_ms: Time to ensure planning scene processes collision objects
+#
+# Arm Selection:
+#   - LEFT_FIRST: Try left arm first, fallback to right if planning fails
+#   - RIGHT_FIRST: Try right arm first, fallback to left if planning fails
+#   - SPECIFIC_ARM: Only use the arm specified in preferred_arm
+#   - DUAL_ARM: Coordinated dual-arm planning (future feature)

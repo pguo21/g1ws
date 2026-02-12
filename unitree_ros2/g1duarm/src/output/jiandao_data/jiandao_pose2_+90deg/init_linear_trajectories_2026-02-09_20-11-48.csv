@@ -1,0 +1,1 @@
+timestamp,traj_id,object_id,object_name,arm,action_type,segment_type,segment_name,pose_variant,traj_planner,plan_time,traj_distance,traj_duration,num_points,q_start,q_end

@@ -1,0 +1,2 @@
+timestamp,object_id,object_name,arm,action_type,segment_type,traj_id,traj_planner,plan_time,traj_distance,traj_duration,max_velocity,avg_velocity,max_acceleration,avg_acceleration,num_points,q_start,q_end
+2026-02-10_00-17-46,2,"niezi","RIGHT","BOTH","FREE_SPACE",1,"RRTstar",5.062786,2.885843,2.527831,0.750000,0.376301,2.000000,0.373438,27,"[0.7882;-0.2879;0.0105;-0.7741;-0.0043;0.0063;0.0015]","[-0.8264;-0.5754;1.0017;0.6397;-0.9009;-0.8747;1.0394]"
